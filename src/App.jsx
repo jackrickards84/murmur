@@ -434,17 +434,31 @@ export default function App() {
   const [mode, setMode] = useState(null);
   const [live, setLive] = useState(null);
 
+  // Snapshots: loaded on arrival, then checked again every 10 minutes and whenever the tab comes back
+  // into view, so a page left open from morning picks up the Close Recap without a reload.
+  // These are small static files, so the checks cost nothing and never trigger an AI call.
+  const newestSeen = useRef('');
   useEffect(() => {
     let alive = true;
-    (async () => {
+    const load = async () => {
       const [open, close] = await Promise.all([loadJson('/data/latest-open.json'), loadJson('/data/latest-close.json')]);
       if (!alive) return;
-      setSnaps({ open, close });
       const newest = [open, close].filter(Boolean).sort((a, b) => (b.generatedAt || '').localeCompare(a.generatedAt || ''))[0];
-      setMode(newest ? newest.mode : null);
-      setStatus(newest ? 'ready' : 'empty');
-    })();
-    return () => { alive = false; };
+      if (!newest) {
+        if (!newestSeen.current) setStatus('empty');
+        return; // a failed re-check keeps whatever is already on screen
+      }
+      if (newest.generatedAt === newestSeen.current) return;
+      newestSeen.current = newest.generatedAt;
+      setSnaps({ open, close });
+      setMode(newest.mode);
+      setStatus('ready');
+    };
+    load();
+    const timer = setInterval(load, 10 * 60_000);
+    const onVisible = () => { if (document.visibilityState === 'visible') load(); };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => { alive = false; clearInterval(timer); document.removeEventListener('visibilitychange', onVisible); };
   }, []);
 
   // Live strip: one small request a minute to the site's own cached function.

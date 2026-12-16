@@ -1,6 +1,9 @@
 [build]
   command = "npm run build"
   publish = "dist"
+  # Each production deploy spends Netlify credits, so skip the build unless something the site
+  # actually uses has changed. (Exit code 0 means "nothing changed, skip".)
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- src index.html package.json package-lock.json vite.config.js netlify.toml netlify murmur.config.mjs scripts/lib/market-calendar.mjs scripts/lib/time.mjs"
 
 [build.environment]
   NODE_VERSION = "20"
