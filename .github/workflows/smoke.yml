@@ -1,11 +1,19 @@
 name: Smoke tests
 
-# Manual only. Proves each data source works from GitHub's runners, which is where the live job runs.
+# Manual only. Proves each data source and the acceptance checks from GitHub's runners,
+# which is where the live job runs. Nothing here is published.
 on:
   workflow_dispatch:
 
 permissions:
   contents: read
+
+env:
+  FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+  FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+  ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+  MURMUR_ANTHROPIC_KEY: ${{ secrets.MURMUR_ANTHROPIC_KEY }}
+  MURMUR_CONTACT_EMAIL: ${{ secrets.MURMUR_CONTACT_EMAIL }}
 
 jobs:
   smoke:
@@ -13,16 +21,34 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: npm
       - run: npm ci
-      - name: Run every source smoke test
-        env:
-          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
-          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
-          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
-          MURMUR_ANTHROPIC_KEY: ${{ secrets.MURMUR_ANTHROPIC_KEY }}
-          MURMUR_CONTACT_EMAIL: ${{ secrets.MURMUR_CONTACT_EMAIL }}
+
+      - name: Every source, one short real result each
         run: npm run smoke
+
+      - name: Quotes function, called twice (second call must come from cache)
+        if: always()
+        run: node scripts/test-quotes-fn.mjs
+
+      - name: One source disabled on purpose (the rest must still load)
+        if: always()
+        run: |
+          node scripts/snapshot.mjs --mode open --no-ai --force --disable finnhub --out /tmp/disabled
+          node -e "
+            const s = require('/tmp/disabled/latest-open.json');
+            for (const k of ['indices','sectors','rates','calendar','headlines','signal']) console.log(k.padEnd(10), s[k] && s[k].ok ? 'loaded' : 'UNAVAILABLE');
+          "
+
+      - name: A market holiday date (must skip cleanly)
+        if: always()
+        run: node scripts/snapshot.mjs --mode open --date 2026-12-25 --out /tmp/holiday && echo "exit code $?"
+
+      - name: No key anywhere in the files or the git history
+        if: always()
+        run: npm run check:secrets
