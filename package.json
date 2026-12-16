@@ -24,6 +24,8 @@
     "check:secrets": "node scripts/check-secrets.mjs"
   },
   "dependencies": {
+    "@fontsource/lato": "^5.3.1",
+    "@fontsource/roboto-mono": "^5.3.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

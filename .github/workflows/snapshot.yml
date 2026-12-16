@@ -1,0 +1,90 @@
+name: Snapshot
+
+# Two snapshots each trading day: Open Brief about 9:00 AM ET, Close Recap about 4:30 PM ET.
+# Cron runs on UTC and ignores daylight saving, so each snapshot has two UTC times. The job itself
+# checks the New York clock and the market calendar, and does nothing if the snapshot already exists.
+on:
+  schedule:
+    - cron: '7 13 * * 1-5'   # 9:07 AM ET during daylight time
+    - cron: '7 14 * * 1-5'   # 9:07 AM ET during standard time
+    - cron: '37 20 * * 1-5'  # 4:37 PM ET during daylight time
+    - cron: '37 21 * * 1-5'  # 4:37 PM ET during standard time
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Which snapshot to build'
+        type: choice
+        options: [auto, open, close]
+        default: auto
+      ai:
+        description: 'Write the AI brief (counts toward the limit of two a day)'
+        type: boolean
+        default: true
+      force:
+        description: 'Rebuild even if this snapshot already exists'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      # Snapshots are kept on their own branch so that saving one does not redeploy the site.
+      - name: Check out the data branch into ./data
+        run: |
+          git config user.name "murmur-bot"
+          git config user.email "murmur-bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch --depth=1 origin data
+            git worktree add data FETCH_HEAD
+            git -C data checkout -B data
+          else
+            git worktree add --detach data
+            git -C data checkout --orphan data
+            git -C data rm -rf --quiet . || true
+          fi
+
+      - name: Build the snapshot
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+          MURMUR_ANTHROPIC_KEY: ${{ secrets.MURMUR_ANTHROPIC_KEY }}
+          MURMUR_CONTACT_EMAIL: ${{ secrets.MURMUR_CONTACT_EMAIL }}
+          MODE: ${{ github.event.inputs.mode || 'auto' }}
+          USE_AI: ${{ github.event.inputs.ai || 'true' }}
+          FORCE: ${{ github.event.inputs.force || 'false' }}
+        run: |
+          flags=""
+          if [ "$USE_AI" != "true" ]; then flags="$flags --no-ai"; fi
+          if [ "$FORCE" = "true" ]; then flags="$flags --force"; fi
+          node scripts/snapshot.mjs --mode "$MODE" --out data $flags
+
+      - name: Publish to the data branch
+        run: |
+          cd data
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing new to publish."
+          else
+            git commit --quiet -m "Snapshot $(TZ=America/New_York date '+%Y-%m-%d %H:%M ET')"
+            git push origin HEAD:data
+            echo "Published."
+          fi

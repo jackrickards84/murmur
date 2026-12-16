@@ -8,3 +8,17 @@
 [functions]
   directory = "netlify/functions"
   node_bundler = "esbuild"
+
+# Snapshots live on the repo's "data" branch so that saving one does not trigger a deploy
+# (each production deploy spends Netlify credits). The site reads them through its own /data/ path.
+[[redirects]]
+  from = "/data/*"
+  to = "https://raw.githubusercontent.com/jackrickards84/murmur/data/:splat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
