@@ -1,0 +1,801 @@
+{
+ "schema": 1,
+ "mode": "open",
+ "date": "2026-12-16",
+ "generatedAt": "2026-12-16T21:00:44.599Z",
+ "earlyClose": null,
+ "indices": {
+  "ok": true,
+  "asOf": "2026-12-16T21:00:00.000Z",
+  "note": "Index levels are shown through ETF proxies.",
+  "items": [
+   {
+    "symbol": "SPY",
+    "label": "S&P 500",
+    "proxy": "SPY ETF",
+    "last": 696.15,
+    "change": 7.58,
+    "changePct": 1.1008,
+    "open": 691.9,
+    "high": 698.62,
+    "low": 687.76,
+    "prevClose": 688.57,
+    "changeFromOpenPct": 0.61
+   },
+   {
+    "symbol": "QQQ",
+    "label": "Nasdaq 100",
+    "proxy": "QQQ ETF",
+    "last": 638.94,
+    "change": 12.41,
+    "changePct": 1.9808,
+    "open": 635.36,
+    "high": 641.92,
+    "low": 627.83,
+    "prevClose": 626.53,
+    "changeFromOpenPct": 0.56
+   },
+   {
+    "symbol": "DIA",
+    "label": "Dow Jones Industrial",
+    "proxy": "DIA ETF",
+    "last": 479.43,
+    "change": 1.87,
+    "changePct": 0.3916,
+    "open": 476.97,
+    "high": 481.4,
+    "low": 475.61,
+    "prevClose": 477.56,
+    "changeFromOpenPct": 0.52
+   },
+   {
+    "symbol": "IWM",
+    "label": "Russell 2000",
+    "proxy": "IWM ETF",
+    "last": 258.46,
+    "change": 1.89,
+    "changePct": 0.7366,
+    "open": 257.23,
+    "high": 259.41,
+    "low": 255.45,
+    "prevClose": 256.57,
+    "changeFromOpenPct": 0.48
+   }
+  ]
+ },
+ "sectors": {
+  "ok": true,
+  "asOf": "2026-12-16T21:00:00.000Z",
+  "items": [
+   {
+    "symbol": "XLK",
+    "name": "Information Technology",
+    "changePct": 2.9803,
+    "changeFromOpenPct": 0.63
+   },
+   {
+    "symbol": "XLC",
+    "name": "Communication Services",
+    "changePct": 0.7314,
+    "changeFromOpenPct": 0.5
+   },
+   {
+    "symbol": "XLF",
+    "name": "Financials",
+    "changePct": 0.6438,
+    "changeFromOpenPct": 0.97
+   },
+   {
+    "symbol": "XLI",
+    "name": "Industrials",
+    "changePct": 0.5842,
+    "changeFromOpenPct": 0.39
+   },
+   {
+    "symbol": "XLRE",
+    "name": "Real Estate",
+    "changePct": 0.5746,
+    "changeFromOpenPct": 1.45
+   },
+   {
+    "symbol": "XLE",
+    "name": "Energy",
+    "changePct": 0.4038,
+    "changeFromOpenPct": 0.4
+   },
+   {
+    "symbol": "XLV",
+    "name": "Health Care",
+    "changePct": 0.2558,
+    "changeFromOpenPct": 1.3
+   },
+   {
+    "symbol": "XLU",
+    "name": "Utilities",
+    "changePct": 0.1671,
+    "changeFromOpenPct": 0.5
+   },
+   {
+    "symbol": "XLB",
+    "name": "Materials",
+    "changePct": -0.125,
+    "changeFromOpenPct": 0.5
+   },
+   {
+    "symbol": "XLP",
+    "name": "Consumer Staples",
+    "changePct": -0.2048,
+    "changeFromOpenPct": 0.82
+   },
+   {
+    "symbol": "XLY",
+    "name": "Consumer Discretionary",
+    "changePct": -0.2903,
+    "changeFromOpenPct": 0.15
+   }
+  ]
+ },
+ "rates": {
+  "ok": true,
+  "partial": false,
+  "note": null,
+  "items": [
+   {
+    "id": "DGS10",
+    "label": "10Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-16",
+    "value": 4.9,
+    "prevDate": "2026-12-15",
+    "prevValue": 4.84,
+    "change": 0.06
+   },
+   {
+    "id": "DGS2",
+    "label": "2Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-16",
+    "value": 4.71,
+    "prevDate": "2026-12-15",
+    "prevValue": 4.67,
+    "change": 0.04
+   },
+   {
+    "id": "VIXCLS",
+    "label": "CBOE VIX",
+    "unit": "index",
+    "attribution": "CBOE via FRED",
+    "date": "2026-12-15",
+    "value": 25.4,
+    "prevDate": "2026-12-14",
+    "prevValue": 24.61,
+    "change": 0.79
+   },
+   {
+    "id": "DCOILWTICO",
+    "label": "WTI Crude",
+    "unit": "$/bbl",
+    "attribution": "EIA via FRED",
+    "date": "2026-12-15",
+    "value": 77.73,
+    "prevDate": "2026-12-14",
+    "prevValue": 79.19,
+    "change": -1.46
+   },
+   {
+    "id": "GLD",
+    "label": "Gold (GLD ETF)",
+    "unit": "$",
+    "attribution": "Finnhub",
+    "date": "2026-12-16",
+    "value": 335.07,
+    "change": -4.06,
+    "changePct": -1.1972,
+    "proxy": true
+   }
+  ]
+ },
+ "calendar": {
+  "ok": true,
+  "note": "Release dates from FRED. Consensus estimates are not available from a free source.",
+  "today": [
+   {
+    "date": "2026-12-16",
+    "releaseId": 9,
+    "name": "Advance Monthly Sales for Retail and Food Services"
+   },
+   {
+    "date": "2026-12-16",
+    "releaseId": 101,
+    "name": "FOMC Press Release"
+   },
+   {
+    "date": "2026-12-16",
+    "releaseId": 13,
+    "name": "G.17 Industrial Production and Capacity Utilization"
+   }
+  ],
+  "upcoming": [
+   {
+    "date": "2026-12-17",
+    "releaseId": 101,
+    "name": "FOMC Press Release"
+   },
+   {
+    "date": "2026-12-17",
+    "releaseId": 27,
+    "name": "New Residential Construction"
+   },
+   {
+    "date": "2026-12-17",
+    "releaseId": 180,
+    "name": "Unemployment Insurance Weekly Claims Report"
+   },
+   {
+    "date": "2026-12-18",
+    "releaseId": 101,
+    "name": "FOMC Press Release"
+   },
+   {
+    "date": "2026-12-18",
+    "releaseId": 91,
+    "name": "Surveys of Consumers"
+   },
+   {
+    "date": "2026-12-19",
+    "releaseId": 101,
+    "name": "FOMC Press Release"
+   },
+   {
+    "date": "2026-12-20",
+    "releaseId": 101,
+    "name": "FOMC Press Release"
+   },
+   {
+    "date": "2026-12-21",
+    "releaseId": 101,
+    "name": "FOMC Press Release"
+   }
+  ],
+  "nextSession": "2026-12-17",
+  "earnings": [
+   {
+    "symbol": "NKE",
+    "hour": "amc",
+    "epsEstimate": 0.3852,
+    "epsActual": null
+   },
+   {
+    "symbol": "JBL",
+    "hour": "bmo",
+    "epsEstimate": 4.0907,
+    "epsActual": 4.96
+   },
+   {
+    "symbol": "LEN",
+    "hour": "amc",
+    "epsEstimate": 1.4935,
+    "epsActual": null
+   },
+   {
+    "symbol": "ABM",
+    "hour": "bmo",
+    "epsEstimate": 1.2575,
+    "epsActual": 1.34
+   },
+   {
+    "symbol": "MLKN",
+    "hour": "amc",
+    "epsEstimate": 0.4641,
+    "epsActual": null
+   },
+   {
+    "symbol": "FCEL",
+    "hour": "amc",
+    "epsEstimate": -0.3999,
+    "epsActual": null
+   },
+   {
+    "symbol": "BLIN",
+    "hour": "",
+    "epsEstimate": 0.0102,
+    "epsActual": null
+   },
+   {
+    "symbol": "PKTX",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   }
+  ]
+ },
+ "headlines": {
+  "ok": true,
+  "feeds": [
+   {
+    "feed": "wsj",
+    "source": "WSJ",
+    "ok": true,
+    "count": 61,
+    "error": null
+   },
+   {
+    "feed": "marketwatch",
+    "source": "MarketWatch",
+    "ok": true,
+    "count": 30,
+    "error": null
+   },
+   {
+    "feed": "bloomberg",
+    "source": "Bloomberg",
+    "ok": true,
+    "count": 20,
+    "error": null
+   },
+   {
+    "feed": "yahoo",
+    "source": "Yahoo Finance",
+    "ok": true,
+    "count": 15,
+    "error": null
+   },
+   {
+    "feed": "cnbc",
+    "source": "CNBC",
+    "ok": true,
+    "count": 30,
+    "error": null
+   }
+  ],
+  "items": [
+   {
+    "id": "h1",
+    "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+    "source": "CNBC",
+    "time": "2026-12-16T21:00:15.000Z",
+    "link": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html"
+   },
+   {
+    "id": "h2",
+    "title": "Options Action: A massive trade just happened in Anthropic",
+    "source": "CNBC",
+    "time": "2026-12-16T20:56:25.000Z",
+    "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html"
+   },
+   {
+    "id": "h3",
+    "title": "Bruce Richards Sees 'Winner-Take-All' Market",
+    "source": "Bloomberg",
+    "time": "2026-12-16T20:52:19.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/bruce-richards-sees-winner-take-all-market-video"
+   },
+   {
+    "id": "h4",
+    "title": "Update: Mega-Cap Chipmakers Push US Equity Indexes Higher Amid Rising Treasury Yields, Surging Dollar",
+    "source": "Yahoo Finance",
+    "time": "2026-12-16T20:52:03.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mega-cap-chipmakers-push-us-205203931.html?.tsrc=rss"
+   },
+   {
+    "id": "h5",
+    "title": "Illiquidity Risk Underappreciated in Alts: Yoseloff",
+    "source": "Bloomberg",
+    "time": "2026-12-16T20:48:21.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/illiquidity-risk-underappreciated-in-alts-yoseloff-video"
+   },
+   {
+    "id": "h6",
+    "title": "Uber Is Planning to Launch a Credit Card for Loyal Members Again",
+    "source": "WSJ",
+    "time": "2026-12-16T20:46:00.000Z",
+    "link": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=rss_markets_main"
+   },
+   {
+    "id": "h7",
+    "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+    "source": "CNBC",
+    "time": "2026-12-16T20:42:53.000Z",
+    "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
+   },
+   {
+    "id": "h8",
+    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+    "source": "CNBC",
+    "time": "2026-12-16T20:33:59.000Z",
+    "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html"
+   },
+   {
+    "id": "h9",
+    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+    "source": "CNBC",
+    "time": "2026-12-16T20:33:01.000Z",
+    "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html"
+   },
+   {
+    "id": "h10",
+    "title": "New York AG James Launches Probe of Nvidia and Huang Scandal",
+    "source": "Bloomberg",
+    "time": "2026-12-16T20:29:12.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal"
+   },
+   {
+    "id": "h11",
+    "title": "US Sentinel Nuclear Missile Program Delayed by Five Years",
+    "source": "Bloomberg",
+    "time": "2026-12-16T20:23:27.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years"
+   },
+   {
+    "id": "h12",
+    "title": "Stock Market Today: Nasdaq Climbs As Micron Pops; Bitcoin Slide Weighs On Crypto Names (Live Coverage)",
+    "source": "Yahoo Finance",
+    "time": "2026-12-16T20:22:07.000Z",
+    "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-nasdaq.html?.tsrc=rss"
+   },
+   {
+    "id": "h13",
+    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "source": "CNBC",
+    "time": "2026-12-16T20:13:36.000Z",
+    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
+   },
+   {
+    "id": "h14",
+    "title": "It's Not a Great Time to Bring Companies to Market, Says Barclays' Turturici",
+    "source": "Bloomberg",
+    "time": "2026-12-16T20:11:59.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/market-volatility-complicates-ipo-decisions-turturici-video"
+   },
+   {
+    "id": "h15",
+    "title": "S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%",
+    "source": "Yahoo Finance",
+    "time": "2026-12-16T19:52:43.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-faces-shocking-reality-195243100.html?.tsrc=rss"
+   },
+   {
+    "id": "h16",
+    "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-16T19:41:14.000Z",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5"
+   },
+   {
+    "id": "h17",
+    "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+    "source": "CNBC",
+    "time": "2026-12-16T19:40:34.000Z",
+    "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html"
+   },
+   {
+    "id": "h18",
+    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "source": "CNBC",
+    "time": "2026-12-16T19:37:50.000Z",
+    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+   },
+   {
+    "id": "h19",
+    "title": "A massive trade just happened in Anthropic. Watch Options Action live",
+    "source": "CNBC",
+    "time": "2026-12-16T19:28:56.000Z",
+    "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html"
+   },
+   {
+    "id": "h20",
+    "title": "Wednesday Rally Trims Weekly Losses as Semiconductor Gauge Jumps Over 5% on the Day",
+    "source": "Yahoo Finance",
+    "time": "2026-12-16T19:28:00.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/wednesday-rally-trims-weekly-losses-192800831.html?.tsrc=rss"
+   },
+   {
+    "id": "h21",
+    "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-16T19:04:39.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5"
+   },
+   {
+    "id": "h22",
+    "title": "Why Advanced Micro Devices Stock Is Up Today",
+    "source": "Yahoo Finance",
+    "time": "2026-12-16T18:55:01.000Z",
+    "link": "https://www.fool.com/investing/2026/12/16/why-advanced-micro-devices-stock-is-up-today/?.tsrc=rss"
+   },
+   {
+    "id": "h23",
+    "title": "Why This Quiet AI Manufacturing Stock Is the Best in the S&P 500 Today",
+    "source": "Yahoo Finance",
+    "time": "2026-12-16T18:51:00.000Z",
+    "link": "https://finance.yahoo.com/m/107afb0b-42b2-300c-9588-d58bbcc12583/why-this-quiet-ai.html?.tsrc=rss"
+   },
+   {
+    "id": "h24",
+    "title": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-16T18:49:31.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5"
+   }
+  ]
+ },
+ "signal": {
+  "ok": true,
+  "rules": {
+   "redditMinMentions": 30,
+   "redditRatio": 1.8,
+   "baselineMinDays": 3,
+   "wikiMinViews": 500,
+   "wikiRatio": 1.5,
+   "newsElevated": 5,
+   "newsQuiet": 1,
+   "newsRelevance": 0.3,
+   "postMovePct": 5,
+   "scorecardMovePct": 3,
+   "maxCandidates": 8
+  },
+  "universe": 89,
+  "baselineDaysStored": 0,
+  "baselineNote": "MURMUR has 0 days of its own history, so mentions are compared with the count 24 hours earlier until 3 days are stored.",
+  "available": {
+   "reddit": true,
+   "wikipedia": true,
+   "news": true,
+   "tone": false,
+   "price": true,
+   "filings": true
+  },
+  "flags": [
+   {
+    "ticker": "GOOG",
+    "name": "Alphabet (Google)",
+    "tier": "two",
+    "tierLabel": "Two-source",
+    "sources": {
+     "reddit": true,
+     "wikipedia": false,
+     "news": true
+    },
+    "sourcesFiring": 2,
+    "divergence": false,
+    "reading": "anticipation",
+    "metrics": {
+     "mentions": 84,
+     "mentionsBaseline": 38,
+     "mentionsBaselineKind": "24 hours earlier",
+     "mentionsRatio": 2.21,
+     "redditRank": 6,
+     "wikiViews": 2538,
+     "wikiBaseline": 2529,
+     "wikiRatio": 1,
+     "newsArticles": 92,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": 1.17,
+     "priceSession": "prior session"
+    },
+    "filings": [],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24GOOG"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=GOOG%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GOOG&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alphabet_Inc."
+     }
+    ]
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "sources": {
+     "reddit": true,
+     "wikipedia": false,
+     "news": true
+    },
+    "sourcesFiring": 2,
+    "divergence": false,
+    "reading": "participation",
+    "metrics": {
+     "mentions": 256,
+     "mentionsBaseline": 113,
+     "mentionsBaselineKind": "24 hours earlier",
+     "mentionsRatio": 2.27,
+     "redditRank": 3,
+     "wikiViews": 929,
+     "wikiBaseline": 879,
+     "wikiRatio": 1.06,
+     "newsArticles": 88,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": 7.87,
+     "priceSession": "prior session"
+    },
+    "filings": [],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24MU"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=MU%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MU&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Micron_Technology"
+     }
+    ]
+   },
+   {
+    "ticker": "AMD",
+    "name": "AMD",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "sources": {
+     "reddit": true,
+     "wikipedia": false,
+     "news": true
+    },
+    "sourcesFiring": 2,
+    "divergence": false,
+    "reading": "participation",
+    "metrics": {
+     "mentions": 116,
+     "mentionsBaseline": 60,
+     "mentionsBaselineKind": "24 hours earlier",
+     "mentionsRatio": 1.93,
+     "redditRank": 5,
+     "wikiViews": 1293,
+     "wikiBaseline": 1431,
+     "wikiRatio": 0.9,
+     "newsArticles": 36,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": 9.18,
+     "priceSession": "prior session"
+    },
+    "filings": [
+     {
+      "form": "4",
+      "filed": "2026-12-15",
+      "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000227/xslF345X06/wk-form4_1797369424.xml"
+     },
+     {
+      "form": "4",
+      "filed": "2026-12-15",
+      "link": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000225/xslF345X06/wk-form4_1797369095.xml"
+     }
+    ],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24AMD"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=AMD%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AMD&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/AMD"
+     }
+    ]
+   }
+  ]
+ },
+ "scorecard": null,
+ "brief": null,
+ "ai": {
+  "model": null,
+  "ok": false,
+  "usage": null,
+  "costUsd": null,
+  "error": "skipped (--no-ai)"
+ },
+ "sources": [
+  {
+   "id": "finnhub",
+   "name": "Finnhub quotes",
+   "ok": true,
+   "ms": 366,
+   "error": null
+  },
+  {
+   "id": "treasury",
+   "name": "US Treasury yields",
+   "ok": true,
+   "ms": 323,
+   "error": null
+  },
+  {
+   "id": "fred",
+   "name": "FRED (VIX, oil, release dates)",
+   "ok": true,
+   "ms": 6903,
+   "error": null
+  },
+  {
+   "id": "rss",
+   "name": "RSS headlines",
+   "ok": true,
+   "ms": 564,
+   "error": null
+  },
+  {
+   "id": "apewisdom",
+   "name": "ApeWisdom",
+   "ok": true,
+   "ms": 623,
+   "error": null
+  },
+  {
+   "id": "signal:wikipedia",
+   "name": "Wikipedia pageviews",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "signal:news",
+   "name": "Finnhub company news",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "signal:alphavantage",
+   "name": "Alpha Vantage news tone",
+   "ok": false,
+   "ms": null,
+   "error": "NEWS_SENTIMENT is reported as a premium endpoint for this key",
+   "calls": 1
+  },
+  {
+   "id": "signal:finnhub",
+   "name": "Finnhub quotes (signal)",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "signal:edgar",
+   "name": "SEC EDGAR",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "anthropic",
+   "name": "Claude brief",
+   "ok": false,
+   "ms": null,
+   "error": "skipped (--no-ai)"
+  }
+ ]
+}
