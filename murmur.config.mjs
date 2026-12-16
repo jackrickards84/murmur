@@ -4,8 +4,9 @@
 // Options: 'claude-haiku-5-5' | 'claude-sonnet-5-5' | 'claude-opus-5-5'
 export const BRIEF_MODEL = 'claude-sonnet-5-5';
 
-// Hard ceiling on the brief's length, which also caps what one call can cost.
-export const BRIEF_MAX_TOKENS = 1800;
+// Hard ceiling on one call's output (the model's thinking counts toward it), which caps what a call can cost.
+// At Sonnet 5.5 prices the worst case is about 4 cents a call.
+export const BRIEF_MAX_TOKENS = 4000;
 
 // Where published snapshots live. The site reads them through its own /data/ path.
 export const REPO = { owner: 'jackrickards84', name: 'murmur', dataBranch: 'data' };

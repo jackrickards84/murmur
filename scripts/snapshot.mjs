@@ -289,8 +289,8 @@ async function main() {
   } else if (!budget.allowed) {
     snapshot.ai = { model: null, ok: false, usage: null, costUsd: null, error: `daily limit reached (${budget.used} of 2 calls used for ${date})` };
   } else {
-    budget.spend();
     const { brief, ai } = await writeBrief(snapshot, openSnapshot);
+    if (ai.billed) budget.spend(); // a request the API rejected outright used no tokens and is not counted
     snapshot.brief = brief;
     snapshot.ai = ai;
   }
@@ -312,9 +312,10 @@ async function main() {
   log(`Sources that succeeded (${ok.length}): ${ok.join(', ') || 'none'}`);
   for (const s of down) log(`  unavailable: ${s.name}: ${s.error}`);
   if (snapshot.brief) {
-    log(`AI brief: "${snapshot.brief.headline}" (${snapshot.ai.model}, ${snapshot.ai.usage.inputTokens} in / ${snapshot.ai.usage.outputTokens} out, $${snapshot.ai.costUsd})`);
+    log(`AI brief: "${snapshot.brief.headline}" (${snapshot.ai.model}, ${snapshot.ai.usage.inputTokens} tokens in / ${snapshot.ai.usage.outputTokens} out, $${snapshot.ai.costUsd})`);
   } else {
-    log(`AI brief: none (${snapshot.ai.error})`);
+    const used = snapshot.ai.usage ? ` [${snapshot.ai.usage.inputTokens} tokens in / ${snapshot.ai.usage.outputTokens} out, $${snapshot.ai.costUsd}]` : '';
+    log(`AI brief: none (${snapshot.ai.error})${used}`);
   }
 }
 

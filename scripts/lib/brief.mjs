@@ -162,11 +162,13 @@ export function buildPrompt(snapshot, openSnapshot = null) {
  */
 export async function writeBrief(snapshot, openSnapshot = null, model = BRIEF_MODEL) {
   const { system, user } = buildPrompt(snapshot, openSnapshot);
-  const ai = { model, ok: false, usage: null, costUsd: null, error: null };
+  const ai = { model, ok: false, billed: false, usage: null, costUsd: null, error: null };
   try {
     const res = await message({ model, system, user, maxTokens: BRIEF_MAX_TOKENS });
+    ai.billed = true;
     ai.usage = { inputTokens: res.usage?.input_tokens ?? null, outputTokens: res.usage?.output_tokens ?? null };
     ai.costUsd = res.costUsd;
+    if (res.stopReason === 'max_tokens') throw new Error('the model ran out of room before finishing the brief');
     const ids = new Set((snapshot.headlines?.items || []).map((h) => h.id));
     const tickers = new Set((snapshot.signal?.flags || []).map((f) => f.ticker));
     const brief = shape(parseJson(res.text), snapshot.mode, ids, tickers);

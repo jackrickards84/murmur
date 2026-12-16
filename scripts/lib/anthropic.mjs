@@ -11,10 +11,17 @@ const VERSION = '2023-06-01';
 // Standard list prices in USD per million tokens, checked against
 // https://platform.claude.com/docs/en/about-claude/pricing on 2026-12-16.
 // Haiku 5.5 uses these rates for prompts up to 100,000 tokens; MURMUR's prompts are far below that.
+//
+// `request` holds per-model settings that keep the brief cheap. On Sonnet 5.5 and Opus 5.5 thinking is
+// always on and counts toward max_tokens, so effort is set low; Sonnet can also skip up-front thinking.
+// (Checked against the Sonnet 5.5 and Opus 5.5 migration guides on 2026-12-16.)
 export const MODELS = {
-  'claude-haiku-5-5': { label: 'Claude Haiku 5.5', inputPerMTok: 0.1, outputPerMTok: 0.5 },
-  'claude-sonnet-5-5': { label: 'Claude Sonnet 5.5', inputPerMTok: 2, outputPerMTok: 10 },
-  'claude-opus-5-5': { label: 'Claude Opus 5.5', inputPerMTok: 4, outputPerMTok: 20 },
+  'claude-haiku-5-5': { label: 'Claude Haiku 5.5', inputPerMTok: 0.1, outputPerMTok: 0.5, request: {} },
+  'claude-sonnet-5-5': {
+    label: 'Claude Sonnet 5.5', inputPerMTok: 2, outputPerMTok: 10,
+    request: { thinking: { type: 'between_tools' }, output_config: { effort: 'low' } },
+  },
+  'claude-opus-5-5': { label: 'Claude Opus 5.5', inputPerMTok: 4, outputPerMTok: 20, request: { output_config: { effort: 'low' } } },
 };
 
 function headers() {
@@ -38,13 +45,18 @@ export function costUsd(model, usage) {
 
 /** One Messages call. Returns text, token usage and cost. */
 export async function message({ model, system, user, maxTokens = 2000 }) {
-  const res = await request(`${BASE}/messages`, {
-    method: 'POST',
-    headers: headers(),
-    timeoutMs: 120000,
-    body: JSON.stringify({ model, max_tokens: maxTokens, system, messages: [{ role: 'user', content: user }] }),
-  });
-  const json = await res.json().catch(() => null);
+  const base = { model, max_tokens: maxTokens, system, messages: [{ role: 'user', content: user }] };
+  const extras = MODELS[model]?.request || {};
+  const send = (body) => request(`${BASE}/messages`, { method: 'POST', headers: headers(), timeoutMs: 180000, body: JSON.stringify(body) });
+
+  let res = await send({ ...base, ...extras });
+  let json = await res.json().catch(() => null);
+  // A 400 means the request was rejected before any tokens were used. If the cost-saving settings are
+  // the cause (they differ by model), send the plain request once instead.
+  if (res.status === 400 && Object.keys(extras).length) {
+    res = await send(base);
+    json = await res.json().catch(() => null);
+  }
   if (!res.ok) {
     throw new SourceError(`HTTP ${res.status}: ${json?.error?.message || 'request failed'}`, { status: res.status, kind: res.status === 429 ? 'rate_limit' : 'http' });
   }
