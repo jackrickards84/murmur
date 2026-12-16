@@ -14,6 +14,7 @@
 //   Scorecard        at the close, a morning flag "moved" if it finished 3% or more from the prior close.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { NEWS_TONE_ENABLED } from '../../murmur.config.mjs';
 import { soft, SourceError } from './http.mjs';
 import { addDays } from './time.mjs';
 import * as alphavantage from '../sources/alphavantage.mjs';
@@ -171,7 +172,8 @@ export async function computeSignal({ date, mode, mentions, outDir, disabled = n
     // Sequential on purpose: polite to the free services, and Alpha Vantage allows only a few calls a minute.
     const wiki = wikiTitle ? tally('wikipedia', await guard('wikipedia', () => wikipedia.pageviews(wikiTitle, 8))) : { ok: false };
     const coverage = tally('news', await guard('finnhub', () => finnhub.companyNews(c.ticker, addDays(date, -1), date, 250)));
-    const news = status.alphavantage.fail > 0 && status.alphavantage.ok === 0
+    const news = !NEWS_TONE_ENABLED ? { ok: false }
+      : status.alphavantage.fail > 0 && status.alphavantage.ok === 0
       ? { ok: false, error: status.alphavantage.error } // first call failed (limit, key or plan): do not burn more requests
       : tally('alphavantage', await guard('alphavantage', () => alphavantage.newsSentiment({ ticker: c.ticker, limit: 50, timeFrom: avTimeFrom(24) })));
     const quote = tally('finnhub', await guard('finnhub', () => finnhub.quote(c.ticker)));

@@ -3,17 +3,17 @@
 Checked on 2026-12-16 against each provider's own pages where they could be read, and against live
 calls where no key was needed. Free limits change, so re-check before relying on any row.
 
-| Source | Used for | Free limit (checked) | Status on 2026-12-16 | Fallback |
+| Source | Used for | Free limit (checked) | Live test on 2026-12-16 | Fallback |
 |---|---|---|---|---|
-| FRED | 10Y and 2Y yields, VIX, WTI oil, release dates | Free key, 120 requests a minute | Terms read; live test waits on the key | US Treasury curve for yields |
-| US Treasury yield curve | Fallback for yields | No key | Live: passed | None needed |
-| Finnhub | Quotes (SPY, QQQ, DIA, IWM), news, earnings calendar, filings, insider transactions | 60 calls a minute, 30 a second | Limits read; live test waits on the key | RSS for headlines |
-| RSS feeds | Headlines: title, source, time, link | No key | Live: WSJ, MarketWatch, Bloomberg, Yahoo passed; CNBC refused (403) | Finnhub market news |
-| Alpha Vantage NEWS_SENTIMENT | News tone per ticker | 25 requests a day | Limit read; live test waits on the key | Mark unavailable |
-| ApeWisdom | Reddit mention counts | No key, rate limited | Live: passed (100 tickers) | Mark unavailable |
-| Wikipedia pageviews | Attention signal | No key; rate limits enforced since 2026 | Live: refused with 429 from the build machine | Mark unavailable |
-| SEC EDGAR | Filings as corroboration | 10 requests a second; contact email required | Policy read; live test waits on a contact email | Finnhub filings |
-| Anthropic API | Two briefs a day | Paid per token | Prices read; live test waits on the key | Snapshot is saved without a brief |
+| US Treasury yield curve | 10Y and 2Y yields (primary: fresher than FRED by a day) | No key | Passed | FRED yields |
+| FRED | VIX, WTI oil, release dates; yields as fallback | Free key, 120 requests a minute | Passed | US Treasury for yields |
+| Finnhub | Quotes (index, sector and gold ETFs), market and company news, earnings calendar | 60 calls a minute, 30 a second | Passed. Economic calendar confirmed premium (HTTP 403) | RSS for headlines |
+| RSS feeds | Headlines: title, source, time, link | No key | Passed: WSJ, MarketWatch, Bloomberg, Yahoo, CNBC (CNBC refuses some networks) | Finnhub market news |
+| ApeWisdom | Reddit mention counts | No key, rate limited | Passed (100 tickers) | Mark unavailable |
+| Wikipedia pageviews | Attention signal | No key; contact details required; rate limits enforced | Passed from GitHub with a contact email; refused (429) without one | Mark unavailable |
+| SEC EDGAR | Filings as corroboration | 10 requests a second; contact email required | Passed | None needed |
+| Alpha Vantage NEWS_SENTIMENT | News tone per ticker | 25 requests a day | **Failed: the free key is told this is a premium endpoint.** Switched off | Finnhub company-news counts (coverage, no tone) |
+| Anthropic API | Two briefs a day | Paid per token | Waits on the key | Snapshot is saved without a brief |
 
 ## Findings that change the plan
 
@@ -26,12 +26,15 @@ calls where no key was needed. Free limits change, so re-check before relying on
    44 deploys and 660 credits a month, more than double the allowance, and the site is paused when
    credits run out. So snapshots must not trigger a deploy. MURMUR stores snapshots on a separate
    `data` branch that Netlify does not build, and the site reads them through its own `/data/` path.
-3. **Alpha Vantage's `tickers` filter narrows results rather than batching them**, so one request per
-   ticker would burn the daily allowance. MURMUR makes one broad request per run and aggregates tone
-   per ticker from it, then spends a few targeted requests on flagged names.
-4. **Gold has no confirmed free daily series yet.** The plan lists gold beside 10Y, 2Y, VIX and oil.
-   Those four come from FRED; gold is planned as the GLD ETF quote from Finnhub, labelled as a proxy,
-   and will be confirmed once the keys are available.
+3. **Alpha Vantage's news sentiment is no longer free.** The live test returned a premium-endpoint
+   notice for the free key, in both a broad request and the simplest single-ticker request. MURMUR
+   now measures news coverage by counting Finnhub company-news articles in the last 24 hours. The
+   positive or negative tone label from the plan is not shown. `NEWS_TONE_ENABLED` in
+   `murmur.config.mjs` turns it back on if the endpoint reopens.
+4. **Gold is shown through the GLD fund.** No free daily gold series was found in the sources used,
+   so gold is the GLD quote from Finnhub, labelled as a proxy. Read its change, not its level.
+5. **Yields come from the US Treasury first.** In the live test the Treasury's own curve was a day
+   fresher than FRED's copy, so it is the primary source and FRED is the fallback.
 
 ## Terms to be aware of (for Jack to judge)
 

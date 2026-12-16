@@ -56,6 +56,7 @@ export async function latest(seriesId) {
 }
 
 // Releases worth showing to a beginner. Matched by name so an id change cannot silently drop one.
+// "FOMC Press Release" is left out on purpose: FRED lists it on most days, so it does not mark meeting days.
 const KEY_RELEASES = [
   /^Employment Situation$/i,
   /^Consumer Price Index$/i,
@@ -70,7 +71,6 @@ const KEY_RELEASES = [
   /^New Residential Sales$/i,
   /^Existing Home Sales$/i,
   /^Surveys of Consumers$/i,
-  /^FOMC Press Release$/i,
   /^Summary of Economic Projections$/i,
   /^Advance Economic Indicators$/i,
   /^Manufacturers' Shipments, Inventories, and Orders/i,
@@ -91,7 +91,10 @@ export async function releaseDates(from, to, { keyOnly = true } = {}) {
   if (json.error_message) throw new SourceError(json.error_message, { kind: 'http' });
   const rows = (json.release_dates || []).map((r) => ({ date: r.date, releaseId: r.release_id, name: r.release_name }));
   const inRange = rows.filter((r) => r.date >= from && r.date <= to);
-  return keyOnly ? inRange.filter((r) => KEY_RELEASES.some((re) => re.test(r.name))) : inRange;
+  if (!keyOnly) return inRange;
+  // One row per release per day (FRED can list the same release twice).
+  const seen = new Set();
+  return inRange.filter((r) => KEY_RELEASES.some((re) => re.test(r.name)) && !seen.has(`${r.date}|${r.name}`) && seen.add(`${r.date}|${r.name}`));
 }
 
 export async function smoke() {

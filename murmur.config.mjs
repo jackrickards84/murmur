@@ -50,3 +50,7 @@ export const DISCLAIMER =
 
 export const FRED_NOTICE =
   'This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.';
+
+// News tone (Alpha Vantage NEWS_SENTIMENT). On 2026-12-16 the free key was told this is a premium endpoint,
+// so it is switched off and no requests are spent on it. Set to true to try again if that changes.
+export const NEWS_TONE_ENABLED = false;

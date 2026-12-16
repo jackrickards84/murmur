@@ -532,7 +532,7 @@ export default function App() {
             <span className="srcs">{okSources.map((s) => <span key={s.id + s.name} className={s.ok ? 's-ok' : 's-no'} title={s.ok ? 'Succeeded for this snapshot' : 'Unavailable for this snapshot'}>{s.name}{s.ok ? '' : ' (unavailable)'}</span>)}</span>
           </div>
         ) : null}
-        <div className="ftr-row"><span className="ftr-k">Data</span><span>Quotes and news from Finnhub. Rates from FRED. Headlines from publisher RSS feeds. Mention counts from ApeWisdom. Pageviews from Wikimedia. Filings from SEC EDGAR. News tone from Alpha Vantage. {FRED_NOTICE}</span></div>
+        <div className="ftr-row"><span className="ftr-k">Data</span><span>Quotes and news from Finnhub. Yields from the US Treasury. VIX, oil and release dates from FRED. Headlines from publisher RSS feeds. Mention counts from ApeWisdom. Pageviews from Wikimedia. Filings from SEC EDGAR. {FRED_NOTICE}</span></div>
       </footer>
     </div>
   );
