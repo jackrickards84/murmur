@@ -1,0 +1,15 @@
+# Secrets: never commit. Keys live in .env locally, GitHub Actions secrets, and Netlify env vars.
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+.netlify/
+
+# Local scratch
+*.local
+*.log
+.DS_Store
+tmp/

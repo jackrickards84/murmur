@@ -1,0 +1,35 @@
+{
+  "name": "murmur",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MURMUR: a market-pulse dashboard for students and young professionals. Educational, not investment advice.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "smoke": "node scripts/smoke/all.mjs",
+    "smoke:fred": "node scripts/smoke/fred.mjs",
+    "smoke:treasury": "node scripts/smoke/treasury.mjs",
+    "smoke:finnhub": "node scripts/smoke/finnhub.mjs",
+    "smoke:rss": "node scripts/smoke/rss.mjs",
+    "smoke:apewisdom": "node scripts/smoke/apewisdom.mjs",
+    "smoke:wikipedia": "node scripts/smoke/wikipedia.mjs",
+    "smoke:alphavantage": "node scripts/smoke/alphavantage.mjs",
+    "smoke:edgar": "node scripts/smoke/edgar.mjs",
+    "smoke:anthropic": "node scripts/smoke/anthropic.mjs",
+    "check:secrets": "node scripts/check-secrets.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "fast-xml-parser": "^5.12.1",
+    "vite": "^8.4.4"
+  }
+}
