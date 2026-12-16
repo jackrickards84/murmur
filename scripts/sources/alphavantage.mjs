@@ -20,16 +20,18 @@ function avTime(iso) {
  * Pass one ticker for a targeted read, or a topic (for example financial_markets) for a broad feed
  * whose per-ticker scores can be aggregated, which stretches the 25-a-day budget much further.
  */
-export async function newsSentiment({ ticker, topics, limit = 50, timeFrom } = {}) {
+export async function newsSentiment({ ticker, topics, limit = 50, timeFrom, plain = false } = {}) {
   const k = getKey(meta.key);
   if (!k) throw new SourceError(`${meta.key} is not set`, { kind: 'missing_key' });
-  const params = new URLSearchParams({ function: 'NEWS_SENTIMENT', limit: String(limit), sort: 'LATEST', apikey: k });
+  const params = new URLSearchParams({ function: 'NEWS_SENTIMENT', apikey: k });
+  if (!plain) { params.set('limit', String(limit)); params.set('sort', 'LATEST'); }
   if (ticker) params.set('tickers', ticker);
   if (topics) params.set('topics', topics);
   if (timeFrom) params.set('time_from', timeFrom);
   const json = await getJson(`${BASE}?${params}`);
   const notice = json.Information || json.Note;
-  if (notice) throw new SourceError(`rate limit or plan notice: ${String(notice).slice(0, 140)}`, { kind: 'rate_limit' });
+  if (notice && /premium endpoint/i.test(notice)) throw new SourceError('NEWS_SENTIMENT is reported as a premium endpoint for this key', { kind: 'premium' });
+  if (notice) throw new SourceError(`rate limit notice: ${String(notice).slice(0, 140)}`, { kind: 'rate_limit' });
   if (json['Error Message']) throw new SourceError(String(json['Error Message']).slice(0, 140), { kind: 'http' });
   if (!Array.isArray(json.feed)) throw new SourceError('unexpected response shape (no feed array)', { kind: 'parse' });
   // Keep scores, title, source, time and link. Summaries are dropped on purpose.
@@ -68,10 +70,19 @@ export function aggregateByTicker(feed, { minRelevance = 0.1 } = {}) {
 }
 
 export async function smoke() {
-  // One call only: the free key allows 25 a day.
-  const feed = await newsSentiment({ topics: 'financial_markets', limit: 50 });
+  // At most two calls: the free key allows 25 a day.
+  let feed;
+  let how = 'topic feed';
+  try {
+    feed = await newsSentiment({ topics: 'financial_markets', limit: 50 });
+  } catch (err) {
+    if (err.kind !== 'premium') throw err;
+    // Try the simplest form of the request before concluding the endpoint is closed to free keys.
+    how = 'single ticker, no extra parameters';
+    feed = await newsSentiment({ ticker: 'AAPL', plain: true });
+  }
   const agg = aggregateByTicker(feed);
-  const lines = [`Articles returned: ${feed.length} (1 of 25 daily requests used)`];
+  const lines = [`Articles returned: ${feed.length} (request form: ${how})`];
   lines.push(`Tickers with coverage in this feed: ${agg.length}`);
   for (const t of agg.slice(0, 5)) lines.push(`  ${t.ticker.padEnd(6)} ${String(t.articles).padStart(3)} articles, average tone ${t.tone >= 0 ? '+' : ''}${t.tone}`);
   return lines;

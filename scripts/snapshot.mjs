@@ -106,7 +106,7 @@ async function collectQuotes(symbols) {
 }
 
 // Headlines that read as advice are left out: MURMUR describes activity, it does not pass on tips.
-const ADVICE = /\b(stocks? to buy|buy now|should you buy|time to buy|top picks?|best stocks?|must[- ]own|price target)\b/i;
+const ADVICE = /\b(stocks? to (buy|sell|own|avoid)|buy now|sell now|should you (buy|sell)|time to (buy|sell)|(buy|sell) (call|rating|signal)|top picks?|best stocks?|must[- ]own|price targets?)\b/i;
 
 async function collect(date, mode) {
   const sources = [];
@@ -114,8 +114,9 @@ async function collect(date, mode) {
 
   // Quotes: index proxies, sector ETFs and the gold proxy in one pass.
   const symbols = [...INDICES.map((i) => i.symbol), ...SECTORS.map((s) => s.symbol), GOLD_PROXY.symbol];
-  const [quotes, fredRates, releases, news, earnings, feed, mentions] = await Promise.all([
+  const [quotes, treas, fredRates, releases, news, earnings, feed, mentions] = await Promise.all([
     collectQuotes(symbols),
+    guard('treasury', () => treasury.latestYields()),
     guard('fred', async () => Promise.all(Object.keys(fred.SERIES).map((id) => fred.latest(id)))),
     guard('fred', () => fred.releaseDates(date, addDays(date, 7))),
     guard('finnhub', () => finnhub.marketNews(25)),
@@ -125,7 +126,8 @@ async function collect(date, mode) {
   ]);
 
   note(quotes, 'Finnhub quotes');
-  note({ ...fredRates, source: 'fred' }, 'FRED rates');
+  note(treas, 'US Treasury yields');
+  note({ ...fredRates, source: 'fred' }, 'FRED (VIX, oil, release dates)');
   note({ ...feed, source: 'rss' }, 'RSS headlines');
   note(mentions, 'ApeWisdom');
 
@@ -154,16 +156,20 @@ async function collect(date, mode) {
     }
     : unavailable(quotes.error);
 
-  // Rates: FRED first. If FRED is down, yields fall back to the US Treasury's own curve.
-  let rates;
-  if (fredRates.ok) {
-    rates = { ok: true, items: fredRates.data.map((r) => ({ ...r })) };
-  } else {
-    const fallback = note(await guard('treasury', () => treasury.latestYields()), 'US Treasury yields (fallback)');
-    rates = fallback.ok
-      ? { ok: true, partial: true, note: 'FRED unavailable: yields from the US Treasury; VIX and oil unavailable.', items: Object.entries(fallback.data).map(([id, r]) => ({ id, ...r })) }
-      : unavailable(fredRates.error);
+  // Rates: yields straight from the US Treasury (fresher, and public domain); VIX and oil from FRED.
+  // Each side covers for the other: if the Treasury is down, FRED's yields are used instead.
+  const rateItems = [];
+  const fredById = new Map((fredRates.ok ? fredRates.data : []).map((r) => [r.id, r]));
+  for (const id of ['DGS10', 'DGS2']) {
+    if (treas.ok && treas.data[id]) rateItems.push({ id, ...treas.data[id] });
+    else if (fredById.has(id)) rateItems.push({ ...fredById.get(id) });
   }
+  for (const id of ['VIXCLS', 'DCOILWTICO']) if (fredById.has(id)) rateItems.push({ ...fredById.get(id) });
+  const missing = [!treas.ok && !fredRates.ok ? 'yields' : null, !fredRates.ok ? 'VIX and oil' : null].filter(Boolean);
+  let rates = rateItems.length
+    ? { ok: true, partial: missing.length > 0, note: missing.length ? `Unavailable for this snapshot: ${missing.join(', ')}.` : null, items: rateItems }
+    : unavailable(fredRates.error || treas.error);
+  if (!rates.ok && bySymbol.has(GOLD_PROXY.symbol)) rates = { ok: true, partial: true, note: 'Unavailable for this snapshot: yields, VIX and oil.', items: [] };
   if (rates.ok && bySymbol.has(GOLD_PROXY.symbol)) {
     const g = bySymbol.get(GOLD_PROXY.symbol);
     rates.items.push({ id: GOLD_PROXY.symbol, label: `${GOLD_PROXY.label} (${GOLD_PROXY.proxy})`, unit: '$', attribution: 'Finnhub', date: (g.asOf || '').slice(0, 10), value: g.last, change: g.change, changePct: g.changePct, proxy: true });

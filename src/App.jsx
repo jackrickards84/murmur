@@ -169,7 +169,7 @@ function Rates({ snap }) {
   return (
     <Block
       title="Rates & commodities" ok={b?.ok} what="Rates data" aside="end of day"
-      note={b?.note || 'Yields, VIX and oil are end-of-day values, so each tile shows its own date. Sources: Board of Governors, CBOE and EIA via FRED.'}
+      note={b?.note || 'End-of-day values, so each tile shows its own date. Yields from the US Treasury; VIX (CBOE) and oil (EIA) via FRED.'}
     >
       <div className="gauge-grid">
         {(b?.items || []).map((r) => (
@@ -375,7 +375,7 @@ function Signal({ snap }) {
           <ul>
             <li><b>Reddit spike:</b> at least {r.redditMinMentions} mentions in 24 hours and {r.redditRatio}× the baseline. {s.baselineNote}</li>
             <li><b>Wikipedia spike:</b> at least {r.wikiMinViews} views yesterday and {r.wikiRatio}× the prior 7-day average.</li>
-            <li><b>News coverage:</b> “rising” means {r.newsElevated} or more relevant articles in 24 hours; “quiet” means {r.newsQuiet} or fewer. This is a fixed bar, so large companies clear it most days.</li>
+            <li><b>News coverage:</b> “rising” means {r.newsElevated} or more company-news articles in 24 hours; “quiet” means {r.newsQuiet} or fewer. This is a fixed bar, so large companies clear it most days.</li>
             <li><b>Post-move:</b> the price had already moved {r.postMovePct}% or more, so the chatter is treated as participation.</li>
             <li><b>Tiers:</b> three sources rising is Three-source, two is Two-source, one is Single-source. An unavailable source cannot count.</li>
             <li><b>Caveats:</b> mention counts come from one small unofficial service, samples are small, and attention has no reliable link to which way a price goes next.</li>

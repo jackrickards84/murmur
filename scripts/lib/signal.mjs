@@ -6,8 +6,9 @@
 //                    Baseline = MURMUR's own trailing 7-day average once 3+ days are stored,
 //                    otherwise ApeWisdom's count from 24 hours earlier.
 //   Wikipedia spike  yesterday's pageviews >= 500 AND >= 1.5x the prior 7-day average.
-//   News elevated    >= 5 relevant articles in the last 24h (Alpha Vantage, relevance >= 0.3).
-//   News quiet       <= 1 relevant article in the last 24h.
+//   News elevated    >= 5 company-news articles in the last 24h (Finnhub).
+//   News quiet       <= 1 article in the last 24h.
+//   News tone        Alpha Vantage's score when that service is available; shown, never counted.
 //   Post-move        the share price already moved 5% or more in the session measured.
 //   Divergence       Reddit spike while news is quiet: retail attention ahead of the headlines.
 //   Scorecard        at the close, a morning flag "moved" if it finished 3% or more from the prior close.
@@ -160,7 +161,7 @@ export async function computeSignal({ date, mode, mentions, outDir, disabled = n
     .slice(0, RULES.maxCandidates);
 
   // 2. For each candidate: Wikipedia attention, news coverage and tone, price move, recent filings.
-  const status = { wikipedia: { ok: 0, fail: 0, error: null }, alphavantage: { ok: 0, fail: 0, error: null }, finnhub: { ok: 0, fail: 0, error: null }, edgar: { ok: 0, fail: 0, error: null } };
+  const status = { wikipedia: { ok: 0, fail: 0, error: null }, news: { ok: 0, fail: 0, error: null }, alphavantage: { ok: 0, fail: 0, error: null }, finnhub: { ok: 0, fail: 0, error: null }, edgar: { ok: 0, fail: 0, error: null } };
   const tally = (id, r) => { if (r.ok) status[id].ok += 1; else { status[id].fail += 1; status[id].error = r.error; } return r; };
   const since = addDays(date, -5);
   const flags = [];
@@ -169,8 +170,9 @@ export async function computeSignal({ date, mode, mentions, outDir, disabled = n
     const wikiTitle = WIKI_TITLES[c.ticker] || cleanName(c.name) || null;
     // Sequential on purpose: polite to the free services, and Alpha Vantage allows only a few calls a minute.
     const wiki = wikiTitle ? tally('wikipedia', await guard('wikipedia', () => wikipedia.pageviews(wikiTitle, 8))) : { ok: false };
+    const coverage = tally('news', await guard('finnhub', () => finnhub.companyNews(c.ticker, addDays(date, -1), date, 250)));
     const news = status.alphavantage.fail > 0 && status.alphavantage.ok === 0
-      ? { ok: false, error: status.alphavantage.error } // first call failed (limit or key): do not burn more requests
+      ? { ok: false, error: status.alphavantage.error } // first call failed (limit, key or plan): do not burn more requests
       : tally('alphavantage', await guard('alphavantage', () => alphavantage.newsSentiment({ ticker: c.ticker, limit: 50, timeFrom: avTimeFrom(24) })));
     const quote = tally('finnhub', await guard('finnhub', () => finnhub.quote(c.ticker)));
     const filed = status.edgar.fail > 0 && status.edgar.ok === 0
@@ -188,16 +190,19 @@ export async function computeSignal({ date, mode, mentions, outDir, disabled = n
       wikiFiring = wikiViews >= RULES.wikiMinViews && wikiRatio !== null && wikiRatio >= RULES.wikiRatio;
     }
 
-    // News coverage and tone
+    // News coverage (Finnhub company news, last 24 hours) and tone (Alpha Vantage, when available)
     let newsArticles = null, newsTone = null, newsFiring = null;
+    if (coverage.ok) {
+      const cutoff = Date.now() - 24 * 3600e3;
+      newsArticles = coverage.data.filter((a) => a.time && Date.parse(a.time) >= cutoff).length;
+      newsFiring = newsArticles >= RULES.newsElevated;
+    }
     if (news.ok) {
       const relevant = news.data
         .map((a) => a.tickers.find((t) => t.ticker === c.ticker))
         .filter((t) => t && t.relevance >= RULES.newsRelevance);
-      newsArticles = relevant.length;
-      const w = relevant.reduce((s, t) => s + t.relevance, 0);
-      newsTone = w ? round(relevant.reduce((s, t) => s + t.score * t.relevance, 0) / w, 3) : null;
-      newsFiring = newsArticles >= RULES.newsElevated;
+      const w = relevant.reduce((sum, t) => sum + t.relevance, 0);
+      newsTone = w ? round(relevant.reduce((sum, t) => sum + t.score * t.relevance, 0) / w, 3) : null;
     }
 
     const priceChangePct = quote.ok ? round(quote.data.changePct, 2) : null;
@@ -239,7 +244,7 @@ export async function computeSignal({ date, mode, mentions, outDir, disabled = n
   const order = { three: 0, two: 1, single: 2, post: 3 };
   flags.sort((a, b) => order[a.tier] - order[b.tier] || b.metrics.mentionsRatio - a.metrics.mentionsRatio);
 
-  const names = { wikipedia: 'Wikipedia pageviews', alphavantage: 'Alpha Vantage news tone', finnhub: 'Finnhub quotes (signal)', edgar: 'SEC EDGAR' };
+  const names = { wikipedia: 'Wikipedia pageviews', news: 'Finnhub company news', alphavantage: 'Alpha Vantage news tone', finnhub: 'Finnhub quotes (signal)', edgar: 'SEC EDGAR' };
   for (const [id, s] of Object.entries(status)) {
     if (s.ok + s.fail === 0) continue;
     sources.push({ id: `signal:${id}`, name: names[id], ok: s.ok > 0, ms: null, error: s.ok > 0 ? null : s.error, calls: s.ok + s.fail });
@@ -254,7 +259,7 @@ export async function computeSignal({ date, mode, mentions, outDir, disabled = n
       baselineNote: daysStored >= RULES.baselineMinDays
         ? `Mentions are compared with MURMUR's own ${Math.min(daysStored, 7)}-day average.`
         : `MURMUR has ${daysStored} day${daysStored === 1 ? '' : 's'} of its own history, so mentions are compared with the count 24 hours earlier until 3 days are stored.`,
-      available: { reddit: true, wikipedia: status.wikipedia.ok > 0, news: status.alphavantage.ok > 0, price: status.finnhub.ok > 0, filings: status.edgar.ok > 0 },
+      available: { reddit: true, wikipedia: status.wikipedia.ok > 0, news: status.news.ok > 0, tone: status.alphavantage.ok > 0, price: status.finnhub.ok > 0, filings: status.edgar.ok > 0 },
       flags,
     },
     sources,
