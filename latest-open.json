@@ -2,7 +2,7 @@
  "schema": 1,
  "mode": "open",
  "date": "2026-12-16",
- "generatedAt": "2026-12-16T21:00:44.599Z",
+ "generatedAt": "2026-12-16T21:09:34.537Z",
  "earlyClose": null,
  "indices": {
   "ok": true,
@@ -208,21 +208,11 @@
    },
    {
     "date": "2026-12-16",
-    "releaseId": 101,
-    "name": "FOMC Press Release"
-   },
-   {
-    "date": "2026-12-16",
     "releaseId": 13,
     "name": "G.17 Industrial Production and Capacity Utilization"
    }
   ],
   "upcoming": [
-   {
-    "date": "2026-12-17",
-    "releaseId": 101,
-    "name": "FOMC Press Release"
-   },
    {
     "date": "2026-12-17",
     "releaseId": 27,
@@ -235,28 +225,28 @@
    },
    {
     "date": "2026-12-18",
-    "releaseId": 101,
-    "name": "FOMC Press Release"
-   },
-   {
-    "date": "2026-12-18",
     "releaseId": 91,
     "name": "Surveys of Consumers"
    },
    {
-    "date": "2026-12-19",
-    "releaseId": 101,
-    "name": "FOMC Press Release"
+    "date": "2026-12-23",
+    "releaseId": 53,
+    "name": "Gross Domestic Product"
    },
    {
-    "date": "2026-12-20",
-    "releaseId": 101,
-    "name": "FOMC Press Release"
+    "date": "2026-12-23",
+    "releaseId": 27,
+    "name": "New Residential Construction"
    },
    {
-    "date": "2026-12-21",
-    "releaseId": 101,
-    "name": "FOMC Press Release"
+    "date": "2026-12-23",
+    "releaseId": 97,
+    "name": "New Residential Sales"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 54,
+    "name": "Personal Income and Outlays"
    }
   ],
   "nextSession": "2026-12-17",
@@ -353,171 +343,171 @@
   "items": [
    {
     "id": "h1",
+    "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
+    "source": "CNBC",
+    "time": "2026-12-16T21:06:02.000Z",
+    "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html"
+   },
+   {
+    "id": "h2",
+    "title": "Monitor These Indicators As Battering Ram Pounds Market",
+    "source": "Yahoo Finance",
+    "time": "2026-12-16T21:02:34.000Z",
+    "link": "https://finance.yahoo.com/m/01437c92-228f-3d14-b9e2-0a6b95625de7/monitor-these-indicators-as.html?.tsrc=rss"
+   },
+   {
+    "id": "h3",
     "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
     "source": "CNBC",
     "time": "2026-12-16T21:00:15.000Z",
     "link": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html"
    },
    {
-    "id": "h2",
+    "id": "h4",
+    "title": "Where Bruce Richards Is Finding Opportunities in Credit",
+    "source": "Bloomberg",
+    "time": "2026-12-16T20:59:33.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-16/where-bruce-richards-is-finding-opportunities-in-credit-video"
+   },
+   {
+    "id": "h5",
+    "title": "CarMax Privately Sells Non-Prime Auto Loans in Debut Transaction",
+    "source": "Bloomberg",
+    "time": "2026-12-16T20:58:40.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-16/carmax-privately-sells-non-prime-auto-loans-in-debut-transaction"
+   },
+   {
+    "id": "h6",
     "title": "Options Action: A massive trade just happened in Anthropic",
     "source": "CNBC",
     "time": "2026-12-16T20:56:25.000Z",
     "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html"
    },
    {
-    "id": "h3",
+    "id": "h7",
     "title": "Bruce Richards Sees 'Winner-Take-All' Market",
     "source": "Bloomberg",
     "time": "2026-12-16T20:52:19.000Z",
     "link": "https://www.bloomberg.com/news/videos/2026-12-16/bruce-richards-sees-winner-take-all-market-video"
    },
    {
-    "id": "h4",
+    "id": "h8",
     "title": "Update: Mega-Cap Chipmakers Push US Equity Indexes Higher Amid Rising Treasury Yields, Surging Dollar",
     "source": "Yahoo Finance",
     "time": "2026-12-16T20:52:03.000Z",
     "link": "https://finance.yahoo.com/markets/stocks/articles/mega-cap-chipmakers-push-us-205203931.html?.tsrc=rss"
    },
    {
-    "id": "h5",
+    "id": "h9",
     "title": "Illiquidity Risk Underappreciated in Alts: Yoseloff",
     "source": "Bloomberg",
     "time": "2026-12-16T20:48:21.000Z",
     "link": "https://www.bloomberg.com/news/videos/2026-12-16/illiquidity-risk-underappreciated-in-alts-yoseloff-video"
    },
    {
-    "id": "h6",
+    "id": "h10",
     "title": "Uber Is Planning to Launch a Credit Card for Loyal Members Again",
     "source": "WSJ",
     "time": "2026-12-16T20:46:00.000Z",
     "link": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=rss_markets_main"
    },
    {
-    "id": "h7",
+    "id": "h11",
     "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
     "source": "CNBC",
     "time": "2026-12-16T20:42:53.000Z",
     "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html"
    },
    {
-    "id": "h8",
+    "id": "h12",
     "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
     "source": "CNBC",
     "time": "2026-12-16T20:33:59.000Z",
     "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html"
    },
    {
-    "id": "h9",
+    "id": "h13",
     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
     "source": "CNBC",
     "time": "2026-12-16T20:33:01.000Z",
     "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html"
    },
    {
-    "id": "h10",
+    "id": "h14",
     "title": "New York AG James Launches Probe of Nvidia and Huang Scandal",
     "source": "Bloomberg",
     "time": "2026-12-16T20:29:12.000Z",
     "link": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal"
    },
    {
-    "id": "h11",
+    "id": "h15",
     "title": "US Sentinel Nuclear Missile Program Delayed by Five Years",
     "source": "Bloomberg",
     "time": "2026-12-16T20:23:27.000Z",
     "link": "https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years"
    },
    {
-    "id": "h12",
+    "id": "h16",
     "title": "Stock Market Today: Nasdaq Climbs As Micron Pops; Bitcoin Slide Weighs On Crypto Names (Live Coverage)",
     "source": "Yahoo Finance",
     "time": "2026-12-16T20:22:07.000Z",
     "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-nasdaq.html?.tsrc=rss"
    },
    {
-    "id": "h13",
-    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "source": "CNBC",
-    "time": "2026-12-16T20:13:36.000Z",
-    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html"
+    "id": "h17",
+    "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-16T20:17:22.000Z",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5"
    },
    {
-    "id": "h14",
+    "id": "h18",
+    "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-16T20:15:54.000Z",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5"
+   },
+   {
+    "id": "h19",
     "title": "It's Not a Great Time to Bring Companies to Market, Says Barclays' Turturici",
     "source": "Bloomberg",
     "time": "2026-12-16T20:11:59.000Z",
     "link": "https://www.bloomberg.com/news/videos/2026-12-16/market-volatility-complicates-ipo-decisions-turturici-video"
    },
    {
-    "id": "h15",
+    "id": "h20",
     "title": "S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%",
     "source": "Yahoo Finance",
     "time": "2026-12-16T19:52:43.000Z",
     "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-faces-shocking-reality-195243100.html?.tsrc=rss"
    },
    {
-    "id": "h16",
-    "title": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
-    "source": "Reuters",
-    "time": "2026-12-16T19:41:14.000Z",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5"
-   },
-   {
-    "id": "h17",
+    "id": "h21",
     "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
     "source": "CNBC",
     "time": "2026-12-16T19:40:34.000Z",
     "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html"
    },
    {
-    "id": "h18",
+    "id": "h22",
     "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
     "source": "CNBC",
     "time": "2026-12-16T19:37:50.000Z",
     "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
    },
    {
-    "id": "h19",
+    "id": "h23",
     "title": "A massive trade just happened in Anthropic. Watch Options Action live",
     "source": "CNBC",
     "time": "2026-12-16T19:28:56.000Z",
     "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html"
    },
    {
-    "id": "h20",
+    "id": "h24",
     "title": "Wednesday Rally Trims Weekly Losses as Semiconductor Gauge Jumps Over 5% on the Day",
     "source": "Yahoo Finance",
     "time": "2026-12-16T19:28:00.000Z",
     "link": "https://finance.yahoo.com/markets/stocks/articles/wednesday-rally-trims-weekly-losses-192800831.html?.tsrc=rss"
-   },
-   {
-    "id": "h21",
-    "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests - Reuters",
-    "source": "Reuters",
-    "time": "2026-12-16T19:04:39.000Z",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3JEa0ZUb01kcm9hNjNLRVV0QnFkR0ZEMFotQjQ0U2tVcUowek5rU3BwaU9aWGZTNHBrUTdVdFFDX3ppY2lRSGNQd0thQjhFd3E5OEczaUN1SjNQbU05dXgtUW56WlI5ZXQ2RUJsSEE0aVdCRUVvOU9CeVZfNy15RXByTlRMV1ZiSVlBdGV5dTA1UmlEaDdyaEItMW4zQWtsZXB1RmQxOHQ?oc=5"
-   },
-   {
-    "id": "h22",
-    "title": "Why Advanced Micro Devices Stock Is Up Today",
-    "source": "Yahoo Finance",
-    "time": "2026-12-16T18:55:01.000Z",
-    "link": "https://www.fool.com/investing/2026/12/16/why-advanced-micro-devices-stock-is-up-today/?.tsrc=rss"
-   },
-   {
-    "id": "h23",
-    "title": "Why This Quiet AI Manufacturing Stock Is the Best in the S&P 500 Today",
-    "source": "Yahoo Finance",
-    "time": "2026-12-16T18:51:00.000Z",
-    "link": "https://finance.yahoo.com/m/107afb0b-42b2-300c-9588-d58bbcc12583/why-this-quiet-ai.html?.tsrc=rss"
-   },
-   {
-    "id": "h24",
-    "title": "Israeli strike kills two Nepalese peacekeepers at UN facility in Syria, UN says - Reuters",
-    "source": "Reuters",
-    "time": "2026-12-16T18:49:31.000Z",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5"
    }
   ]
  },
@@ -536,7 +526,7 @@
    "scorecardMovePct": 3,
    "maxCandidates": 8
   },
-  "universe": 89,
+  "universe": 88,
   "baselineDaysStored": 0,
   "baselineNote": "MURMUR has 0 days of its own history, so mentions are compared with the count 24 hours earlier until 3 days are stored.",
   "available": {
@@ -562,10 +552,10 @@
     "divergence": false,
     "reading": "anticipation",
     "metrics": {
-     "mentions": 84,
+     "mentions": 82,
      "mentionsBaseline": 38,
      "mentionsBaselineKind": "24 hours earlier",
-     "mentionsRatio": 2.21,
+     "mentionsRatio": 2.16,
      "redditRank": 6,
      "wikiViews": 2538,
      "wikiBaseline": 2529,
@@ -610,10 +600,10 @@
     "divergence": false,
     "reading": "participation",
     "metrics": {
-     "mentions": 256,
-     "mentionsBaseline": 113,
+     "mentions": 261,
+     "mentionsBaseline": 119,
      "mentionsBaselineKind": "24 hours earlier",
-     "mentionsRatio": 2.27,
+     "mentionsRatio": 2.19,
      "redditRank": 3,
      "wikiViews": 929,
      "wikiBaseline": 879,
@@ -658,10 +648,10 @@
     "divergence": false,
     "reading": "participation",
     "metrics": {
-     "mentions": 116,
-     "mentionsBaseline": 60,
+     "mentions": 114,
+     "mentionsBaseline": 61,
      "mentionsBaselineKind": "24 hours earlier",
-     "mentionsRatio": 1.93,
+     "mentionsRatio": 1.87,
      "redditRank": 5,
      "wikiViews": 1293,
      "wikiBaseline": 1431,
@@ -708,46 +698,49 @@
  "scorecard": null,
  "brief": null,
  "ai": {
-  "model": null,
+  "model": "claude-sonnet-5-5",
   "ok": false,
-  "usage": null,
-  "costUsd": null,
-  "error": "skipped (--no-ai)"
+  "usage": {
+   "inputTokens": 3490,
+   "outputTokens": 1800
+  },
+  "costUsd": 0.02498,
+  "error": "Expected ',' or ']' after array element in JSON at position 1576"
  },
  "sources": [
   {
    "id": "finnhub",
    "name": "Finnhub quotes",
    "ok": true,
-   "ms": 366,
+   "ms": 404,
    "error": null
   },
   {
    "id": "treasury",
    "name": "US Treasury yields",
    "ok": true,
-   "ms": 323,
+   "ms": 267,
    "error": null
   },
   {
    "id": "fred",
    "name": "FRED (VIX, oil, release dates)",
    "ok": true,
-   "ms": 6903,
+   "ms": 454,
    "error": null
   },
   {
    "id": "rss",
    "name": "RSS headlines",
    "ok": true,
-   "ms": 564,
+   "ms": 775,
    "error": null
   },
   {
    "id": "apewisdom",
    "name": "ApeWisdom",
    "ok": true,
-   "ms": 623,
+   "ms": 581,
    "error": null
   },
   {
@@ -765,14 +758,6 @@
    "ms": null,
    "error": null,
    "calls": 3
-  },
-  {
-   "id": "signal:alphavantage",
-   "name": "Alpha Vantage news tone",
-   "ok": false,
-   "ms": null,
-   "error": "NEWS_SENTIMENT is reported as a premium endpoint for this key",
-   "calls": 1
   },
   {
    "id": "signal:finnhub",
@@ -795,7 +780,7 @@
    "name": "Claude brief",
    "ok": false,
    "ms": null,
-   "error": "skipped (--no-ai)"
+   "error": "Expected ',' or ']' after array element in JSON at position 1576"
   }
  ]
 }
