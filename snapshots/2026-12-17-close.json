@@ -1,0 +1,905 @@
+{
+ "schema": 1,
+ "mode": "close",
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T21:16:46.060Z",
+ "earlyClose": null,
+ "indices": {
+  "ok": true,
+  "asOf": "2026-12-17T21:00:00.000Z",
+  "note": "Index levels are shown through ETF proxies.",
+  "items": [
+   {
+    "symbol": "SPY",
+    "label": "S&P 500",
+    "proxy": "SPY ETF",
+    "last": 719.14,
+    "change": 22.99,
+    "changePct": 3.3024,
+    "open": 704.91,
+    "high": 719.24,
+    "low": 704.86,
+    "prevClose": 696.15,
+    "changeFromOpenPct": 2.02
+   },
+   {
+    "symbol": "QQQ",
+    "label": "Nasdaq 100",
+    "proxy": "QQQ ETF",
+    "last": 667.39,
+    "change": 28.45,
+    "changePct": 4.4527,
+    "open": 650.66,
+    "high": 667.68,
+    "low": 650.19,
+    "prevClose": 638.94,
+    "changeFromOpenPct": 2.57
+   },
+   {
+    "symbol": "DIA",
+    "label": "Dow Jones Industrial",
+    "proxy": "DIA ETF",
+    "last": 490.23,
+    "change": 10.8,
+    "changePct": 2.2527,
+    "open": 481.72,
+    "high": 490.36,
+    "low": 481.71,
+    "prevClose": 479.43,
+    "changeFromOpenPct": 1.77
+   },
+   {
+    "symbol": "IWM",
+    "label": "Russell 2000",
+    "proxy": "IWM ETF",
+    "last": 264.92,
+    "change": 6.38,
+    "changePct": 2.4677,
+    "open": 260.53,
+    "high": 264.94,
+    "low": 260.26,
+    "prevClose": 258.54,
+    "changeFromOpenPct": 1.69
+   }
+  ]
+ },
+ "sectors": {
+  "ok": true,
+  "asOf": "2026-12-17T21:00:00.000Z",
+  "items": [
+   {
+    "symbol": "XLK",
+    "name": "Information Technology",
+    "changePct": 5.711,
+    "changeFromOpenPct": 3.08
+   },
+   {
+    "symbol": "XLE",
+    "name": "Energy",
+    "changePct": 2.6228,
+    "changeFromOpenPct": 1.35
+   },
+   {
+    "symbol": "XLI",
+    "name": "Industrials",
+    "changePct": 2.1984,
+    "changeFromOpenPct": 1.5
+   },
+   {
+    "symbol": "XLC",
+    "name": "Communication Services",
+    "changePct": 2.1324,
+    "changeFromOpenPct": 1.42
+   },
+   {
+    "symbol": "XLF",
+    "name": "Financials",
+    "changePct": 2.0312,
+    "changeFromOpenPct": 1.67
+   },
+   {
+    "symbol": "XLU",
+    "name": "Utilities",
+    "changePct": 1.8112,
+    "changeFromOpenPct": 1.59
+   },
+   {
+    "symbol": "XLY",
+    "name": "Consumer Discretionary",
+    "changePct": 1.7912,
+    "changeFromOpenPct": 1.26
+   },
+   {
+    "symbol": "XLB",
+    "name": "Materials",
+    "changePct": 1.1055,
+    "changeFromOpenPct": 0.87
+   },
+   {
+    "symbol": "XLRE",
+    "name": "Real Estate",
+    "changePct": 1.0283,
+    "changeFromOpenPct": 1.54
+   },
+   {
+    "symbol": "XLV",
+    "name": "Health Care",
+    "changePct": 0.8279,
+    "changeFromOpenPct": 0.55
+   },
+   {
+    "symbol": "XLP",
+    "name": "Consumer Staples",
+    "changePct": 0.342,
+    "changeFromOpenPct": 1.11
+   }
+  ]
+ },
+ "rates": {
+  "ok": true,
+  "partial": false,
+  "note": null,
+  "items": [
+   {
+    "id": "DGS10",
+    "label": "10Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-17",
+    "value": 4.99,
+    "prevDate": "2026-12-16",
+    "prevValue": 4.9,
+    "change": 0.09
+   },
+   {
+    "id": "DGS2",
+    "label": "2Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-17",
+    "value": 4.81,
+    "prevDate": "2026-12-16",
+    "prevValue": 4.71,
+    "change": 0.1
+   },
+   {
+    "id": "VIXCLS",
+    "label": "CBOE VIX",
+    "unit": "index",
+    "attribution": "CBOE via FRED",
+    "date": "2026-12-16",
+    "value": 23.77,
+    "prevDate": "2026-12-15",
+    "prevValue": 25.4,
+    "change": -1.63
+   },
+   {
+    "id": "DCOILWTICO",
+    "label": "WTI Crude",
+    "unit": "$/bbl",
+    "attribution": "EIA via FRED",
+    "date": "2026-12-15",
+    "value": 77.73,
+    "prevDate": "2026-12-14",
+    "prevValue": 79.19,
+    "change": -1.46
+   },
+   {
+    "id": "GLD",
+    "label": "Gold (GLD ETF)",
+    "unit": "$",
+    "attribution": "Finnhub",
+    "date": "2026-12-17",
+    "value": 339.19,
+    "change": 4.1,
+    "changePct": 1.2236,
+    "proxy": true
+   }
+  ]
+ },
+ "calendar": {
+  "ok": true,
+  "note": "Release dates from FRED. Consensus estimates are not available from a free source.",
+  "today": [
+   {
+    "date": "2026-12-17",
+    "releaseId": 27,
+    "name": "New Residential Construction"
+   },
+   {
+    "date": "2026-12-17",
+    "releaseId": 180,
+    "name": "Unemployment Insurance Weekly Claims Report"
+   }
+  ],
+  "upcoming": [
+   {
+    "date": "2026-12-18",
+    "releaseId": 91,
+    "name": "Surveys of Consumers"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 53,
+    "name": "Gross Domestic Product"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 27,
+    "name": "New Residential Construction"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 97,
+    "name": "New Residential Sales"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 54,
+    "name": "Personal Income and Outlays"
+   },
+   {
+    "date": "2026-12-24",
+    "releaseId": 180,
+    "name": "Unemployment Insurance Weekly Claims Report"
+   }
+  ],
+  "nextSession": "2026-12-18",
+  "earnings": [
+   {
+    "symbol": "MU",
+    "hour": "amc",
+    "epsEstimate": 39.3884,
+    "epsActual": null
+   },
+   {
+    "symbol": "ACN",
+    "hour": "bmo",
+    "epsEstimate": 3.9838,
+    "epsActual": 4.06
+   },
+   {
+    "symbol": "KMX",
+    "hour": "bmo",
+    "epsEstimate": 0.4592,
+    "epsActual": 0.76
+   },
+   {
+    "symbol": "CTAS",
+    "hour": "bmo",
+    "epsEstimate": 1.3942,
+    "epsActual": 1.41
+   },
+   {
+    "symbol": "CAG",
+    "hour": "",
+    "epsEstimate": 0.3477,
+    "epsActual": null
+   },
+   {
+    "symbol": "PAYX",
+    "hour": "",
+    "epsEstimate": 1.2992,
+    "epsActual": null
+   },
+   {
+    "symbol": "FDS",
+    "hour": "bmo",
+    "epsEstimate": 5.0447,
+    "epsActual": 5.25
+   },
+   {
+    "symbol": "SCHL",
+    "hour": "amc",
+    "epsEstimate": 3.5904,
+    "epsActual": null
+   }
+  ]
+ },
+ "headlines": {
+  "ok": true,
+  "feeds": [
+   {
+    "feed": "wsj",
+    "source": "WSJ",
+    "ok": true,
+    "count": 61,
+    "error": null
+   },
+   {
+    "feed": "marketwatch",
+    "source": "MarketWatch",
+    "ok": true,
+    "count": 30,
+    "error": null
+   },
+   {
+    "feed": "bloomberg",
+    "source": "Bloomberg",
+    "ok": true,
+    "count": 20,
+    "error": null
+   },
+   {
+    "feed": "yahoo",
+    "source": "Yahoo Finance",
+    "ok": true,
+    "count": 18,
+    "error": null
+   },
+   {
+    "feed": "cnbc",
+    "source": "CNBC",
+    "ok": true,
+    "count": 30,
+    "error": null
+   }
+  ],
+  "items": [
+   {
+    "id": "h1",
+    "title": "Micron beats on earnings as revenue more than quadruples",
+    "source": "CNBC",
+    "time": "2026-12-17T21:15:37.000Z",
+    "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+   },
+   {
+    "id": "h2",
+    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+    "source": "CNBC",
+    "time": "2026-12-17T21:10:37.000Z",
+    "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+   },
+   {
+    "id": "h3",
+    "title": "Tech Stocks Surge",
+    "source": "WSJ",
+    "time": "2026-12-17T21:09:00.000Z",
+    "link": "https://www.wsj.com/finance/stocks/tech-stocks-surge-5a3528f9?mod=rss_markets_main"
+   },
+   {
+    "id": "h4",
+    "title": "3 Stocks I'd Buy Without Hesitation Even If the Market Crashes in 2027",
+    "source": "Yahoo Finance",
+    "time": "2026-12-17T21:00:00.000Z",
+    "link": "https://www.fool.com/investing/2026/12/17/3-stocks-i-d-buy-without-hesitation-even-if-the-market-crashes-in-2027/?.tsrc=rss"
+   },
+   {
+    "id": "h5",
+    "title": "Update: Chipmakers Propel US Equity Indexes Amid Surging Treasury Yields",
+    "source": "Yahoo Finance",
+    "time": "2026-12-17T20:57:33.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/chipmakers-propel-us-equity-indexes-205733962.html?.tsrc=rss"
+   },
+   {
+    "id": "h6",
+    "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+    "source": "CNBC",
+    "time": "2026-12-17T20:54:19.000Z",
+    "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html"
+   },
+   {
+    "id": "h7",
+    "title": "ETFs Just Had Their Biggest Year Ever",
+    "source": "Bloomberg",
+    "time": "2026-12-17T20:48:01.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever"
+   },
+   {
+    "id": "h8",
+    "title": "Yardeni Sees Bull Market Continuing Into 2027",
+    "source": "Bloomberg",
+    "time": "2026-12-17T20:47:40.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/yardeni-sees-bull-market-continuing-into-2027-video"
+   },
+   {
+    "id": "h9",
+    "title": "Epstein Veto, Lutnick Hearing Show Rifts Between Trump, GOP",
+    "source": "Bloomberg",
+    "time": "2026-12-17T20:42:00.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video"
+   },
+   {
+    "id": "h10",
+    "title": "Senators Probe ‘Favored’ SpaceX Treatment in Broadband Program",
+    "source": "Bloomberg",
+    "time": "2026-12-17T20:40:34.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program"
+   },
+   {
+    "id": "h11",
+    "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+    "source": "CNBC",
+    "time": "2026-12-17T20:37:04.000Z",
+    "link": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html"
+   },
+   {
+    "id": "h12",
+    "title": "Canadian yields surge as traders dump bonds and flock to stocks",
+    "source": "Yahoo Finance",
+    "time": "2026-12-17T20:33:31.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-surge-traders-dump-203331172.html?.tsrc=rss"
+   },
+   {
+    "id": "h13",
+    "title": "Citi Hires RBC’s Rosenbaum to Run Industrials Investment Banking",
+    "source": "Bloomberg",
+    "time": "2026-12-17T20:02:41.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-17/citi-hires-rbc-s-rosenbaum-to-run-industrials-investment-banking"
+   },
+   {
+    "id": "h14",
+    "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-17T20:01:35.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
+   },
+   {
+    "id": "h15",
+    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "source": "CNBC",
+    "time": "2026-12-17T19:40:59.000Z",
+    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+   },
+   {
+    "id": "h16",
+    "title": "The S&P 500 Could Do Something in December It Hasn't Done in 85 Years. Here’s What That Means for Investors",
+    "source": "Yahoo Finance",
+    "time": "2026-12-17T19:39:02.000Z",
+    "link": "https://www.fool.com/investing/2026/12/17/the-s-and-p-500-could-do-something-in-december-it-hasn-t-done-in-85-years-here-s-what-that-means-for-investors/?.tsrc=rss"
+   },
+   {
+    "id": "h17",
+    "title": "S&P 500 Nears A Slide Not Seen Since 1941",
+    "source": "Yahoo Finance",
+    "time": "2026-12-17T19:29:37.000Z",
+    "link": "https://www.trefis.com/stock/spy/articles/635644/sell-stocks-before-january-a-slide-not-seen-since-1941/2026-12-17?.tsrc=rss"
+   },
+   {
+    "id": "h18",
+    "title": "SPY Looks Cheaper, But Profits Did The Work",
+    "source": "Yahoo Finance",
+    "time": "2026-12-17T19:27:30.000Z",
+    "link": "https://www.trefis.com/stock/spy/articles/635402/spy-looks-cheaper-but-profits-did-the-work/2026-12-17?.tsrc=rss"
+   },
+   {
+    "id": "h19",
+    "title": "Nvidia options did something interesting during Lutnick's testimony",
+    "source": "CNBC",
+    "time": "2026-12-17T19:19:18.000Z",
+    "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html"
+   },
+   {
+    "id": "h20",
+    "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+    "source": "CNBC",
+    "time": "2026-12-17T19:15:04.000Z",
+    "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+   },
+   {
+    "id": "h21",
+    "title": "Update: Chipmakers Send US Equity Indexes Higher Amid Thin Trading Volumes, Soaring Treasury Yields",
+    "source": "Yahoo Finance",
+    "time": "2026-12-17T19:04:38.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/chipmakers-send-us-equity-indexes-190438028.html?.tsrc=rss"
+   },
+   {
+    "id": "h22",
+    "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-17T18:40:11.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5"
+   },
+   {
+    "id": "h23",
+    "title": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-17T18:39:28.000Z",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn?oc=5"
+   },
+   {
+    "id": "h24",
+    "title": "US Justice Dept may challenge new Epstein bill, Blanche says - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-17T18:27:32.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5"
+   }
+  ]
+ },
+ "signal": {
+  "ok": true,
+  "rules": {
+   "redditMinMentions": 30,
+   "redditRatio": 1.8,
+   "baselineMinDays": 3,
+   "wikiMinViews": 500,
+   "wikiRatio": 1.5,
+   "newsElevated": 5,
+   "newsQuiet": 1,
+   "newsRelevance": 0.3,
+   "postMovePct": 5,
+   "scorecardMovePct": 3,
+   "maxCandidates": 8
+  },
+  "universe": 89,
+  "baselineDaysStored": 1,
+  "baselineNote": "MURMUR has 1 day of its own history, so mentions are compared with the count 24 hours earlier until 3 days are stored.",
+  "available": {
+   "reddit": true,
+   "wikipedia": true,
+   "news": true,
+   "tone": false,
+   "price": true,
+   "filings": true
+  },
+  "flags": [
+   {
+    "ticker": "MRNA",
+    "name": "Moderna",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "sources": {
+     "reddit": true,
+     "wikipedia": false,
+     "news": true
+    },
+    "sourcesFiring": 2,
+    "divergence": false,
+    "reading": "participation",
+    "metrics": {
+     "mentions": 72,
+     "mentionsBaseline": 1,
+     "mentionsBaselineKind": "24 hours earlier",
+     "mentionsRatio": 72,
+     "redditRank": 6,
+     "wikiViews": 217,
+     "wikiBaseline": 186,
+     "wikiRatio": 1.17,
+     "newsArticles": 44,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": 9.61,
+     "priceSession": "today"
+    },
+    "filings": [
+     {
+      "form": "4",
+      "filed": "2026-12-15",
+      "link": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000230/xslF345X06/form4.xml"
+     }
+    ],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24MRNA"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=MRNA%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MRNA&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Moderna"
+     }
+    ]
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "sources": {
+     "reddit": true,
+     "wikipedia": true,
+     "news": true
+    },
+    "sourcesFiring": 3,
+    "divergence": false,
+    "reading": "participation",
+    "metrics": {
+     "mentions": 598,
+     "mentionsBaseline": 256,
+     "mentionsBaselineKind": "24 hours earlier",
+     "mentionsRatio": 2.34,
+     "redditRank": 2,
+     "wikiViews": 1358,
+     "wikiBaseline": 868,
+     "wikiRatio": 1.56,
+     "newsArticles": 136,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": 7.24,
+     "priceSession": "today"
+    },
+    "filings": [
+     {
+      "form": "8-K",
+      "filed": "2026-12-17",
+      "link": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
+     }
+    ],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24MU"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=MU%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MU&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Micron_Technology"
+     }
+    ]
+   },
+   {
+    "ticker": "NBIS",
+    "name": "Nebius",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "sources": {
+     "reddit": true,
+     "wikipedia": false,
+     "news": true
+    },
+    "sourcesFiring": 2,
+    "divergence": false,
+    "reading": "participation",
+    "metrics": {
+     "mentions": 35,
+     "mentionsBaseline": 18,
+     "mentionsBaselineKind": "24 hours earlier",
+     "mentionsRatio": 1.94,
+     "redditRank": 12,
+     "wikiViews": 31,
+     "wikiBaseline": 26,
+     "wikiRatio": 1.19,
+     "newsArticles": 10,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": 9.57,
+     "priceSession": "today"
+    },
+    "filings": [],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24NBIS"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=NBIS%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NBIS&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nebius"
+     }
+    ]
+   }
+  ]
+ },
+ "scorecard": {
+  "ok": true,
+  "threshold": 3,
+  "total": 2,
+  "moved": 2,
+  "note": "A flag counts as \"moved\" if the share finished 3% or more from its prior close, in either direction. Attention is not direction.",
+  "items": [
+   {
+    "ticker": "MRNA",
+    "name": "Moderna",
+    "tier": "two",
+    "tierLabel": "Two-source",
+    "divergence": false,
+    "dayMovePct": 9.61,
+    "fromOpenPct": -7.68,
+    "moved": true,
+    "result": "moved"
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "divergence": false,
+    "dayMovePct": 7.24,
+    "fromOpenPct": 5.29,
+    "moved": true,
+    "result": "moved"
+   }
+  ],
+  "record": {
+   "days": 2,
+   "total": 5,
+   "moved": 4
+  }
+ },
+ "brief": {
+  "headline": "Chipmakers Lift Stocks as Treasury Yields Climb",
+  "summary": "All four index proxies rose and finished above their opens: the Nasdaq 100 gained 4.45% on the day (2.57% from the open), the S&P 500 rose 3.30%, the Dow Jones Industrial 2.25% and the Russell 2000 2.47%. Information Technology led sectors with a 5.71% gain, followed by Energy at 2.62%, while Consumer Staples lagged at 0.34%. The 10-year Treasury yield rose to 4.99% and the 2-year to 4.81%.",
+  "catalyst": "Headlines point to chipmakers, including Micron's earnings, driving the gains, alongside rising Treasury yields and Middle East tanker attacks that coincided with a rise in oil prices.",
+  "watch": [
+   {
+    "title": "Surveys of Consumers",
+    "why": "Due Dec. 18, it is the next scheduled data release and offers a reading on household sentiment."
+   },
+   {
+    "title": "Treasury yields after the surge",
+    "why": "The 10-year reached 4.99% and headlines cite surging yields, so the next session shows whether the move continues."
+   },
+   {
+    "title": "Middle East tanker headlines",
+    "why": "Reports of Iranian tanker attacks coincided with higher oil prices, so further developments may affect Energy and crude."
+   }
+  ],
+  "themes": [
+   {
+    "theme": "Chipmakers lead the rally",
+    "frame": "Micron's results and chipmaker strength were cited as pulling the major indexes higher on the day.",
+    "headlineIds": [
+     "h1",
+     "h3",
+     "h5",
+     "h21"
+    ]
+   },
+   {
+    "theme": "Rising yields",
+    "frame": "Treasury and Canadian yields climbed as stocks rose, with thin trading volumes noted in one report.",
+    "headlineIds": [
+     "h12",
+     "h5",
+     "h21"
+    ]
+   },
+   {
+    "theme": "Oil and Middle East supply concerns",
+    "frame": "Reports of tanker attacks accompanied a roughly 4% rise in oil prices.",
+    "headlineIds": [
+     "h14",
+     "h22",
+     "h23"
+    ]
+   },
+   {
+    "theme": "Market milestones and outlook",
+    "frame": "Coverage looked at year-end index history, record ETF activity and one strategist's view on 2027.",
+    "headlineIds": [
+     "h7",
+     "h8",
+     "h16",
+     "h17"
+    ]
+   }
+  ],
+  "chatter": [
+   {
+    "ticker": "MRNA",
+    "note": "Reddit mentions stood at 72, 72 times baseline, with 44 news articles in 24 hours. The stock rose 9.61% on the day.",
+    "caution": "Mention counts show attention, not direction, and do not explain the price move."
+   },
+   {
+    "ticker": "MU",
+    "note": "Reddit mentions reached 598, 2.34 times baseline, with 136 news articles and a recent 8-K filing. The stock rose 7.24%.",
+    "caution": "Higher attention does not indicate what the price will do next."
+   },
+   {
+    "ticker": "NBIS",
+    "note": "Reddit mentions were 35, 1.94 times baseline, with 10 news articles in 24 hours. The stock rose 9.57% on the day.",
+    "caution": "Small mention counts are noisy and say nothing about future price direction."
+   }
+  ],
+  "changes": [
+   "Micron reported after the morning brief flagged it; the stock ended the day up 7.24%, and Information Technology gained 5.71% versus 2.99% at the prior close.",
+   "The 10-year yield reached 4.99% and the 2-year 4.81%, up from 4.90% and 4.71% in the morning brief.",
+   "Energy rose 2.62% as a headline reported oil settling up 4% on tanker attack concerns."
+  ]
+ },
+ "ai": {
+  "model": "claude-sonnet-5-5",
+  "ok": true,
+  "billed": true,
+  "usage": {
+   "inputTokens": 3965,
+   "outputTokens": 1169
+  },
+  "costUsd": 0.01962,
+  "error": null
+ },
+ "sources": [
+  {
+   "id": "finnhub",
+   "name": "Finnhub quotes",
+   "ok": true,
+   "ms": 477,
+   "error": null
+  },
+  {
+   "id": "treasury",
+   "name": "US Treasury yields",
+   "ok": true,
+   "ms": 99,
+   "error": null
+  },
+  {
+   "id": "fred",
+   "name": "FRED (VIX, oil, release dates)",
+   "ok": true,
+   "ms": 362,
+   "error": null
+  },
+  {
+   "id": "rss",
+   "name": "RSS headlines",
+   "ok": true,
+   "ms": 389,
+   "error": null
+  },
+  {
+   "id": "apewisdom",
+   "name": "ApeWisdom",
+   "ok": true,
+   "ms": 395,
+   "error": null
+  },
+  {
+   "id": "signal:wikipedia",
+   "name": "Wikipedia pageviews",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "signal:news",
+   "name": "Finnhub company news",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "signal:finnhub",
+   "name": "Finnhub quotes (signal)",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "signal:edgar",
+   "name": "SEC EDGAR",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "scorecard:finnhub",
+   "name": "Finnhub quotes (scorecard)",
+   "ok": true,
+   "ms": null,
+   "error": null
+  },
+  {
+   "id": "anthropic",
+   "name": "Claude brief",
+   "ok": true,
+   "ms": null,
+   "error": null
+  }
+ ]
+}
