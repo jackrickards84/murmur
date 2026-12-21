@@ -1,137 +1,137 @@
 {
  "schema": 1,
  "mode": "open",
- "date": "2026-12-18",
- "generatedAt": "2026-12-18T13:57:05.066Z",
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T14:06:14.330Z",
  "earlyClose": null,
  "indices": {
   "ok": true,
-  "asOf": "2026-12-17T21:00:00.000Z",
+  "asOf": "2026-12-18T21:00:00.000Z",
   "note": "Index levels are shown through ETF proxies.",
   "items": [
    {
     "symbol": "SPY",
     "label": "S&P 500",
     "proxy": "SPY ETF",
-    "last": 719.14,
-    "change": 22.99,
-    "changePct": 3.3024,
-    "open": 704.91,
-    "high": 719.24,
-    "low": 704.86,
-    "prevClose": 696.15,
-    "changeFromOpenPct": 2.02
+    "last": 727.39,
+    "change": 8.25,
+    "changePct": 1.1472,
+    "open": 716.97,
+    "high": 728.45,
+    "low": 714.69,
+    "prevClose": 719.14,
+    "changeFromOpenPct": 1.45
    },
    {
     "symbol": "QQQ",
     "label": "Nasdaq 100",
     "proxy": "QQQ ETF",
-    "last": 667.39,
-    "change": 28.45,
-    "changePct": 4.4527,
-    "open": 650.66,
-    "high": 667.68,
-    "low": 650.19,
-    "prevClose": 638.94,
-    "changeFromOpenPct": 2.57
+    "last": 677.9,
+    "change": 10.51,
+    "changePct": 1.5748,
+    "open": 664.875,
+    "high": 678,
+    "low": 663.33,
+    "prevClose": 667.39,
+    "changeFromOpenPct": 1.96
    },
    {
     "symbol": "DIA",
     "label": "Dow Jones Industrial",
     "proxy": "DIA ETF",
-    "last": 490.23,
-    "change": 10.8,
-    "changePct": 2.2527,
-    "open": 481.72,
-    "high": 490.36,
-    "low": 481.71,
-    "prevClose": 479.43,
-    "changeFromOpenPct": 1.77
+    "last": 495.34,
+    "change": 5.11,
+    "changePct": 1.0424,
+    "open": 489.81,
+    "high": 497.79,
+    "low": 489.37,
+    "prevClose": 490.23,
+    "changeFromOpenPct": 1.13
    },
    {
     "symbol": "IWM",
     "label": "Russell 2000",
     "proxy": "IWM ETF",
-    "last": 264.92,
-    "change": 6.38,
-    "changePct": 2.4677,
-    "open": 260.53,
-    "high": 264.94,
-    "low": 260.26,
-    "prevClose": 258.54,
-    "changeFromOpenPct": 1.69
+    "last": 266.81,
+    "change": 1.89,
+    "changePct": 0.7134,
+    "open": 264.36,
+    "high": 268.25,
+    "low": 263.77,
+    "prevClose": 264.92,
+    "changeFromOpenPct": 0.93
    }
   ]
  },
  "sectors": {
   "ok": true,
-  "asOf": "2026-12-17T21:00:00.000Z",
+  "asOf": "2026-12-18T21:00:00.000Z",
   "items": [
    {
-    "symbol": "XLK",
-    "name": "Information Technology",
-    "changePct": 5.711,
-    "changeFromOpenPct": 3.08
+    "symbol": "XLC",
+    "name": "Communication Services",
+    "changePct": 2.5828,
+    "changeFromOpenPct": 2.01
    },
    {
     "symbol": "XLE",
     "name": "Energy",
-    "changePct": 2.6228,
-    "changeFromOpenPct": 1.35
-   },
-   {
-    "symbol": "XLI",
-    "name": "Industrials",
-    "changePct": 2.1984,
-    "changeFromOpenPct": 1.5
-   },
-   {
-    "symbol": "XLC",
-    "name": "Communication Services",
-    "changePct": 2.1324,
-    "changeFromOpenPct": 1.42
-   },
-   {
-    "symbol": "XLF",
-    "name": "Financials",
-    "changePct": 2.0312,
-    "changeFromOpenPct": 1.67
-   },
-   {
-    "symbol": "XLU",
-    "name": "Utilities",
-    "changePct": 1.8112,
-    "changeFromOpenPct": 1.59
+    "changePct": 2.3173,
+    "changeFromOpenPct": 1.4
    },
    {
     "symbol": "XLY",
     "name": "Consumer Discretionary",
-    "changePct": 1.7912,
-    "changeFromOpenPct": 1.26
+    "changePct": 2.0024,
+    "changeFromOpenPct": 1.76
    },
    {
-    "symbol": "XLB",
-    "name": "Materials",
-    "changePct": 1.1055,
-    "changeFromOpenPct": 0.87
+    "symbol": "XLK",
+    "name": "Information Technology",
+    "changePct": 1.686,
+    "changeFromOpenPct": 2.03
    },
    {
-    "symbol": "XLRE",
-    "name": "Real Estate",
-    "changePct": 1.0283,
-    "changeFromOpenPct": 1.54
-   },
-   {
-    "symbol": "XLV",
-    "name": "Health Care",
-    "changePct": 0.8279,
-    "changeFromOpenPct": 0.55
+    "symbol": "XLI",
+    "name": "Industrials",
+    "changePct": 1.43,
+    "changeFromOpenPct": 1.25
    },
    {
     "symbol": "XLP",
     "name": "Consumer Staples",
-    "changePct": 0.342,
-    "changeFromOpenPct": 1.11
+    "changePct": 1.2724,
+    "changeFromOpenPct": 0.73
+   },
+   {
+    "symbol": "XLF",
+    "name": "Financials",
+    "changePct": 1.2166,
+    "changeFromOpenPct": 0.9
+   },
+   {
+    "symbol": "XLB",
+    "name": "Materials",
+    "changePct": 1.0109,
+    "changeFromOpenPct": 0.95
+   },
+   {
+    "symbol": "XLU",
+    "name": "Utilities",
+    "changePct": 0.5852,
+    "changeFromOpenPct": 0.4
+   },
+   {
+    "symbol": "XLRE",
+    "name": "Real Estate",
+    "changePct": 0.2036,
+    "changeFromOpenPct": 0.11
+   },
+   {
+    "symbol": "XLV",
+    "name": "Health Care",
+    "changePct": 0.135,
+    "changeFromOpenPct": -0.1
    }
   ]
  },
@@ -145,33 +145,33 @@
     "label": "10Y Treasury",
     "unit": "%",
     "attribution": "US Treasury",
-    "date": "2026-12-17",
-    "value": 4.99,
-    "prevDate": "2026-12-16",
-    "prevValue": 4.9,
-    "change": 0.09
+    "date": "2026-12-18",
+    "value": 4.98,
+    "prevDate": "2026-12-17",
+    "prevValue": 4.99,
+    "change": -0.01
    },
    {
     "id": "DGS2",
     "label": "2Y Treasury",
     "unit": "%",
     "attribution": "US Treasury",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "value": 4.81,
-    "prevDate": "2026-12-16",
-    "prevValue": 4.71,
-    "change": 0.1
+    "prevDate": "2026-12-17",
+    "prevValue": 4.81,
+    "change": 0
    },
    {
     "id": "VIXCLS",
     "label": "CBOE VIX",
     "unit": "index",
     "attribution": "CBOE via FRED",
-    "date": "2026-12-16",
-    "value": 23.77,
-    "prevDate": "2026-12-15",
-    "prevValue": 25.4,
-    "change": -1.63
+    "date": "2026-12-17",
+    "value": 20.38,
+    "prevDate": "2026-12-16",
+    "prevValue": 23.77,
+    "change": -3.39
    },
    {
     "id": "DCOILWTICO",
@@ -189,10 +189,10 @@
     "label": "Gold (GLD ETF)",
     "unit": "$",
     "attribution": "Finnhub",
-    "date": "2026-12-17",
-    "value": 339.19,
-    "change": 4.1,
-    "changePct": 1.2236,
+    "date": "2026-12-18",
+    "value": 333.99,
+    "change": -5.2,
+    "changePct": -1.5331,
     "proxy": true
    }
   ]
@@ -200,13 +200,7 @@
  "calendar": {
   "ok": true,
   "note": "Release dates from FRED. Consensus estimates are not available from a free source.",
-  "today": [
-   {
-    "date": "2026-12-18",
-    "releaseId": 91,
-    "name": "Surveys of Consumers"
-   }
-  ],
+  "today": [],
   "upcoming": [
    {
     "date": "2026-12-23",
@@ -232,30 +226,59 @@
     "date": "2026-12-24",
     "releaseId": 180,
     "name": "Unemployment Insurance Weekly Claims Report"
+   },
+   {
+    "date": "2026-12-28",
+    "releaseId": 435,
+    "name": "Advance Economic Indicators"
    }
   ],
-  "nextSession": "2026-12-21",
+  "nextSession": "2026-12-22",
   "earnings": [
    {
-    "symbol": "CCL",
+    "symbol": "EBF",
     "hour": "bmo",
-    "epsEstimate": 0.224,
+    "epsEstimate": 0.404,
+    "epsActual": 0.39
+   },
+   {
+    "symbol": "MSS",
+    "hour": "",
+    "epsEstimate": 0.5757,
     "epsActual": null
    },
    {
-    "symbol": "DRI",
-    "hour": "bmo",
-    "epsEstimate": 2.283,
-    "epsActual": 2.21
+    "symbol": "OCC",
+    "hour": "",
+    "epsEstimate": 0.2222,
+    "epsActual": null
    },
    {
-    "symbol": "WGO",
-    "hour": "bmo",
-    "epsEstimate": 0.3373,
-    "epsActual": 0.22
+    "symbol": "MSS",
+    "hour": "",
+    "epsEstimate": 0.202,
+    "epsActual": null
    },
    {
-    "symbol": "SIF",
+    "symbol": "OPXS",
+    "hour": "",
+    "epsEstimate": 0.2754,
+    "epsActual": null
+   },
+   {
+    "symbol": "CTXR",
+    "hour": "amc",
+    "epsEstimate": -0.4182,
+    "epsActual": null
+   },
+   {
+    "symbol": "AIMUF",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "AOREF",
     "hour": "",
     "epsEstimate": null,
     "epsActual": null
@@ -290,7 +313,7 @@
     "feed": "yahoo",
     "source": "Yahoo Finance",
     "ok": true,
-    "count": 18,
+    "count": 20,
     "error": null
    },
    {
@@ -304,171 +327,171 @@
   "items": [
    {
     "id": "h1",
-    "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+    "title": "Treasury yields rise as holiday-shortened week begins",
     "source": "CNBC",
-    "time": "2026-12-18T13:49:13.000Z",
-    "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+    "time": "2026-12-21T14:05:11.000Z",
+    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
    },
    {
     "id": "h2",
-    "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+    "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
     "source": "CNBC",
-    "time": "2026-12-18T13:41:33.000Z",
-    "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+    "time": "2026-12-21T13:53:03.000Z",
+    "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html"
    },
    {
     "id": "h3",
-    "title": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says",
+    "title": "US Stock Futures Rise as Megacap Tech Fuels Year-End Rally Hopes",
     "source": "Bloomberg",
-    "time": "2026-12-18T13:40:29.000Z",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video"
+    "time": "2026-12-21T13:48:08.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes"
    },
    {
     "id": "h4",
-    "title": "Recession Followed 5 Times: S&P 500 After Global Hikes",
-    "source": "Yahoo Finance",
-    "time": "2026-12-18T13:38:46.000Z",
-    "link": "https://www.trefis.com/stock/spy/articles/635659/all-four-big-central-banks-raised-rates-within-six-months-a-recession-followed-all-5-times/2026-12-18?.tsrc=rss"
+    "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+    "source": "CNBC",
+    "time": "2026-12-21T13:45:01.000Z",
+    "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
    },
    {
     "id": "h5",
-    "title": "What Sent Applied Digital Stock Higher?",
-    "source": "Yahoo Finance",
-    "time": "2026-12-18T13:38:46.000Z",
-    "link": "https://www.trefis.com/stock/apld/articles/636686/what-sent-applied-digital-stock-higher-2/2026-12-18?.tsrc=rss"
+    "title": "Big Pharma Deals to Keep Biotech IPO Activity Soaring in 2027",
+    "source": "Bloomberg",
+    "time": "2026-12-21T13:30:00.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/big-pharma-deals-to-keep-biotech-ipo-activity-soaring-in-2027"
    },
    {
     "id": "h6",
-    "title": "Democrats Take Congress: The S&P 500's Midterm Record",
+    "title": "Cheniere to Ring Opening Bell at the New York Stock Exchange",
     "source": "Yahoo Finance",
-    "time": "2026-12-18T13:36:37.000Z",
-    "link": "https://www.trefis.com/stock/spy/articles/635456/sell-the-s-p-500-before-democrats-take-congress/2026-12-18?.tsrc=rss"
+    "time": "2026-12-21T13:30:00.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cheniere-ring-opening-bell-york-133000535.html?.tsrc=rss"
    },
    {
     "id": "h7",
-    "title": "Canada Retail Sales Set to Cool as Autos Fall, Gas Prices Ease",
-    "source": "Bloomberg",
-    "time": "2026-12-18T13:30:02.000Z",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease"
+    "title": "Nuclear stocks rally as AI funding fears ease, Wedbush says",
+    "source": "Yahoo Finance",
+    "time": "2026-12-21T13:30:00.000Z",
+    "link": "https://www.proactiveinvestors.com/companies/news/1103896/nuclear-stocks-rally-as-ai-funding-fears-ease-wedbush-says-1103896.html?.tsrc=rss"
    },
    {
     "id": "h8",
-    "title": "Treasuries Trail Cash in Worst Stretch in More Than Four Decades",
+    "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Rise Ever-Higher",
     "source": "Bloomberg",
-    "time": "2026-12-18T13:30:00.000Z",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/treasuries-trail-cash-in-worst-stretch-in-more-than-four-decades"
+    "time": "2026-12-21T13:15:00.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher"
    },
    {
     "id": "h9",
-    "title": "Wall Street Discovers Haven Status of Once-Riskiest Stocks",
+    "title": "Eni’s Next LNG Ship in Mozambique to Share World-Biggest Title",
     "source": "Bloomberg",
-    "time": "2026-12-18T13:29:45.000Z",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-discovers-haven-status-of-once-riskiest-stocks"
+    "time": "2026-12-21T13:14:33.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/eni-s-next-lng-ship-in-mozambique-to-share-world-biggest-title"
    },
    {
     "id": "h10",
-    "title": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth",
+    "title": "Bitcoin (BTC) Weakens as AI Stock Rebound Bypasses Digital Assets",
     "source": "Bloomberg",
-    "time": "2026-12-18T13:26:16.000Z",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/klarna-faces-jump-in-regulatory-burden-on-swedish-deposit-growth"
+    "time": "2026-12-21T13:13:58.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-btc-weakens-as-ai-stock-rebound-bypasses-digital-assets"
    },
    {
     "id": "h11",
-    "title": "Veteran Strategist Flags Rare S&P 500 Pattern for 2027",
+    "title": "US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odds And Inflation Test",
     "source": "Yahoo Finance",
-    "time": "2026-12-18T13:25:54.000Z",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/veteran-strategist-flags-rare-p-132554588.html?.tsrc=rss"
+    "time": "2026-12-21T13:07:56.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130756097.html?.tsrc=rss"
    },
    {
     "id": "h12",
-    "title": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
-    "source": "CNBC",
-    "time": "2026-12-18T13:21:41.000Z",
-    "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+    "title": "Applebee’s Owner Dine Brands Faces New Activist Call for Sale",
+    "source": "Bloomberg",
+    "time": "2026-12-21T13:00:19.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-21/applebee-s-owner-dine-brands-faces-new-activist-call-for-sale"
    },
    {
     "id": "h13",
-    "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
+    "title": "How wealthy investors use stock-market volatility to save on taxes",
     "source": "CNBC",
-    "time": "2026-12-18T13:15:02.000Z",
-    "link": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html"
+    "time": "2026-12-21T13:00:01.000Z",
+    "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html"
    },
    {
     "id": "h14",
-    "title": "US Stock Market Today: S&P 500 Futures Ease As Rising Yields Test Risk Appetite",
+    "title": "What is the 'January Barometer' and can it predict the stock market in 2027?",
     "source": "Yahoo Finance",
-    "time": "2026-12-18T13:10:48.000Z",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131048771.html?.tsrc=rss"
+    "time": "2026-12-21T12:50:23.000Z",
+    "link": "https://www.euronews.com/2026/12/21/what-is-the-january-barometer-and-can-it-predict-the-stock-market-in-2027?.tsrc=rss"
    },
    {
     "id": "h15",
-    "title": "SPY Rose 3% Thursday. Most Second Rallies Have Failed",
+    "title": "8 Losing Months and Still a Winning Year? It Would Be an S&P 500 First Since at Least 1928",
     "source": "Yahoo Finance",
-    "time": "2026-12-18T13:10:17.000Z",
-    "link": "https://www.trefis.com/stock/spy/articles/636170/stocks-jumped-3-thursday-after-one-failed-rally-the-next-failed-8-of-11-times/2026-12-18?.tsrc=rss"
+    "time": "2026-12-21T12:47:06.000Z",
+    "link": "https://247wallst.com/investing/2026/12/21/8-losing-months-and-still-a-winning-year-it-would-be-an-sp-500-first-since-at-least-1928/?.tsrc=rss"
    },
    {
     "id": "h16",
-    "title": "US Stock Futures Slip as Micron’s Outlook Cools AI Fervor",
-    "source": "Bloomberg",
-    "time": "2026-12-18T13:04:10.000Z",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm"
+    "title": "Holiday-week market watchlist: PCE, thin liquidity, and key S&P 500 levels",
+    "source": "Yahoo Finance",
+    "time": "2026-12-21T12:43:06.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/holiday-week-market-watchlist-pce-124306440.html?.tsrc=rss"
    },
    {
     "id": "h17",
-    "title": "Trump Vs. Warsh: SPY Owners' Real Risk Is Inflation",
+    "title": "Dow Jones, Nasdaq, S&P 500 weekly preview: PCE data could shape year-end rally",
     "source": "Yahoo Finance",
-    "time": "2026-12-18T13:03:57.000Z",
-    "link": "https://www.trefis.com/stock/spy/articles/636206/trump-vs-warsh-stocks-rose-in-3-of-4-past-fights-the-risk-was-inflation/2026-12-18?.tsrc=rss"
+    "time": "2026-12-21T12:42:12.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-124212621.html?.tsrc=rss"
    },
    {
     "id": "h18",
-    "title": "Markets May Have Priced-in Too Much on Fed Hikes, Says Rabobank’s Foley",
-    "source": "Bloomberg",
-    "time": "2026-12-18T13:03:08.000Z",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video"
+    "title": "VALU's Q2 Earnings Decline Y/Y Due to Subscription Declines",
+    "source": "Yahoo Finance",
+    "time": "2026-12-21T12:39:00.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/valus-q2-earnings-decline-y-123900729.html?.tsrc=rss"
    },
    {
     "id": "h19",
-    "title": "XLU Fell Less In 7 Of 9 Market Falls",
-    "source": "Yahoo Finance",
-    "time": "2026-12-18T13:01:49.000Z",
-    "link": "https://www.trefis.com/stock/xlu/articles/636188/xlu-fell-less-in-7-of-9-s-p-500-falls-it-also-fell-16-while-stocks-rose/2026-12-18?.tsrc=rss"
+    "title": "Stocks post gains as investors weigh AI, inflation risks - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-21T12:36:19.000Z",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5"
    },
    {
     "id": "h20",
-    "title": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry - Reuters",
-    "source": "Reuters",
-    "time": "2026-12-18T12:33:37.000Z",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5"
+    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    "source": "CNBC",
+    "time": "2026-12-21T12:26:24.000Z",
+    "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
    },
    {
     "id": "h21",
-    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "source": "CNBC",
-    "time": "2026-12-18T12:10:24.000Z",
-    "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+    "title": "Oil prices stable as caution remains over Middle East backdrop - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-21T12:22:28.000Z",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"
    },
    {
     "id": "h22",
-    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-    "source": "CNBC",
-    "time": "2026-12-18T12:00:01.000Z",
-    "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+    "title": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+    "source": "WSJ",
+    "time": "2026-12-21T12:06:00.000Z",
+    "link": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main"
    },
    {
     "id": "h23",
-    "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-    "source": "CNBC",
-    "time": "2026-12-18T11:51:24.000Z",
-    "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html"
+    "title": "The Mighty Dollar Will Dent Corporate Profits",
+    "source": "WSJ",
+    "time": "2026-12-21T11:41:00.000Z",
+    "link": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9?mod=rss_markets_main"
    },
    {
     "id": "h24",
-    "title": "Housing Looks Awful. These Housing-Related Stocks Don’t.",
-    "source": "WSJ",
-    "time": "2026-12-18T11:43:00.000Z",
-    "link": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main"
+    "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-21T11:24:40.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
    }
   ]
  },
@@ -487,267 +510,90 @@
    "scorecardMovePct": 3,
    "maxCandidates": 8
   },
-  "universe": 88,
-  "baselineDaysStored": 2,
-  "baselineNote": "MURMUR has 2 days of its own history, so mentions are compared with the count 24 hours earlier until 3 days are stored.",
+  "universe": 90,
+  "baselineDaysStored": 3,
+  "baselineNote": "Mentions are compared with MURMUR's own 3-day average.",
   "available": {
    "reddit": true,
-   "wikipedia": true,
-   "news": true,
+   "wikipedia": false,
+   "news": false,
    "tone": false,
-   "price": true,
-   "filings": true
+   "price": false,
+   "filings": false
   },
-  "flags": [
-   {
-    "ticker": "NKE",
-    "name": "Nike",
-    "tier": "two",
-    "tierLabel": "Two-source",
-    "sources": {
-     "reddit": true,
-     "wikipedia": false,
-     "news": true
-    },
-    "sourcesFiring": 2,
-    "divergence": false,
-    "reading": "anticipation",
-    "metrics": {
-     "mentions": 36,
-     "mentionsBaseline": 2,
-     "mentionsBaselineKind": "24 hours earlier",
-     "mentionsRatio": 18,
-     "redditRank": 11,
-     "wikiViews": 1541,
-     "wikiBaseline": 1582,
-     "wikiRatio": 0.97,
-     "newsArticles": 36,
-     "newsTone": null,
-     "newsToneLabel": null,
-     "priceChangePct": 1.25,
-     "priceSession": "prior session"
-    },
-    "filings": [
-     {
-      "form": "8-K",
-      "filed": "2026-12-17",
-      "link": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/nke-20261217.htm"
-     }
-    ],
-    "links": [
-     {
-      "label": "Reddit search",
-      "url": "https://www.reddit.com/search/?q=%24NKE"
-     },
-     {
-      "label": "News",
-      "url": "https://news.google.com/search?q=NKE%20stock"
-     },
-     {
-      "label": "SEC filings",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=NKE&type=&dateb=&owner=include&count=40"
-     },
-     {
-      "label": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Nike%2C_Inc."
-     }
-    ]
-   },
-   {
-    "ticker": "SNDK",
-    "name": "Sandisk",
-    "tier": "two",
-    "tierLabel": "Two-source",
-    "sources": {
-     "reddit": true,
-     "wikipedia": false,
-     "news": true
-    },
-    "sourcesFiring": 2,
-    "divergence": false,
-    "reading": "anticipation",
-    "metrics": {
-     "mentions": 57,
-     "mentionsBaseline": 28,
-     "mentionsBaselineKind": "24 hours earlier",
-     "mentionsRatio": 2.04,
-     "redditRank": 7,
-     "wikiViews": 374,
-     "wikiBaseline": 342,
-     "wikiRatio": 1.09,
-     "newsArticles": 34,
-     "newsTone": null,
-     "newsToneLabel": null,
-     "priceChangePct": 4.93,
-     "priceSession": "prior session"
-    },
-    "filings": [],
-    "links": [
-     {
-      "label": "Reddit search",
-      "url": "https://www.reddit.com/search/?q=%24SNDK"
-     },
-     {
-      "label": "News",
-      "url": "https://news.google.com/search?q=SNDK%20stock"
-     },
-     {
-      "label": "SEC filings",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SNDK&type=&dateb=&owner=include&count=40"
-     },
-     {
-      "label": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Sandisk"
-     }
-    ]
-   },
-   {
-    "ticker": "MU",
-    "name": "Micron Technology",
-    "tier": "post",
-    "tierLabel": "Post-move",
-    "sources": {
-     "reddit": true,
-     "wikipedia": true,
-     "news": true
-    },
-    "sourcesFiring": 3,
-    "divergence": false,
-    "reading": "participation",
-    "metrics": {
-     "mentions": 1055,
-     "mentionsBaseline": 303,
-     "mentionsBaselineKind": "24 hours earlier",
-     "mentionsRatio": 3.48,
-     "redditRank": 1,
-     "wikiViews": 2052,
-     "wikiBaseline": 913,
-     "wikiRatio": 2.25,
-     "newsArticles": 159,
-     "newsTone": null,
-     "newsToneLabel": null,
-     "priceChangePct": 7.24,
-     "priceSession": "prior session"
-    },
-    "filings": [
-     {
-      "form": "10-Q",
-      "filed": "2026-12-18",
-      "link": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
-     },
-     {
-      "form": "8-K",
-      "filed": "2026-12-17",
-      "link": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm"
-     }
-    ],
-    "links": [
-     {
-      "label": "Reddit search",
-      "url": "https://www.reddit.com/search/?q=%24MU"
-     },
-     {
-      "label": "News",
-      "url": "https://news.google.com/search?q=MU%20stock"
-     },
-     {
-      "label": "SEC filings",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=MU&type=&dateb=&owner=include&count=40"
-     },
-     {
-      "label": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Micron_Technology"
-     }
-    ]
-   }
-  ]
+  "flags": []
  },
  "scorecard": null,
  "brief": {
-  "headline": "Stocks Surge on Thursday as Yields Climb",
-  "summary": "All four major index proxies rose at Thursday's close, led by the Nasdaq 100 at 4.45% and the S&P 500 at 3.30%, with Information Technology the top sector at 5.71%. The 10-year Treasury yield rose to 4.99% and the 2-year to 4.81%, while the VIX eased to 23.77. Energy, Industrials and Communication Services followed technology among the leading sectors.",
-  "catalyst": "The University of Michigan-style Surveys of Consumers is the scheduled release today. Carnival (CCL), Darden (DRI), Winnebago (WGO) and SIF report earnings.",
+  "headline": "Stocks Rally Into Holiday Week; Tech and Energy Lead",
+  "summary": "As of Friday's close, all four major index proxies rose, with the Nasdaq 100 gaining 1.57% and the S&P 500 up 1.15%, while the Russell 2000 lagged at 0.71%. Communication Services, Energy and Consumer Discretionary led the sectors, and Health Care and Real Estate trailed. The 10-year Treasury yield eased 0.01 point to 4.98%.",
+  "catalyst": "Headlines point to PCE inflation data and thin holiday liquidity as the week's focus. The calendar lists GDP and Personal Income and Outlays on December 23.",
   "watch": [
    {
-    "title": "Treasury yields near 5% on the 10-year",
-    "why": "The 10-year yield rose 0.09 points to 4.99% while stocks rallied. Headlines ask whether rising yields will test risk appetite."
+    "title": "PCE inflation data and Fed odds",
+    "why": "Headlines link this week's inflation reading to year-end market direction and to the odds of a Fed rate hike, so it is the main data point to follow."
    },
    {
-    "title": "Whether Thursday's 3% S&P 500 gain holds",
-    "why": "One headline notes most second rallies have failed, while futures were reported easing after Micron's outlook. Today's open shows how the move is received."
+    "title": "Treasury yields near 5%",
+    "why": "The 10-year yield was 4.98% at Friday's close, and headlines note yields rising as the holiday week begins. Rate levels have been tied to the AI debt story."
    },
    {
-    "title": "Consumer survey and earnings releases",
-    "why": "Surveys of Consumers is the day's scheduled data. Four companies report earnings, including Darden and Carnival, which tie to consumer spending."
+    "title": "Thin holiday trading conditions",
+    "why": "Headlines describe low liquidity in the holiday-shortened week. Thinner trading can mean larger moves on less volume, so price swings may be harder to interpret."
    }
   ],
   "themes": [
    {
-    "theme": "AI buildout and Micron's outlook",
-    "frame": "Micron's outlook drew mixed reads, with one report of cooled AI enthusiasm and another of year-end reassurance alongside lingering skepticism.",
-    "headlineIds": [
-     "h16",
-     "h21",
-     "h1"
-    ]
-   },
-   {
-    "theme": "Rising yields and rate worries",
-    "frame": "Coverage focuses on Treasury weakness, global rate hikes and whether markets have priced in too much on Fed hikes.",
+    "theme": "AI funding and rate worries",
+    "frame": "Coverage weighs AI-related spending and debt against interest rates, while nuclear stocks rallied as AI funding fears eased and megacap tech lifted futures.",
     "headlineIds": [
      "h8",
+     "h7",
+     "h3",
+     "h19"
+    ]
+   },
+   {
+    "theme": "Year-end rally and market history",
+    "frame": "Several pieces look at how the year may close, from rally hopes and key index levels to the January Barometer and an unusual run of losing months.",
+    "headlineIds": [
+     "h3",
      "h14",
-     "h18",
-     "h4"
-    ]
-   },
-   {
-    "theme": "Rally durability and defensive stocks",
-    "frame": "Several pieces look at how rallies have held up historically and how defensive or safer-seeming stocks behave in declines.",
-    "headlineIds": [
      "h15",
-     "h19",
-     "h9",
-     "h11"
+     "h17"
     ]
    },
    {
-    "theme": "Consumer and restaurant stories",
-    "frame": "Darden shares rose on a delivery partnership, while other items cover airlines courting wealthy travelers and housing-related stocks.",
+    "theme": "Inflation data and Fed expectations",
+    "frame": "Headlines tie the week's PCE release to futures moves, Fed rate hike odds and rising Treasury yields during the holiday-shortened trading week.",
     "headlineIds": [
-     "h2",
-     "h22",
-     "h24"
+     "h1",
+     "h11",
+     "h16",
+     "h17"
+    ]
+   },
+   {
+    "theme": "Energy and oil backdrop",
+    "frame": "Reports note oil prices holding steady amid Middle East caution, alongside LNG shipping news and Cheniere ringing the NYSE opening bell.",
+    "headlineIds": [
+     "h21",
+     "h9",
+     "h6"
     ]
    }
   ],
-  "chatter": [
-   {
-    "ticker": "NKE",
-    "note": "Reddit mentions were 36, about 18 times baseline, alongside 36 news articles in 24 hours. The stock rose 1.25% in the prior session and an 8-K was filed.",
-    "caution": "Counts show attention levels only, not direction or cause of any price move."
-   },
-   {
-    "ticker": "SNDK",
-    "note": "Reddit mentions were 57, about 2 times baseline, with 34 news articles. The stock gained 4.93% in the prior session.",
-    "caution": "Higher attention does not indicate which way the price will move next."
-   },
-   {
-    "ticker": "MU",
-    "note": "Reddit mentions reached 1,055, about 3.5 times baseline, with 159 news articles and Wikipedia views at 2.25 times baseline. The stock rose 7.24%; a 10-Q and 8-K were filed.",
-    "caution": "Chatter followed the move and cannot show whether the price will continue."
-   }
-  ]
+  "chatter": []
  },
  "ai": {
   "model": "claude-sonnet-5-5",
   "ok": true,
   "billed": true,
   "usage": {
-   "inputTokens": 3359,
-   "outputTokens": 1124
+   "inputTokens": 3007,
+   "outputTokens": 841
   },
-  "costUsd": 0.017958,
+  "costUsd": 0.014424,
   "error": null
  },
  "sources": [
@@ -755,68 +601,36 @@
    "id": "finnhub",
    "name": "Finnhub quotes",
    "ok": true,
-   "ms": 324,
+   "ms": 501,
    "error": null
   },
   {
    "id": "treasury",
    "name": "US Treasury yields",
    "ok": true,
-   "ms": 119,
+   "ms": 300,
    "error": null
   },
   {
    "id": "fred",
    "name": "FRED (VIX, oil, release dates)",
    "ok": true,
-   "ms": 411,
+   "ms": 857,
    "error": null
   },
   {
    "id": "rss",
    "name": "RSS headlines",
    "ok": true,
-   "ms": 498,
+   "ms": 615,
    "error": null
   },
   {
    "id": "apewisdom",
    "name": "ApeWisdom",
    "ok": true,
-   "ms": 429,
+   "ms": 910,
    "error": null
-  },
-  {
-   "id": "signal:wikipedia",
-   "name": "Wikipedia pageviews",
-   "ok": true,
-   "ms": null,
-   "error": null,
-   "calls": 3
-  },
-  {
-   "id": "signal:news",
-   "name": "Finnhub company news",
-   "ok": true,
-   "ms": null,
-   "error": null,
-   "calls": 3
-  },
-  {
-   "id": "signal:finnhub",
-   "name": "Finnhub quotes (signal)",
-   "ok": true,
-   "ms": null,
-   "error": null,
-   "calls": 3
-  },
-  {
-   "id": "signal:edgar",
-   "name": "SEC EDGAR",
-   "ok": true,
-   "ms": null,
-   "error": null,
-   "calls": 3
   },
   {
    "id": "anthropic",
