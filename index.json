@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-12-22",
+  "mode": "close",
+  "file": "snapshots/2026-12-22-close.json",
+  "generatedAt": "2026-12-22T21:15:01.947Z"
+ },
+ {
+  "date": "2026-12-22",
   "mode": "open",
   "file": "snapshots/2026-12-22-open.json",
   "generatedAt": "2026-12-22T14:05:13.304Z"

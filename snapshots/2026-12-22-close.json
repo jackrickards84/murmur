@@ -1,0 +1,753 @@
+{
+ "schema": 1,
+ "mode": "close",
+ "date": "2026-12-22",
+ "generatedAt": "2026-12-22T21:15:01.947Z",
+ "earlyClose": null,
+ "indices": {
+  "ok": true,
+  "asOf": "2026-12-22T21:00:00.000Z",
+  "note": "Index levels are shown through ETF proxies.",
+  "items": [
+   {
+    "symbol": "SPY",
+    "label": "S&P 500",
+    "proxy": "SPY ETF",
+    "last": 728.7,
+    "change": -2.78,
+    "changePct": -0.3801,
+    "open": 728.9,
+    "high": 729.06,
+    "low": 724.55,
+    "prevClose": 731.48,
+    "changeFromOpenPct": -0.03
+   },
+   {
+    "symbol": "QQQ",
+    "label": "Nasdaq 100",
+    "proxy": "QQQ ETF",
+    "last": 669.19,
+    "change": -8.8,
+    "changePct": -1.298,
+    "open": 670.2,
+    "high": 670.27,
+    "low": 663.36,
+    "prevClose": 677.99,
+    "changeFromOpenPct": -0.15
+   },
+   {
+    "symbol": "DIA",
+    "label": "Dow Jones Industrial",
+    "proxy": "DIA ETF",
+    "last": 497.12,
+    "change": -0.26,
+    "changePct": -0.0523,
+    "open": 497.93,
+    "high": 498.32,
+    "low": 495.155,
+    "prevClose": 497.38,
+    "changeFromOpenPct": -0.16
+   },
+   {
+    "symbol": "IWM",
+    "label": "Russell 2000",
+    "proxy": "IWM ETF",
+    "last": 265.58,
+    "change": -2.01,
+    "changePct": -0.7511,
+    "open": 266.96,
+    "high": 267.215,
+    "low": 264.78,
+    "prevClose": 267.59,
+    "changeFromOpenPct": -0.52
+   }
+  ]
+ },
+ "sectors": {
+  "ok": true,
+  "asOf": "2026-12-22T21:00:00.000Z",
+  "items": [
+   {
+    "symbol": "XLE",
+    "name": "Energy",
+    "changePct": 1.4864,
+    "changeFromOpenPct": -0.03
+   },
+   {
+    "symbol": "XLC",
+    "name": "Communication Services",
+    "changePct": 0.8678,
+    "changeFromOpenPct": 0.55
+   },
+   {
+    "symbol": "XLP",
+    "name": "Consumer Staples",
+    "changePct": 0.8022,
+    "changeFromOpenPct": -0.37
+   },
+   {
+    "symbol": "XLRE",
+    "name": "Real Estate",
+    "changePct": 0.6827,
+    "changeFromOpenPct": 0.18
+   },
+   {
+    "symbol": "XLU",
+    "name": "Utilities",
+    "changePct": 0.5836,
+    "changeFromOpenPct": 0.16
+   },
+   {
+    "symbol": "XLF",
+    "name": "Financials",
+    "changePct": 0.546,
+    "changeFromOpenPct": 0.05
+   },
+   {
+    "symbol": "XLY",
+    "name": "Consumer Discretionary",
+    "changePct": 0.4594,
+    "changeFromOpenPct": 0.12
+   },
+   {
+    "symbol": "XLV",
+    "name": "Health Care",
+    "changePct": 0.2696,
+    "changeFromOpenPct": -0.8
+   },
+   {
+    "symbol": "XLB",
+    "name": "Materials",
+    "changePct": 0.0819,
+    "changeFromOpenPct": -0.16
+   },
+   {
+    "symbol": "XLI",
+    "name": "Industrials",
+    "changePct": -0.1859,
+    "changeFromOpenPct": 0.3
+   },
+   {
+    "symbol": "XLK",
+    "name": "Information Technology",
+    "changePct": -2.2836,
+    "changeFromOpenPct": -0.15
+   }
+  ]
+ },
+ "rates": {
+  "ok": true,
+  "partial": false,
+  "note": null,
+  "items": [
+   {
+    "id": "DGS10",
+    "label": "10Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-22",
+    "value": 5.02,
+    "prevDate": "2026-12-21",
+    "prevValue": 5.02,
+    "change": 0
+   },
+   {
+    "id": "DGS2",
+    "label": "2Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-22",
+    "value": 4.85,
+    "prevDate": "2026-12-21",
+    "prevValue": 4.86,
+    "change": -0.01
+   },
+   {
+    "id": "VIXCLS",
+    "label": "CBOE VIX",
+    "unit": "index",
+    "attribution": "CBOE via FRED",
+    "date": "2026-12-21",
+    "value": 17,
+    "prevDate": "2026-12-18",
+    "prevValue": 17.39,
+    "change": -0.39
+   },
+   {
+    "id": "DCOILWTICO",
+    "label": "WTI Crude",
+    "unit": "$/bbl",
+    "attribution": "EIA via FRED",
+    "date": "2026-12-15",
+    "value": 77.73,
+    "prevDate": "2026-12-14",
+    "prevValue": 79.19,
+    "change": -1.46
+   },
+   {
+    "id": "GLD",
+    "label": "Gold (GLD ETF)",
+    "unit": "$",
+    "attribution": "Finnhub",
+    "date": "2026-12-22",
+    "value": 329.68,
+    "change": -1.61,
+    "changePct": -0.486,
+    "proxy": true
+   }
+  ]
+ },
+ "calendar": {
+  "ok": true,
+  "note": "Release dates from FRED. Consensus estimates are not available from a free source.",
+  "today": [],
+  "upcoming": [
+   {
+    "date": "2026-12-23",
+    "releaseId": 53,
+    "name": "Gross Domestic Product"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 27,
+    "name": "New Residential Construction"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 97,
+    "name": "New Residential Sales"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 54,
+    "name": "Personal Income and Outlays"
+   },
+   {
+    "date": "2026-12-24",
+    "releaseId": 180,
+    "name": "Unemployment Insurance Weekly Claims Report"
+   },
+   {
+    "date": "2026-12-28",
+    "releaseId": 435,
+    "name": "Advance Economic Indicators"
+   }
+  ],
+  "nextSession": "2026-12-23",
+  "earnings": [
+   {
+    "symbol": "EPAC",
+    "hour": "",
+    "epsEstimate": 0.3502,
+    "epsActual": null
+   },
+   {
+    "symbol": "WALD",
+    "hour": "",
+    "epsEstimate": -0.1734,
+    "epsActual": null
+   },
+   {
+    "symbol": "BTAI",
+    "hour": "",
+    "epsEstimate": -1.0302,
+    "epsActual": null
+   },
+   {
+    "symbol": "AHRO",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "BZYR",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CBIH",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CRZY",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "EESE",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   }
+  ]
+ },
+ "headlines": {
+  "ok": true,
+  "feeds": [
+   {
+    "feed": "wsj",
+    "source": "WSJ",
+    "ok": true,
+    "count": 61,
+    "error": null
+   },
+   {
+    "feed": "marketwatch",
+    "source": "MarketWatch",
+    "ok": true,
+    "count": 30,
+    "error": null
+   },
+   {
+    "feed": "bloomberg",
+    "source": "Bloomberg",
+    "ok": true,
+    "count": 20,
+    "error": null
+   },
+   {
+    "feed": "yahoo",
+    "source": "Yahoo Finance",
+    "ok": true,
+    "count": 18,
+    "error": null
+   },
+   {
+    "feed": "cnbc",
+    "source": "CNBC",
+    "ok": true,
+    "count": 30,
+    "error": null
+   }
+  ],
+  "items": [
+   {
+    "id": "h1",
+    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+    "source": "CNBC",
+    "time": "2026-12-22T21:06:10.000Z",
+    "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+   },
+   {
+    "id": "h2",
+    "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
+    "source": "Bloomberg",
+    "time": "2026-12-22T21:01:21.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion"
+   },
+   {
+    "id": "h3",
+    "title": "Update: US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
+    "source": "Yahoo Finance",
+    "time": "2026-12-22T20:57:01.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chips-205701012.html?.tsrc=rss"
+   },
+   {
+    "id": "h4",
+    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+    "source": "CNBC",
+    "time": "2026-12-22T20:56:26.000Z",
+    "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html"
+   },
+   {
+    "id": "h5",
+    "title": "What Next For Unity Stock After The Jump?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-22T20:49:37.000Z",
+    "link": "https://www.trefis.com/stock/u/articles/637677/what-next-for-unity-stock-after-the-jump/2026-12-22?.tsrc=rss"
+   },
+   {
+    "id": "h6",
+    "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-22T20:44:46.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5"
+   },
+   {
+    "id": "h7",
+    "title": "Has iShares DYNF Earned Its Higher Fee?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-22T20:38:00.000Z",
+    "link": "https://www.trefis.com/stock/dynf/articles/637718/ishares-dynf-or-an-s-p-500-fund-worth-the-fee/2026-12-22?.tsrc=rss"
+   },
+   {
+    "id": "h8",
+    "title": "Thales Bribery, Corruption Probe Dropped by UK Fraud Prosecutor",
+    "source": "Bloomberg",
+    "time": "2026-12-22T20:32:29.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/thales-bribery-corruption-probe-dropped-by-uk-fraud-prosecutor"
+   },
+   {
+    "id": "h9",
+    "title": "If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following",
+    "source": "Yahoo Finance",
+    "time": "2026-12-22T20:20:03.000Z",
+    "link": "https://www.fool.com/investing/2026/12/22/if-theres-a-market-crash-in-2027-heres-the-warren-buffett-advice-im-following/?.tsrc=rss"
+   },
+   {
+    "id": "h10",
+    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+    "source": "CNBC",
+    "time": "2026-12-22T20:17:23.000Z",
+    "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html"
+   },
+   {
+    "id": "h11",
+    "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+    "source": "CNBC",
+    "time": "2026-12-22T20:08:17.000Z",
+    "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+   },
+   {
+    "id": "h12",
+    "title": "Argentine court convicts members of Maradona's medical team in homicide trial - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-22T20:03:40.000Z",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGF2X1E4RFF0NjZ4TWtmbU9OemduTHVjNm84M3hnYk9NTnMyODI0Y3FoT3g0NVoyNVRoQ09WMHJBUGxHMDR1LUdNWWlVU2x6OFgwQUNvdERKMnJ0MlJ0SlJ3MC13WFEybDVySkJBWGc1U2lRVmFWTlpodEZWSmlvbU5OMldmMGNRTGM1YlNxRkRIdjJiMEExV1hlMU1QaVBoQlNPdzlQZU9NWUI5aE5mcjNn?oc=5"
+   },
+   {
+    "id": "h13",
+    "title": "Som Seif’s Purpose Investments Misled, Canada Regulator Finds",
+    "source": "Bloomberg",
+    "time": "2026-12-22T19:46:48.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds"
+   },
+   {
+    "id": "h14",
+    "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+    "source": "CNBC",
+    "time": "2026-12-22T19:45:25.000Z",
+    "link": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html"
+   },
+   {
+    "id": "h15",
+    "title": "Buyers of $1,000 in Deere a Decade Ago Are More Than $3,000 Ahead of the S&P 500, Even After Profit Slipped in 2026",
+    "source": "Yahoo Finance",
+    "time": "2026-12-22T19:37:50.000Z",
+    "link": "https://247wallst.com/investing/2026/12/22/buyers-of-1000-in-deere-a-decade-ago-are-more-than-3000-ahead-of-the-sp-500-even-after-profit-slipped-in-2026/?.tsrc=rss"
+   },
+   {
+    "id": "h16",
+    "title": "Does RSP Fall Less When The Giants Fall?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-22T19:29:32.000Z",
+    "link": "https://www.trefis.com/stock/rsp/articles/637513/does-rsp-fall-less-when-the-giants-fall/2026-12-22?.tsrc=rss"
+   },
+   {
+    "id": "h17",
+    "title": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-22T19:04:58.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5"
+   },
+   {
+    "id": "h18",
+    "title": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-22T19:01:37.000Z",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5"
+   },
+   {
+    "id": "h19",
+    "title": "Prediction: Investors Who View Bear Markets as Opportunities Will Flourish in 2027",
+    "source": "Yahoo Finance",
+    "time": "2026-12-22T18:50:02.000Z",
+    "link": "https://www.fool.com/investing/2026/12/22/prediction-investors-who-view-bear-markets-as-opportunities-will-flourish-in-2027/?.tsrc=rss"
+   },
+   {
+    "id": "h20",
+    "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+    "source": "CNBC",
+    "time": "2026-12-22T18:44:50.000Z",
+    "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
+   },
+   {
+    "id": "h21",
+    "title": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-22T18:40:48.000Z",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5"
+   },
+   {
+    "id": "h22",
+    "title": "US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-22T18:03:08.000Z",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5"
+   },
+   {
+    "id": "h23",
+    "title": "Mexico to Monitor Viva, Volaris on Keeping the Lowest Fares",
+    "source": "Bloomberg",
+    "time": "2026-12-22T18:01:00.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule"
+   },
+   {
+    "id": "h24",
+    "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+    "source": "CNBC",
+    "time": "2026-12-22T17:52:32.000Z",
+    "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html"
+   }
+  ]
+ },
+ "signal": {
+  "ok": true,
+  "rules": {
+   "redditMinMentions": 30,
+   "redditRatio": 1.8,
+   "baselineMinDays": 3,
+   "wikiMinViews": 500,
+   "wikiRatio": 1.5,
+   "newsElevated": 5,
+   "newsQuiet": 1,
+   "newsRelevance": 0.3,
+   "postMovePct": 5,
+   "scorecardMovePct": 3,
+   "maxCandidates": 8
+  },
+  "universe": 87,
+  "baselineDaysStored": 4,
+  "baselineNote": "Mentions are compared with MURMUR's own 4-day average.",
+  "available": {
+   "reddit": true,
+   "wikipedia": true,
+   "news": true,
+   "tone": false,
+   "price": true,
+   "filings": true
+  },
+  "flags": [
+   {
+    "ticker": "XRX",
+    "name": "Xerox",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "sources": {
+     "reddit": true,
+     "wikipedia": false,
+     "news": false
+    },
+    "sourcesFiring": 1,
+    "divergence": true,
+    "reading": "participation",
+    "metrics": {
+     "mentions": 51,
+     "mentionsBaseline": 13,
+     "mentionsBaselineKind": "24 hours earlier",
+     "mentionsRatio": 3.92,
+     "redditRank": 8,
+     "wikiViews": 507,
+     "wikiBaseline": 461,
+     "wikiRatio": 1.1,
+     "newsArticles": 1,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": 16.82,
+     "priceSession": "today"
+    },
+    "filings": [],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24XRX"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=XRX%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XRX&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xerox"
+     }
+    ]
+   }
+  ]
+ },
+ "scorecard": {
+  "ok": true,
+  "threshold": 3,
+  "total": 1,
+  "moved": 1,
+  "note": "A flag counts as \"moved\" if the share finished 3% or more from its prior close, in either direction. Attention is not direction.",
+  "items": [
+   {
+    "ticker": "ASTS",
+    "name": "AST SpaceMobile",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "divergence": false,
+    "dayMovePct": -8.25,
+    "fromOpenPct": -7.49,
+    "moved": true,
+    "result": "moved"
+   }
+  ],
+  "record": {
+   "days": 4,
+   "total": 9,
+   "moved": 8
+  }
+ },
+ "brief": {
+  "headline": "Stocks slip as chip stocks drag; energy leads",
+  "summary": "US stock indexes closed lower, with the Nasdaq 100 down about 1.30%, the Russell 2000 down 0.75%, the S&P 500 down 0.38% and the Dow nearly flat at -0.05%. Information Technology fell about 2.28% while Energy gained 1.49% and Communication Services rose 0.87%. The 10-year Treasury yield held at 5.02% and the 2-year was at 4.85%.",
+  "catalyst": "Headlines point to chip export-control legislation, a credit rating cut for Nvidia and Middle East attacks lifting oil, which fits technology lagging and energy leading.",
+  "watch": [
+   {
+    "title": "Gross Domestic Product and Personal Income and Outlays",
+    "why": "Both are scheduled for December 23 and give a fresh read on growth, income and spending after a session where rates held above 5%."
+   },
+   {
+    "title": "Chip stocks and export controls",
+    "why": "Headlines link the technology decline to export-control legislation and an Nvidia rating cut, so the sector's next move is a focus."
+   },
+   {
+    "title": "Oil and Middle East headlines",
+    "why": "Reuters reports oil rising on escalating attacks, and Energy was the top sector today. The latest WTI reading in the data is from December 15."
+   }
+  ],
+  "themes": [
+   {
+    "theme": "Chip stocks under pressure",
+    "frame": "Export-control legislation and a credit rating cut for Nvidia coincided with Information Technology falling about 2.28%.",
+    "headlineIds": [
+     "h1",
+     "h3",
+     "h14",
+     "h21"
+    ]
+   },
+   {
+    "theme": "Middle East attacks and oil",
+    "frame": "Reports of escalating attacks and rising oil prices fit Energy leading the sectors at about 1.49%.",
+    "headlineIds": [
+     "h17",
+     "h18",
+     "h20"
+    ]
+   },
+   {
+    "theme": "Consumer sentiment",
+    "frame": "Reuters reports US consumer confidence fell in December as post-election optimism faded.",
+    "headlineIds": [
+     "h22"
+    ]
+   }
+  ],
+  "chatter": [
+   {
+    "ticker": "XRX",
+    "note": "Xerox rose about 16.82% today with 51 Reddit mentions, roughly 3.9 times its baseline, and only one news article in 24 hours.",
+    "caution": "Mention counts show attention, not why the stock moved or where it goes next."
+   }
+  ],
+  "changes": [
+   "The morning brief showed indexes edging higher at the prior close; today all four indexes ended lower, with the Nasdaq 100 down about 1.30%.",
+   "Consumer Staples fell about 2.1% in the morning brief's period but gained about 0.80% today, while Information Technology led the declines.",
+   "The 2-year yield was 4.86% in the morning brief and 4.85% at today's close; the 10-year stayed at 5.02%."
+  ]
+ },
+ "ai": {
+  "model": "claude-sonnet-5-5",
+  "ok": true,
+  "billed": true,
+  "usage": {
+   "inputTokens": 3620,
+   "outputTokens": 916
+  },
+  "costUsd": 0.0164,
+  "error": null
+ },
+ "sources": [
+  {
+   "id": "finnhub",
+   "name": "Finnhub quotes",
+   "ok": true,
+   "ms": 443,
+   "error": null
+  },
+  {
+   "id": "treasury",
+   "name": "US Treasury yields",
+   "ok": true,
+   "ms": 387,
+   "error": null
+  },
+  {
+   "id": "fred",
+   "name": "FRED (VIX, oil, release dates)",
+   "ok": true,
+   "ms": 413,
+   "error": null
+  },
+  {
+   "id": "rss",
+   "name": "RSS headlines",
+   "ok": true,
+   "ms": 674,
+   "error": null
+  },
+  {
+   "id": "apewisdom",
+   "name": "ApeWisdom",
+   "ok": true,
+   "ms": 502,
+   "error": null
+  },
+  {
+   "id": "signal:wikipedia",
+   "name": "Wikipedia pageviews",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 1
+  },
+  {
+   "id": "signal:news",
+   "name": "Finnhub company news",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 1
+  },
+  {
+   "id": "signal:finnhub",
+   "name": "Finnhub quotes (signal)",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 1
+  },
+  {
+   "id": "signal:edgar",
+   "name": "SEC EDGAR",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 1
+  },
+  {
+   "id": "scorecard:finnhub",
+   "name": "Finnhub quotes (scorecard)",
+   "ok": true,
+   "ms": null,
+   "error": null
+  },
+  {
+   "id": "anthropic",
+   "name": "Claude brief",
+   "ok": true,
+   "ms": null,
+   "error": null
+  }
+ ]
+}
