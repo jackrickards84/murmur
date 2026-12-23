@@ -1,0 +1,836 @@
+{
+ "schema": 1,
+ "mode": "close",
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T21:15:07.510Z",
+ "earlyClose": null,
+ "indices": {
+  "ok": true,
+  "asOf": "2026-12-23T21:00:00.000Z",
+  "note": "Index levels are shown through ETF proxies.",
+  "items": [
+   {
+    "symbol": "SPY",
+    "label": "S&P 500",
+    "proxy": "SPY ETF",
+    "last": 734.44,
+    "change": 5.74,
+    "changePct": 0.7877,
+    "open": 728.51,
+    "high": 734.82,
+    "low": 726.94,
+    "prevClose": 728.7,
+    "changeFromOpenPct": 0.81
+   },
+   {
+    "symbol": "QQQ",
+    "label": "Nasdaq 100",
+    "proxy": "QQQ ETF",
+    "last": 677.26,
+    "change": 8.07,
+    "changePct": 1.2059,
+    "open": 668,
+    "high": 677.74,
+    "low": 666.39,
+    "prevClose": 669.19,
+    "changeFromOpenPct": 1.39
+   },
+   {
+    "symbol": "DIA",
+    "label": "Dow Jones Industrial",
+    "proxy": "DIA ETF",
+    "last": 500.17,
+    "change": 3.05,
+    "changePct": 0.6135,
+    "open": 498.39,
+    "high": 500.45,
+    "low": 497.175,
+    "prevClose": 497.12,
+    "changeFromOpenPct": 0.36
+   },
+   {
+    "symbol": "IWM",
+    "label": "Russell 2000",
+    "proxy": "IWM ETF",
+    "last": 266.77,
+    "change": 1.19,
+    "changePct": 0.4481,
+    "open": 265.82,
+    "high": 266.99,
+    "low": 264.571,
+    "prevClose": 265.58,
+    "changeFromOpenPct": 0.36
+   }
+  ]
+ },
+ "sectors": {
+  "ok": true,
+  "asOf": "2026-12-23T21:00:00.000Z",
+  "items": [
+   {
+    "symbol": "XLI",
+    "name": "Industrials",
+    "changePct": 1.2797,
+    "changeFromOpenPct": 1.21
+   },
+   {
+    "symbol": "XLK",
+    "name": "Information Technology",
+    "changePct": 1.2565,
+    "changeFromOpenPct": 1.79
+   },
+   {
+    "symbol": "XLRE",
+    "name": "Real Estate",
+    "changePct": 0.9042,
+    "changeFromOpenPct": 0.61
+   },
+   {
+    "symbol": "XLB",
+    "name": "Materials",
+    "changePct": 0.8591,
+    "changeFromOpenPct": 0.43
+   },
+   {
+    "symbol": "XLV",
+    "name": "Health Care",
+    "changePct": 0.6833,
+    "changeFromOpenPct": 0.13
+   },
+   {
+    "symbol": "XLU",
+    "name": "Utilities",
+    "changePct": 0.6034,
+    "changeFromOpenPct": 0.16
+   },
+   {
+    "symbol": "XLF",
+    "name": "Financials",
+    "changePct": 0.4887,
+    "changeFromOpenPct": -0.02
+   },
+   {
+    "symbol": "XLP",
+    "name": "Consumer Staples",
+    "changePct": 0.4661,
+    "changeFromOpenPct": -0.06
+   },
+   {
+    "symbol": "XLC",
+    "name": "Communication Services",
+    "changePct": 0.3355,
+    "changeFromOpenPct": 0.03
+   },
+   {
+    "symbol": "XLY",
+    "name": "Consumer Discretionary",
+    "changePct": 0.2625,
+    "changeFromOpenPct": 0.06
+   },
+   {
+    "symbol": "XLE",
+    "name": "Energy",
+    "changePct": 0.1465,
+    "changeFromOpenPct": 0.94
+   }
+  ]
+ },
+ "rates": {
+  "ok": true,
+  "partial": false,
+  "note": null,
+  "items": [
+   {
+    "id": "DGS10",
+    "label": "10Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-23",
+    "value": 5.03,
+    "prevDate": "2026-12-22",
+    "prevValue": 5.02,
+    "change": 0.01
+   },
+   {
+    "id": "DGS2",
+    "label": "2Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-23",
+    "value": 4.86,
+    "prevDate": "2026-12-22",
+    "prevValue": 4.85,
+    "change": 0.01
+   },
+   {
+    "id": "VIXCLS",
+    "label": "CBOE VIX",
+    "unit": "index",
+    "attribution": "CBOE via FRED",
+    "date": "2026-12-22",
+    "value": 17.35,
+    "prevDate": "2026-12-21",
+    "prevValue": 17,
+    "change": 0.35
+   },
+   {
+    "id": "DCOILWTICO",
+    "label": "WTI Crude",
+    "unit": "$/bbl",
+    "attribution": "EIA via FRED",
+    "date": "2026-12-22",
+    "value": 86.64,
+    "prevDate": "2026-12-21",
+    "prevValue": 84.47,
+    "change": 2.17
+   },
+   {
+    "id": "GLD",
+    "label": "Gold (GLD ETF)",
+    "unit": "$",
+    "attribution": "Finnhub",
+    "date": "2026-12-23",
+    "value": 331.31,
+    "change": 1.63,
+    "changePct": 0.4944,
+    "proxy": true
+   }
+  ]
+ },
+ "calendar": {
+  "ok": true,
+  "note": "Release dates from FRED. Consensus estimates are not available from a free source.",
+  "today": [
+   {
+    "date": "2026-12-23",
+    "releaseId": 53,
+    "name": "Gross Domestic Product"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 27,
+    "name": "New Residential Construction"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 97,
+    "name": "New Residential Sales"
+   },
+   {
+    "date": "2026-12-23",
+    "releaseId": 54,
+    "name": "Personal Income and Outlays"
+   }
+  ],
+  "upcoming": [
+   {
+    "date": "2026-12-24",
+    "releaseId": 180,
+    "name": "Unemployment Insurance Weekly Claims Report"
+   },
+   {
+    "date": "2026-12-28",
+    "releaseId": 435,
+    "name": "Advance Economic Indicators"
+   }
+  ],
+  "nextSession": "2026-12-24",
+  "earnings": [
+   {
+    "symbol": "CYBL",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CYCA",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "MLEC",
+    "hour": "bmo",
+    "epsEstimate": null,
+    "epsActual": null
+   }
+  ]
+ },
+ "headlines": {
+  "ok": true,
+  "feeds": [
+   {
+    "feed": "wsj",
+    "source": "WSJ",
+    "ok": true,
+    "count": 61,
+    "error": null
+   },
+   {
+    "feed": "marketwatch",
+    "source": "MarketWatch",
+    "ok": true,
+    "count": 30,
+    "error": null
+   },
+   {
+    "feed": "bloomberg",
+    "source": "Bloomberg",
+    "ok": true,
+    "count": 20,
+    "error": null
+   },
+   {
+    "feed": "yahoo",
+    "source": "Yahoo Finance",
+    "ok": true,
+    "count": 19,
+    "error": null
+   },
+   {
+    "feed": "cnbc",
+    "source": "CNBC",
+    "ok": true,
+    "count": 30,
+    "error": null
+   }
+  ],
+  "items": [
+   {
+    "id": "h1",
+    "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-23T21:04:01.000Z",
+    "link": "https://www.fool.com/investing/2026/12/23/nvidia-now-trades-at-15-times-earnings-below-the-s-and-p-500-is-it-a-no-brainer-buy/?.tsrc=rss"
+   },
+   {
+    "id": "h2",
+    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+    "source": "CNBC",
+    "time": "2026-12-23T21:02:02.000Z",
+    "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
+   },
+   {
+    "id": "h3",
+    "title": "Is The GARP ETF Riskier Than The S&P 500?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-23T20:40:05.000Z",
+    "link": "https://www.trefis.com/stock/garp/articles/638110/is-the-ishares-garp-etf-riskier-than-the-s-p-500/2026-12-23?.tsrc=rss"
+   },
+   {
+    "id": "h4",
+    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "source": "CNBC",
+    "time": "2026-12-23T20:36:29.000Z",
+    "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html"
+   },
+   {
+    "id": "h5",
+    "title": "Is It Too Late To Buy The RSPT Tech ETF?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-23T20:30:03.000Z",
+    "link": "https://www.trefis.com/stock/rspt/articles/638118/is-it-too-late-to-buy-the-rspt-tech-etf/2026-12-23?.tsrc=rss"
+   },
+   {
+    "id": "h6",
+    "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+    "source": "CNBC",
+    "time": "2026-12-23T20:23:56.000Z",
+    "link": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html"
+   },
+   {
+    "id": "h7",
+    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+    "source": "CNBC",
+    "time": "2026-12-23T20:22:45.000Z",
+    "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+   },
+   {
+    "id": "h8",
+    "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+    "source": "Bloomberg",
+    "time": "2026-12-23T20:19:34.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts"
+   },
+   {
+    "id": "h9",
+    "title": "Citi Sees a Surprising Shift Coming for the S&P 500",
+    "source": "Yahoo Finance",
+    "time": "2026-12-23T20:10:58.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/citi-sees-surprising-shift-coming-201058280.html?.tsrc=rss"
+   },
+   {
+    "id": "h10",
+    "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
+    "source": "Bloomberg",
+    "time": "2026-12-23T20:00:00.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits"
+   },
+   {
+    "id": "h11",
+    "title": "Does AOM ETF Protect Your Savings In A Crash?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-23T19:40:04.000Z",
+    "link": "https://www.trefis.com/stock/aom/articles/638119/does-ishares-aom-etf-protect-your-savings-in-a-crash/2026-12-23?.tsrc=rss"
+   },
+   {
+    "id": "h12",
+    "title": "Why Did Applied Materials Stock Fall?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-23T19:10:04.000Z",
+    "link": "https://www.trefis.com/stock/amat/articles/638082/why-did-applied-materials-stock-fall-2/2026-12-23?.tsrc=rss"
+   },
+   {
+    "id": "h13",
+    "title": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+    "source": "CNBC",
+    "time": "2026-12-23T19:04:58.000Z",
+    "link": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html"
+   },
+   {
+    "id": "h14",
+    "title": "BIV Softened Every Big Stock Fall, At A Cost",
+    "source": "Yahoo Finance",
+    "time": "2026-12-23T19:00:22.000Z",
+    "link": "https://www.trefis.com/stock/biv/articles/638102/what-a-slice-of-biv-bond-etf-did-for-stocks/2026-12-23?.tsrc=rss"
+   },
+   {
+    "id": "h15",
+    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+    "source": "CNBC",
+    "time": "2026-12-23T18:50:01.000Z",
+    "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+   },
+   {
+    "id": "h16",
+    "title": "Three oil tankers attacked off Iraq's Basra port - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-23T18:49:10.000Z",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ?oc=5"
+   },
+   {
+    "id": "h17",
+    "title": "Wall Street, dollar higher after US inflation report - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-23T18:16:30.000Z",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5"
+   },
+   {
+    "id": "h18",
+    "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+    "source": "CNBC",
+    "time": "2026-12-23T17:54:37.000Z",
+    "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+   },
+   {
+    "id": "h19",
+    "title": "We're scooping up more of this consumer staples stock",
+    "source": "CNBC",
+    "time": "2026-12-23T17:40:38.000Z",
+    "link": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html"
+   },
+   {
+    "id": "h20",
+    "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-23T17:28:21.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
+   },
+   {
+    "id": "h21",
+    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "source": "CNBC",
+    "time": "2026-12-23T16:40:33.000Z",
+    "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
+   },
+   {
+    "id": "h22",
+    "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+    "source": "CNBC",
+    "time": "2026-12-23T16:30:04.000Z",
+    "link": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html"
+   },
+   {
+    "id": "h23",
+    "title": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-23T15:54:17.000Z",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5"
+   },
+   {
+    "id": "h24",
+    "title": "Republicans are losing faith in the economy under Trump, surveys show",
+    "source": "CNBC",
+    "time": "2026-12-23T15:03:18.000Z",
+    "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
+   }
+  ]
+ },
+ "signal": {
+  "ok": true,
+  "rules": {
+   "redditMinMentions": 30,
+   "redditRatio": 1.8,
+   "baselineMinDays": 3,
+   "wikiMinViews": 500,
+   "wikiRatio": 1.5,
+   "newsElevated": 5,
+   "newsQuiet": 1,
+   "newsRelevance": 0.3,
+   "postMovePct": 5,
+   "scorecardMovePct": 3,
+   "maxCandidates": 8
+  },
+  "universe": 89,
+  "baselineDaysStored": 5,
+  "baselineNote": "Mentions are compared with MURMUR's own 5-day average.",
+  "available": {
+   "reddit": true,
+   "wikipedia": true,
+   "news": true,
+   "tone": false,
+   "price": true,
+   "filings": true
+  },
+  "flags": [
+   {
+    "ticker": "SPCX",
+    "name": "SpaceX",
+    "tier": "three",
+    "tierLabel": "Three-source",
+    "sources": {
+     "reddit": true,
+     "wikipedia": true,
+     "news": true
+    },
+    "sourcesFiring": 3,
+    "divergence": false,
+    "reading": "anticipation",
+    "metrics": {
+     "mentions": 108,
+     "mentionsBaseline": 40.4,
+     "mentionsBaselineKind": "5-day average",
+     "mentionsRatio": 2.67,
+     "redditRank": 4,
+     "wikiViews": 5780,
+     "wikiBaseline": 2418,
+     "wikiRatio": 2.39,
+     "newsArticles": 89,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": 3.03,
+     "priceSession": "today"
+    },
+    "filings": [
+     {
+      "form": "4",
+      "filed": "2026-12-21",
+      "link": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml"
+     }
+    ],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24SPCX"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=SPCX%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SPCX&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SpaceX"
+     }
+    ]
+   },
+   {
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "tier": "two",
+    "tierLabel": "Two-source",
+    "sources": {
+     "reddit": true,
+     "wikipedia": false,
+     "news": true
+    },
+    "sourcesFiring": 2,
+    "divergence": false,
+    "reading": "anticipation",
+    "metrics": {
+     "mentions": 75,
+     "mentionsBaseline": 15.8,
+     "mentionsBaselineKind": "5-day average",
+     "mentionsRatio": 4.75,
+     "redditRank": 6,
+     "wikiViews": 4068,
+     "wikiBaseline": 4645,
+     "wikiRatio": 0.88,
+     "newsArticles": 83,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": 0.15,
+     "priceSession": "today"
+    },
+    "filings": [],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24AMZN"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=AMZN%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AMZN&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Amazon_(company)"
+     }
+    ]
+   },
+   {
+    "ticker": "META",
+    "name": "Meta Platforms (Facebook)",
+    "tier": "two",
+    "tierLabel": "Two-source",
+    "sources": {
+     "reddit": true,
+     "wikipedia": false,
+     "news": true
+    },
+    "sourcesFiring": 2,
+    "divergence": false,
+    "reading": "anticipation",
+    "metrics": {
+     "mentions": 32,
+     "mentionsBaseline": 13.2,
+     "mentionsBaselineKind": "5-day average",
+     "mentionsRatio": 2.42,
+     "redditRank": 12,
+     "wikiViews": 2741,
+     "wikiBaseline": 3039,
+     "wikiRatio": 0.9,
+     "newsArticles": 49,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": -0.25,
+     "priceSession": "today"
+    },
+    "filings": [],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24META"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=META%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=META&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Meta_Platforms"
+     }
+    ]
+   }
+  ]
+ },
+ "scorecard": {
+  "ok": true,
+  "threshold": 3,
+  "total": 1,
+  "moved": 1,
+  "note": "A flag counts as \"moved\" if the share finished 3% or more from its prior close, in either direction. Attention is not direction.",
+  "items": [
+   {
+    "ticker": "XRX",
+    "name": "Xerox",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "divergence": false,
+    "dayMovePct": -6.8,
+    "fromOpenPct": -17.38,
+    "moved": true,
+    "result": "moved"
+   }
+  ],
+  "record": {
+   "days": 5,
+   "total": 10,
+   "moved": 9
+  }
+ },
+ "brief": {
+  "headline": "Stocks rise broadly; tech rebounds after prior drop",
+  "summary": "The Nasdaq 100 led the major indexes, gaining 1.21% on the day and 1.39% from the open, while the S&P 500 rose 0.79% and the Dow Jones Industrial Average gained 0.61%. Industrials (+1.28%) and Information Technology (+1.26%) led sectors; Energy (+0.15%) and Consumer Discretionary (+0.26%) lagged. The 10-year Treasury yield stood at 5.03% and the 2-year at 4.86%, each up 0.01 point.",
+  "catalyst": "A Reuters headline cites Wall Street and the dollar higher after a US inflation report; GDP and Personal Income and Outlays were also scheduled today.",
+  "watch": [
+   {
+    "title": "Weekly jobless claims on December 24",
+    "why": "The Unemployment Insurance Weekly Claims Report is the next scheduled release on the calendar."
+   },
+   {
+    "title": "Advance Economic Indicators on December 28",
+    "why": "This report is the next item listed after the claims release."
+   },
+   {
+    "title": "Oil and Iraq tanker headlines",
+    "why": "Headlines cover tanker attacks off Basra and a roughly 3% oil drop; WTI last read $86.64 as of December 22."
+   }
+  ],
+  "themes": [
+   {
+    "theme": "Rates and the Fed",
+    "frame": "Headlines point to the rate path, including a bank forecast for lower two-year yields in 2027 and a Reuters note on markets after the inflation report.",
+    "headlineIds": [
+     "h8",
+     "h17"
+    ]
+   },
+   {
+    "theme": "Oil and geopolitics",
+    "frame": "Tanker attacks off Iraq and a drop in oil prices after Iran-related remarks sit alongside WTI crude at $86.64.",
+    "headlineIds": [
+     "h16",
+     "h20"
+    ]
+   },
+   {
+    "theme": "Tech and AI stocks",
+    "frame": "Coverage of Nvidia's valuation, an Applied Materials decline and a Palo Alto acquisition coincides with Information Technology gaining 1.26%.",
+    "headlineIds": [
+     "h1",
+     "h12",
+     "h13",
+     "h15"
+    ]
+   }
+  ],
+  "chatter": [
+   {
+    "ticker": "SPCX",
+    "note": "Reddit mentions were 108, about 2.7 times baseline; Wikipedia views ran 2.4 times baseline; 89 news articles in 24 hours. Price rose 3.03% today.",
+    "caution": "Counts show attention, not direction, and cannot explain the price move."
+   },
+   {
+    "ticker": "AMZN",
+    "note": "Reddit mentions were 75, about 4.8 times baseline, while Wikipedia views were below baseline at 0.88 times; 83 news articles. Price rose 0.15%.",
+    "caution": "Elevated Reddit counts do not indicate where the price goes next."
+   },
+   {
+    "ticker": "META",
+    "note": "Reddit mentions were 32, about 2.4 times baseline; Wikipedia views were 0.9 times baseline; 49 news articles. Price fell 0.25% today.",
+    "caution": "Attention counts say nothing about the direction of future price moves."
+   }
+  ],
+  "changes": [
+   "Information Technology, the lagging sector at the prior close, was among the leaders, gaining 1.26% after a 2.28% drop.",
+   "Energy, which led sectors at the prior close, lagged on the day with a 0.15% gain.",
+   "All four major indexes ended higher, reversing the Nasdaq 100's 1.30% prior-close decline; yields edged up 0.01 point."
+  ]
+ },
+ "ai": {
+  "model": "claude-sonnet-5-5",
+  "ok": true,
+  "billed": true,
+  "usage": {
+   "inputTokens": 3755,
+   "outputTokens": 1147
+  },
+  "costUsd": 0.01898,
+  "error": null
+ },
+ "sources": [
+  {
+   "id": "finnhub",
+   "name": "Finnhub quotes",
+   "ok": true,
+   "ms": 273,
+   "error": null
+  },
+  {
+   "id": "treasury",
+   "name": "US Treasury yields",
+   "ok": true,
+   "ms": 95,
+   "error": null
+  },
+  {
+   "id": "fred",
+   "name": "FRED (VIX, oil, release dates)",
+   "ok": true,
+   "ms": 1470,
+   "error": null
+  },
+  {
+   "id": "rss",
+   "name": "RSS headlines",
+   "ok": true,
+   "ms": 280,
+   "error": null
+  },
+  {
+   "id": "apewisdom",
+   "name": "ApeWisdom",
+   "ok": true,
+   "ms": 258,
+   "error": null
+  },
+  {
+   "id": "signal:wikipedia",
+   "name": "Wikipedia pageviews",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "signal:news",
+   "name": "Finnhub company news",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "signal:finnhub",
+   "name": "Finnhub quotes (signal)",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "signal:edgar",
+   "name": "SEC EDGAR",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 3
+  },
+  {
+   "id": "scorecard:finnhub",
+   "name": "Finnhub quotes (scorecard)",
+   "ok": true,
+   "ms": null,
+   "error": null
+  },
+  {
+   "id": "anthropic",
+   "name": "Claude brief",
+   "ok": true,
+   "ms": null,
+   "error": null
+  }
+ ]
+}
