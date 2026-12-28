@@ -1,137 +1,137 @@
 {
  "schema": 1,
  "mode": "open",
- "date": "2026-12-24",
- "generatedAt": "2026-12-24T14:02:36.638Z",
- "earlyClose": "Christmas Eve",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T14:11:33.213Z",
+ "earlyClose": null,
  "indices": {
   "ok": true,
-  "asOf": "2026-12-23T21:00:00.000Z",
+  "asOf": "2026-12-24T21:00:00.000Z",
   "note": "Index levels are shown through ETF proxies.",
   "items": [
    {
     "symbol": "SPY",
     "label": "S&P 500",
     "proxy": "SPY ETF",
-    "last": 734.44,
-    "change": 5.74,
-    "changePct": 0.7877,
-    "open": 728.51,
-    "high": 734.82,
-    "low": 726.94,
-    "prevClose": 728.7,
-    "changeFromOpenPct": 0.81
+    "last": 740.23,
+    "change": 5.79,
+    "changePct": 0.7884,
+    "open": 736.62,
+    "high": 740.47,
+    "low": 736.27,
+    "prevClose": 734.44,
+    "changeFromOpenPct": 0.49
    },
    {
     "symbol": "QQQ",
     "label": "Nasdaq 100",
     "proxy": "QQQ ETF",
-    "last": 677.26,
-    "change": 8.07,
-    "changePct": 1.2059,
-    "open": 668,
-    "high": 677.74,
-    "low": 666.39,
-    "prevClose": 669.19,
-    "changeFromOpenPct": 1.39
+    "last": 680.84,
+    "change": 3.58,
+    "changePct": 0.5286,
+    "open": 679.05,
+    "high": 683.4863,
+    "low": 678.54,
+    "prevClose": 677.26,
+    "changeFromOpenPct": 0.26
    },
    {
     "symbol": "DIA",
     "label": "Dow Jones Industrial",
     "proxy": "DIA ETF",
-    "last": 500.17,
-    "change": 3.05,
-    "changePct": 0.6135,
-    "open": 498.39,
-    "high": 500.45,
-    "low": 497.175,
-    "prevClose": 497.12,
-    "changeFromOpenPct": 0.36
+    "last": 504.53,
+    "change": 4.36,
+    "changePct": 0.8717,
+    "open": 502.22,
+    "high": 504.79,
+    "low": 501.62,
+    "prevClose": 500.17,
+    "changeFromOpenPct": 0.46
    },
    {
     "symbol": "IWM",
     "label": "Russell 2000",
     "proxy": "IWM ETF",
-    "last": 266.77,
-    "change": 1.19,
-    "changePct": 0.4481,
-    "open": 265.82,
-    "high": 266.99,
-    "low": 264.571,
-    "prevClose": 265.58,
-    "changeFromOpenPct": 0.36
+    "last": 268.07,
+    "change": 1.3,
+    "changePct": 0.4873,
+    "open": 267.55,
+    "high": 268.88,
+    "low": 266.73,
+    "prevClose": 266.77,
+    "changeFromOpenPct": 0.19
    }
   ]
  },
  "sectors": {
   "ok": true,
-  "asOf": "2026-12-23T21:00:00.000Z",
+  "asOf": "2026-12-24T21:00:00.000Z",
   "items": [
    {
-    "symbol": "XLI",
-    "name": "Industrials",
-    "changePct": 1.2797,
-    "changeFromOpenPct": 1.21
-   },
-   {
-    "symbol": "XLK",
-    "name": "Information Technology",
-    "changePct": 1.2565,
-    "changeFromOpenPct": 1.79
+    "symbol": "XLC",
+    "name": "Communication Services",
+    "changePct": 1.2091,
+    "changeFromOpenPct": 0.81
    },
    {
     "symbol": "XLRE",
     "name": "Real Estate",
-    "changePct": 0.9042,
-    "changeFromOpenPct": 0.61
-   },
-   {
-    "symbol": "XLB",
-    "name": "Materials",
-    "changePct": 0.8591,
-    "changeFromOpenPct": 0.43
-   },
-   {
-    "symbol": "XLV",
-    "name": "Health Care",
-    "changePct": 0.6833,
-    "changeFromOpenPct": 0.13
-   },
-   {
-    "symbol": "XLU",
-    "name": "Utilities",
-    "changePct": 0.6034,
-    "changeFromOpenPct": 0.16
+    "changePct": 1.1873,
+    "changeFromOpenPct": 0.96
    },
    {
     "symbol": "XLF",
     "name": "Financials",
-    "changePct": 0.4887,
-    "changeFromOpenPct": -0.02
+    "changePct": 1.0447,
+    "changeFromOpenPct": 0.57
    },
    {
-    "symbol": "XLP",
-    "name": "Consumer Staples",
-    "changePct": 0.4661,
-    "changeFromOpenPct": -0.06
-   },
-   {
-    "symbol": "XLC",
-    "name": "Communication Services",
-    "changePct": 0.3355,
-    "changeFromOpenPct": 0.03
-   },
-   {
-    "symbol": "XLY",
-    "name": "Consumer Discretionary",
-    "changePct": 0.2625,
-    "changeFromOpenPct": 0.06
+    "symbol": "XLV",
+    "name": "Health Care",
+    "changePct": 0.9568,
+    "changeFromOpenPct": 0.54
    },
    {
     "symbol": "XLE",
     "name": "Energy",
-    "changePct": 0.1465,
-    "changeFromOpenPct": 0.94
+    "changePct": 0.8775,
+    "changeFromOpenPct": 0.93
+   },
+   {
+    "symbol": "XLB",
+    "name": "Materials",
+    "changePct": 0.8518,
+    "changeFromOpenPct": 0.53
+   },
+   {
+    "symbol": "XLU",
+    "name": "Utilities",
+    "changePct": 0.7843,
+    "changeFromOpenPct": 0.62
+   },
+   {
+    "symbol": "XLP",
+    "name": "Consumer Staples",
+    "changePct": 0.7242,
+    "changeFromOpenPct": 0.6
+   },
+   {
+    "symbol": "XLI",
+    "name": "Industrials",
+    "changePct": 0.6466,
+    "changeFromOpenPct": 0.5
+   },
+   {
+    "symbol": "XLY",
+    "name": "Consumer Discretionary",
+    "changePct": 0.5237,
+    "changeFromOpenPct": -0.09
+   },
+   {
+    "symbol": "XLK",
+    "name": "Information Technology",
+    "changePct": 0.4496,
+    "changeFromOpenPct": 0.34
    }
   ]
  },
@@ -145,10 +145,10 @@
     "label": "10Y Treasury",
     "unit": "%",
     "attribution": "US Treasury",
-    "date": "2026-12-23",
-    "value": 5.03,
-    "prevDate": "2026-12-22",
-    "prevValue": 5.02,
+    "date": "2026-12-24",
+    "value": 5.04,
+    "prevDate": "2026-12-23",
+    "prevValue": 5.03,
     "change": 0.01
    },
    {
@@ -156,22 +156,22 @@
     "label": "2Y Treasury",
     "unit": "%",
     "attribution": "US Treasury",
-    "date": "2026-12-23",
-    "value": 4.86,
-    "prevDate": "2026-12-22",
-    "prevValue": 4.85,
-    "change": 0.01
+    "date": "2026-12-24",
+    "value": 4.85,
+    "prevDate": "2026-12-23",
+    "prevValue": 4.86,
+    "change": -0.01
    },
    {
     "id": "VIXCLS",
     "label": "CBOE VIX",
     "unit": "index",
     "attribution": "CBOE via FRED",
-    "date": "2026-12-22",
-    "value": 17.35,
-    "prevDate": "2026-12-21",
-    "prevValue": 17,
-    "change": 0.35
+    "date": "2026-12-23",
+    "value": 15.68,
+    "prevDate": "2026-12-22",
+    "prevValue": 17.35,
+    "change": -1.67
    },
    {
     "id": "DCOILWTICO",
@@ -189,10 +189,10 @@
     "label": "Gold (GLD ETF)",
     "unit": "$",
     "attribution": "Finnhub",
-    "date": "2026-12-23",
-    "value": 331.31,
-    "change": 1.63,
-    "changePct": 0.4944,
+    "date": "2026-12-24",
+    "value": 332.44,
+    "change": 1.13,
+    "changePct": 0.3411,
     "proxy": true
    }
   ]
@@ -202,27 +202,64 @@
   "note": "Release dates from FRED. Consensus estimates are not available from a free source.",
   "today": [
    {
-    "date": "2026-12-24",
-    "releaseId": 180,
-    "name": "Unemployment Insurance Weekly Claims Report"
-   }
-  ],
-  "upcoming": [
-   {
     "date": "2026-12-28",
     "releaseId": 435,
     "name": "Advance Economic Indicators"
-   },
+   }
+  ],
+  "upcoming": [
    {
     "date": "2026-12-31",
     "releaseId": 180,
     "name": "Unemployment Insurance Weekly Claims Report"
    }
   ],
-  "nextSession": "2026-12-28",
+  "nextSession": "2026-12-29",
   "earnings": [
    {
-    "symbol": "AFB",
+    "symbol": "MODV",
+    "hour": "",
+    "epsEstimate": -0.1326,
+    "epsActual": null
+   },
+   {
+    "symbol": "MODV",
+    "hour": "",
+    "epsEstimate": -0.2652,
+    "epsActual": null
+   },
+   {
+    "symbol": "AGSS",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "AVK",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CCD",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CHW",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CLRI",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CLWT",
     "hour": "",
     "epsEstimate": null,
     "epsActual": null
@@ -236,7 +273,7 @@
     "feed": "wsj",
     "source": "WSJ",
     "ok": true,
-    "count": 60,
+    "count": 61,
     "error": null
    },
    {
@@ -257,7 +294,7 @@
     "feed": "yahoo",
     "source": "Yahoo Finance",
     "ok": true,
-    "count": 19,
+    "count": 20,
     "error": null
    },
    {
@@ -271,171 +308,171 @@
   "items": [
    {
     "id": "h1",
-    "title": "What’s Really the Best Way To Get a Stain Out of A Shirt?",
-    "source": "Bloomberg",
-    "time": "2026-12-24T14:00:32.000Z",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt"
+    "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
+    "source": "CNBC",
+    "time": "2026-12-28T14:07:55.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
    },
    {
     "id": "h2",
-    "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-    "source": "CNBC",
-    "time": "2026-12-24T13:43:10.000Z",
-    "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html"
+    "title": "Thinking of Buying VOO in 2027? Here Are 5 Questions to Ask First.",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T14:03:01.000Z",
+    "link": "https://www.fool.com/investing/2026/12/28/thinking-of-buying-voo-in-2027-here-are-5-questions-to-ask-first/?.tsrc=rss"
    },
    {
     "id": "h3",
-    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    "source": "CNBC",
-    "time": "2026-12-24T13:37:52.000Z",
-    "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html"
+    "title": "Miami’s Little Havana Reacts to US Strikes on Cuba",
+    "source": "Bloomberg",
+    "time": "2026-12-28T13:59:26.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-28/miami-s-little-havana-reacts-to-us-strikes-on-cuba-video-my7cfu3p"
    },
    {
     "id": "h4",
-    "title": "Will The Santa Claus Rally Save 2027?",
-    "source": "Yahoo Finance",
-    "time": "2026-12-24T13:36:04.000Z",
-    "link": "https://www.trefis.com/stock/spy/articles/638239/will-the-santa-claus-rally-save-2027/2026-12-24?.tsrc=rss"
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "source": "CNBC",
+    "time": "2026-12-28T13:54:01.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
    },
    {
     "id": "h5",
-    "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
-    "source": "Bloomberg",
-    "time": "2026-12-24T13:23:26.000Z",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk"
+    "title": "Cipher Digital's Debt Is The Risk Behind Its Leases",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T13:50:05.000Z",
+    "link": "https://www.trefis.com/stock/cifr/articles/638960/cipher-digital-s-debt-is-the-risk-behind-its-leases/2026-12-28?.tsrc=rss"
    },
    {
     "id": "h6",
-    "title": "Is HPE Stock Paying You Enough For Its Swings?",
+    "title": "Stock futures sink after U.S. airstrikes against Cuba",
     "source": "Yahoo Finance",
-    "time": "2026-12-24T13:20:14.000Z",
-    "link": "https://www.trefis.com/stock/hpe/articles/638266/is-hpe-stock-paying-you-enough-for-its-swings/2026-12-24?.tsrc=rss"
+    "time": "2026-12-28T13:50:03.000Z",
+    "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss"
    },
    {
     "id": "h7",
-    "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-    "source": "CNBC",
-    "time": "2026-12-24T13:15:01.000Z",
-    "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html"
+    "title": "The S&P 500 Just Flashed a Warning Sign Seen Only 8 Times Since 1950. Here's Where History Says the S&P 500 is Headed Next.",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T13:50:02.000Z",
+    "link": "https://www.fool.com/investing/2026/12/28/the-s-and-p-500-just-flashed-a-warning-sign-seen-only-8-times-since-1950-here-s-where-history-says-the-s-and-p-500-is-headed-next/?.tsrc=rss"
    },
    {
     "id": "h8",
-    "title": "US Stock Market Today: S&P 500 Futures Edge Up On Steady Core PCE And Fed Path",
+    "title": "Why Ciena Stock's Fall Hasn't Made It Safer",
     "source": "Yahoo Finance",
-    "time": "2026-12-24T13:08:45.000Z",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130845939.html?.tsrc=rss"
+    "time": "2026-12-28T13:49:57.000Z",
+    "link": "https://www.trefis.com/stock/cien/articles/638916/why-ciena-stock-s-fall-hasn-t-made-it-safer/2026-12-28?.tsrc=rss"
    },
    {
     "id": "h9",
-    "title": "“Just Two Stocks,” Micron and Nvidia, Drive About Half of Expected S&P Earnings Growth, Sonders Says. Index Funds Ride Them",
-    "source": "Yahoo Finance",
-    "time": "2026-12-24T13:06:33.000Z",
-    "link": "https://www.tikr.com/blog/just-two-stocks-micron-and-nvidia-drive-about-half-of-expected-sp-earnings-growth-sonders-says-index-funds-ride-them?ref=yahoofinance&tlnk=yf-261224-79vmrg7c&.tsrc=rss"
+    "title": "US launches long-threatened attack on Cuban military targets - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-28T13:46:54.000Z",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
    },
    {
     "id": "h10",
-    "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
-    "source": "Bloomberg",
-    "time": "2026-12-24T13:04:22.000Z",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion"
+    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "source": "CNBC",
+    "time": "2026-12-28T13:45:44.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
    },
    {
     "id": "h11",
-    "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
-    "source": "Bloomberg",
-    "time": "2026-12-24T13:03:23.000Z",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video"
+    "title": "Is Broadcom Stock Still A Buy Right Now?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T13:40:06.000Z",
+    "link": "https://www.trefis.com/stock/avgo/articles/638948/is-broadcom-stock-still-a-buy-right-now/2026-12-28?.tsrc=rss"
    },
    {
     "id": "h12",
-    "title": "Business is booming in the year-round Christmas town",
+    "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
     "source": "CNBC",
-    "time": "2026-12-24T13:00:02.000Z",
-    "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html"
+    "time": "2026-12-28T13:29:58.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html"
    },
    {
     "id": "h13",
-    "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
-    "source": "Bloomberg",
-    "time": "2026-12-24T13:00:00.000Z",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm"
+    "title": "The stock market's January trend could pay off big for investors in 2027",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T13:18:16.000Z",
+    "link": "https://finance.yahoo.com/markets/article/the-stock-markets-january-trend-could-pay-off-big-for-investors-in-2027-131816986.html?.tsrc=rss"
    },
    {
     "id": "h14",
-    "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-    "source": "Yahoo Finance",
-    "time": "2026-12-24T13:00:00.000Z",
-    "link": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html?.tsrc=rss"
+    "title": "Here's when it may make sense to reduce your 401(k) contributions",
+    "source": "CNBC",
+    "time": "2026-12-28T13:15:01.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html"
    },
    {
     "id": "h15",
-    "title": "Premarket movers: Rare earth stocks fall on U.S.-China trade truce",
+    "title": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Temper Risk Appetite",
     "source": "Yahoo Finance",
-    "time": "2026-12-24T12:47:23.000Z",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-rare-earth-stocks-124723326.html?.tsrc=rss"
+    "time": "2026-12-28T13:07:32.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130732748.html?.tsrc=rss"
    },
    {
     "id": "h16",
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as investors eye Santa Claus rally",
-    "source": "Yahoo Finance",
-    "time": "2026-12-24T12:18:04.000Z",
-    "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html?.tsrc=rss"
+    "title": "Stocks dip on chip worries; US attack on Cuba boosts dollar - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-28T13:06:53.000Z",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
    },
    {
     "id": "h17",
-    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
-    "source": "Reuters",
-    "time": "2026-12-24T12:11:20.000Z",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5"
+    "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+    "source": "CNBC",
+    "time": "2026-12-28T13:00:41.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html"
    },
    {
     "id": "h18",
-    "title": "Four Charts That Defined Investing This Year",
-    "source": "WSJ",
-    "time": "2026-12-24T11:21:00.000Z",
-    "link": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3?mod=rss_markets_main"
+    "title": "US Stock Futures Today: Alphabet, Coinbase, Lockheed Martin, Nvidia",
+    "source": "Bloomberg",
+    "time": "2026-12-28T12:48:12.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-today-alphabet-coinbase-lockheed-martin-nvidia"
    },
    {
     "id": "h19",
-    "title": "Why This Year’s Blockbuster IPOs Weren’t a Win for Public Markets",
-    "source": "WSJ",
-    "time": "2026-12-24T10:30:00.000Z",
-    "link": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main"
+    "title": "US Strike on Cuba Likely a ‘One-Off Case,’ CSIS’s Roule Says",
+    "source": "Bloomberg",
+    "time": "2026-12-28T12:45:31.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-28/us-strike-on-cuba-likely-a-one-off-case-csis-s-roule-video"
    },
    {
     "id": "h20",
-    "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
-    "source": "WSJ",
-    "time": "2026-12-24T10:30:00.000Z",
-    "link": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9?mod=rss_markets_main"
+    "title": "Russia denounces US strike on Cuba as 'unprovoked act of aggression' - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-28T12:44:47.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5"
    },
    {
     "id": "h21",
-    "title": "Hezbollah suspends Lebanon protests for Christmas holiday - Reuters",
+    "title": "World reacts to US military strikes on Cuba - Reuters",
     "source": "Reuters",
-    "time": "2026-12-24T08:45:36.000Z",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5"
+    "time": "2026-12-28T12:26:58.000Z",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5"
    },
    {
     "id": "h22",
-    "title": "South African rand inches up in thin holiday trade - Reuters",
-    "source": "Reuters",
-    "time": "2026-12-24T07:16:33.000Z",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUlJSmJXX0I0X1NJQVotQUdiT0Z3SlBjUXozd2dic2RpQlpWZlJBTG83SlZ5QjAzU0dqLTFseEZNOEVTajV4RTE5a3lFc2t3QnJ0SVowMzVydnBJbGVLbXhmYlh1SFRCUmdZblJlSWN3d1pOQnN0MWUxb0VXWHdKWmdaOExRXzUxbm1LZ3Z4ZHo2Sll3RTBOdGlxa3U?oc=5"
+    "title": "U.S. closes Cuba airspace to commercial flights after attack",
+    "source": "CNBC",
+    "time": "2026-12-28T12:25:14.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
    },
    {
     "id": "h23",
-    "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom - Reuters",
+    "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
     "source": "Reuters",
-    "time": "2026-12-24T07:14:38.000Z",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRXJqVjlmTUJzWjZXOHBjeDZjLVB1SF9aTkk5R2sySmF1cEdfZU5pRmxnWmxhSHJQVDYwNWRxRjJyVkpWN2UxWGV5S0IwVDJoQnVyV1p1NmsyUVpqZFBxckt5MWFsV1hFMldhOU9paEdwazJOSUFVUE93d2lYSHJqbUNyUEFkNFZmUERlUHI2SktKdy1jMXlsVUdsZ0xEelBIbVZPMHM1b0lYV3lPbjh4S2k5ZTJKYjVxeE52a01iSHBuU0hKU2NF?oc=5"
+    "time": "2026-12-28T11:22:35.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5"
    },
    {
     "id": "h24",
-    "title": "Bahrain says threat has passed after issuing security alert - Reuters",
+    "title": "Oil futures stabilise after spike from US strike on Cuba - Reuters",
     "source": "Reuters",
-    "time": "2026-12-24T01:00:52.000Z",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeG1vMEFsbm53TUFmdFpZalhFa0t5djNrTXZaRDk5a0JnUWNZZU1NMWVnZmM2cFNCQ0R1ZE54a1Fxa2RPZVFiZ2ViSkZwVWFnX3Itd0tDQVRDMFBEWE9BbnNwb2g2MUphOFFBb0x5YmJQN1dRS2dKLXliM2xuRlQxbm9xam1Vdmw2cDJvdWoxNGlERGtFVWVRekRRTU9aaW9jdl91Z3FFdEVJMXd2c2lmYWNmOA?oc=5"
+    "time": "2026-12-28T11:21:04.000Z",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
    }
   ]
  },
@@ -454,208 +491,89 @@
    "scorecardMovePct": 3,
    "maxCandidates": 8
   },
-  "universe": 90,
-  "baselineDaysStored": 6,
-  "baselineNote": "Mentions are compared with MURMUR's own 6-day average.",
+  "universe": 91,
+  "baselineDaysStored": 7,
+  "baselineNote": "Mentions are compared with MURMUR's own 7-day average.",
   "available": {
    "reddit": true,
-   "wikipedia": true,
-   "news": true,
+   "wikipedia": false,
+   "news": false,
    "tone": false,
-   "price": true,
-   "filings": true
+   "price": false,
+   "filings": false
   },
-  "flags": [
-   {
-    "ticker": "SPCX",
-    "name": "SpaceX",
-    "tier": "three",
-    "tierLabel": "Three-source",
-    "sources": {
-     "reddit": true,
-     "wikipedia": true,
-     "news": true
-    },
-    "sourcesFiring": 3,
-    "divergence": false,
-    "reading": "anticipation",
-    "metrics": {
-     "mentions": 97,
-     "mentionsBaseline": 51.7,
-     "mentionsBaselineKind": "6-day average",
-     "mentionsRatio": 1.88,
-     "redditRank": 4,
-     "wikiViews": 5620,
-     "wikiBaseline": 2919,
-     "wikiRatio": 1.93,
-     "newsArticles": 79,
-     "newsTone": null,
-     "newsToneLabel": null,
-     "priceChangePct": 3.03,
-     "priceSession": "prior session"
-    },
-    "filings": [
-     {
-      "form": "4",
-      "filed": "2026-12-23",
-      "link": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml"
-     },
-     {
-      "form": "4",
-      "filed": "2026-12-21",
-      "link": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml"
-     }
-    ],
-    "links": [
-     {
-      "label": "Reddit search",
-      "url": "https://www.reddit.com/search/?q=%24SPCX"
-     },
-     {
-      "label": "News",
-      "url": "https://news.google.com/search?q=SPCX%20stock"
-     },
-     {
-      "label": "SEC filings",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=SPCX&type=&dateb=&owner=include&count=40"
-     },
-     {
-      "label": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/SpaceX"
-     }
-    ]
-   },
-   {
-    "ticker": "AMZN",
-    "name": "Amazon",
-    "tier": "two",
-    "tierLabel": "Two-source",
-    "sources": {
-     "reddit": true,
-     "wikipedia": false,
-     "news": true
-    },
-    "sourcesFiring": 2,
-    "divergence": false,
-    "reading": "anticipation",
-    "metrics": {
-     "mentions": 74,
-     "mentionsBaseline": 25.7,
-     "mentionsBaselineKind": "6-day average",
-     "mentionsRatio": 2.88,
-     "redditRank": 5,
-     "wikiViews": 4271,
-     "wikiBaseline": 4431,
-     "wikiRatio": 0.96,
-     "newsArticles": 60,
-     "newsTone": null,
-     "newsToneLabel": null,
-     "priceChangePct": 0.15,
-     "priceSession": "prior session"
-    },
-    "filings": [],
-    "links": [
-     {
-      "label": "Reddit search",
-      "url": "https://www.reddit.com/search/?q=%24AMZN"
-     },
-     {
-      "label": "News",
-      "url": "https://news.google.com/search?q=AMZN%20stock"
-     },
-     {
-      "label": "SEC filings",
-      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=AMZN&type=&dateb=&owner=include&count=40"
-     },
-     {
-      "label": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Amazon_(company)"
-     }
-    ]
-   }
-  ]
+  "flags": []
  },
  "scorecard": null,
  "brief": {
-  "headline": "Stocks Rise Into Christmas Eve; Tech and Industrials Lead",
-  "summary": "As of the prior close, all four major indexes gained, led by the Nasdaq 100 at 1.21% and the S&P 500 at 0.79%. Industrials and Information Technology led the sectors, while Energy lagged. The 10-year Treasury yield was 5.03%, up 0.01 point, and the 2-year was 4.86%, up 0.01.",
-  "catalyst": "The Unemployment Insurance Weekly Claims Report is the main scheduled release today. AFB is the only earnings report listed. One headline notes steady core PCE inflation data.",
+  "headline": "Stocks Closed Higher Before Cuba Strike Headlines",
+  "summary": "As of the Dec. 24 close, the S&P 500 rose 0.79%, the Dow gained 0.87% and the Nasdaq 100 rose 0.53%, with Communication Services, Real Estate and Financials leading and Information Technology lagging. The 10-year Treasury yield was 5.04% and the VIX stood at 15.68 as of Dec. 23. Overnight headlines point to softer futures after U.S. strikes on Cuba.",
+  "catalyst": "The Advance Economic Indicators report is the scheduled release today. Headlines also cite U.S. airstrikes on Cuba and a resulting dip in stock futures.",
   "watch": [
    {
-    "title": "Weekly jobless claims report",
-    "why": "It is the only economic release on today's calendar, and it gives a fresh read on the labor market before the holiday."
+    "title": "Futures reaction to U.S. strikes on Cuba",
+    "why": "Headlines report futures sinking and oil spiking, then stabilising, after the strike. The prior close was higher, so the open may differ from Dec. 24 levels."
    },
    {
     "title": "Treasury yields near 5%",
-    "why": "The 10-year yield sits at 5.03% and the 2-year at 4.86%. Both ticked up 0.01 point on the day, so rates remain in focus."
+    "why": "The 10-year yield sat at 5.04% and one headline links higher yields to tempered risk appetite in S&P 500 futures."
    },
    {
-    "title": "Chip export curbs and shortage warnings",
-    "why": "One headline says chip curbs halted a year-end rally and ASML warned of shortage risk. Information Technology was a top sector at the close."
+    "title": "Oil and chip-sector headlines",
+    "why": "WTI crude was $86.64 per barrel as of Dec. 22, and headlines mention oil volatility and chip worries weighing on stocks."
    }
   ],
   "themes": [
    {
-    "theme": "Santa Claus rally watch",
-    "frame": "Several headlines ask whether the traditional year-end rally will continue as futures edge higher on steady core PCE inflation and the expected Fed path.",
+    "theme": "U.S. strike on Cuba",
+    "frame": "Multiple outlets report U.S. military action against Cuban targets, a closed airspace to commercial flights and reactions from other governments.",
     "headlineIds": [
-     "h4",
-     "h8",
-     "h16"
-    ]
-   },
-   {
-    "theme": "Chips and AI-driven concentration",
-    "frame": "Headlines point to narrow market leadership. Micron and Nvidia drive about half of expected S&P earnings growth, and chip curbs and shortage risks are in focus.",
-    "headlineIds": [
-     "h5",
+     "h1",
      "h9",
-     "h14"
+     "h10",
+     "h21"
     ]
    },
    {
-    "theme": "Geopolitics and oil",
-    "frame": "Oil steadied as Trump eased Iran fears amid tanker attacks, while other reports cover Houthi missile interceptions, a Bahrain alert and a US-China trade truce.",
+    "theme": "Futures, oil and dollar reaction",
+    "frame": "Pre-market coverage describes futures slipping, oil spiking then stabilising, and a firmer dollar following the strike.",
     "headlineIds": [
-     "h17",
-     "h23",
+     "h6",
+     "h16",
      "h24",
      "h15"
     ]
    },
    {
-    "theme": "Deals and year-end reviews",
-    "frame": "Reports cover takeover activity, including Ares-XPLR and Imperial Brands, alongside looks back at the year's charts and blockbuster IPOs.",
+    "theme": "Fed, rates and tariff policy",
+    "frame": "Headlines cover presidential criticism of the Federal Reserve, calls for lower rates and a possible tariff increase on Canadian vehicles on Jan. 1.",
     "headlineIds": [
-     "h10",
-     "h11",
-     "h18",
-     "h19"
+     "h4",
+     "h17",
+     "h15"
+    ]
+   },
+   {
+    "theme": "Year-end market review",
+    "frame": "Several pieces look back at 2026 and ahead to 2027, including historical patterns for the S&P 500.",
+    "headlineIds": [
+     "h12",
+     "h7",
+     "h13"
     ]
    }
   ],
-  "chatter": [
-   {
-    "ticker": "SPCX",
-    "note": "Reddit mentions were 97, about 1.9 times baseline. Wikipedia views ran 1.93 times baseline, with 79 news articles in 24 hours. Shares gained 3.03% in the prior session.",
-    "caution": "Attention counts show interest, not direction, and cannot indicate what price does next."
-   },
-   {
-    "ticker": "AMZN",
-    "note": "Reddit mentions were 74, about 2.9 times baseline. Wikipedia views were near normal at 0.96 times baseline, with 60 news articles in 24 hours.",
-    "caution": "Higher chatter does not show whether views are positive or negative, or predict price moves."
-   }
-  ]
+  "chatter": []
  },
  "ai": {
   "model": "claude-sonnet-5-5",
   "ok": true,
   "billed": true,
   "usage": {
-   "inputTokens": 3189,
-   "outputTokens": 1044
+   "inputTokens": 2868,
+   "outputTokens": 825
   },
-  "costUsd": 0.016818,
+  "costUsd": 0.013986,
   "error": null
  },
  "sources": [
@@ -663,68 +581,36 @@
    "id": "finnhub",
    "name": "Finnhub quotes",
    "ok": true,
-   "ms": 265,
+   "ms": 389,
    "error": null
   },
   {
    "id": "treasury",
    "name": "US Treasury yields",
    "ok": true,
-   "ms": 113,
+   "ms": 314,
    "error": null
   },
   {
    "id": "fred",
    "name": "FRED (VIX, oil, release dates)",
    "ok": true,
-   "ms": 334,
+   "ms": 641,
    "error": null
   },
   {
    "id": "rss",
    "name": "RSS headlines",
    "ok": true,
-   "ms": 191,
+   "ms": 817,
    "error": null
   },
   {
    "id": "apewisdom",
    "name": "ApeWisdom",
    "ok": true,
-   "ms": 221,
+   "ms": 861,
    "error": null
-  },
-  {
-   "id": "signal:wikipedia",
-   "name": "Wikipedia pageviews",
-   "ok": true,
-   "ms": null,
-   "error": null,
-   "calls": 2
-  },
-  {
-   "id": "signal:news",
-   "name": "Finnhub company news",
-   "ok": true,
-   "ms": null,
-   "error": null,
-   "calls": 2
-  },
-  {
-   "id": "signal:finnhub",
-   "name": "Finnhub quotes (signal)",
-   "ok": true,
-   "ms": null,
-   "error": null,
-   "calls": 2
-  },
-  {
-   "id": "signal:edgar",
-   "name": "SEC EDGAR",
-   "ok": true,
-   "ms": null,
-   "error": null,
-   "calls": 2
   },
   {
    "id": "anthropic",
