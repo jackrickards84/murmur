@@ -1,0 +1,634 @@
+{
+ "schema": 1,
+ "mode": "close",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T21:15:04.340Z",
+ "earlyClose": null,
+ "indices": {
+  "ok": true,
+  "asOf": "2026-12-28T21:00:00.000Z",
+  "note": "Index levels are shown through ETF proxies.",
+  "items": [
+   {
+    "symbol": "SPY",
+    "label": "S&P 500",
+    "proxy": "SPY ETF",
+    "last": 738.58,
+    "change": -1.65,
+    "changePct": -0.2229,
+    "open": 736.55,
+    "high": 739.12,
+    "low": 734.78,
+    "prevClose": 740.23,
+    "changeFromOpenPct": 0.28
+   },
+   {
+    "symbol": "QQQ",
+    "label": "Nasdaq 100",
+    "proxy": "QQQ ETF",
+    "last": 678.67,
+    "change": -2.17,
+    "changePct": -0.3187,
+    "open": 676.189,
+    "high": 679.38,
+    "low": 672.19,
+    "prevClose": 680.84,
+    "changeFromOpenPct": 0.37
+   },
+   {
+    "symbol": "DIA",
+    "label": "Dow Jones Industrial",
+    "proxy": "DIA ETF",
+    "last": 504.08,
+    "change": -0.45,
+    "changePct": -0.0892,
+    "open": 502.97,
+    "high": 504.75,
+    "low": 502.33,
+    "prevClose": 504.53,
+    "changeFromOpenPct": 0.22
+   },
+   {
+    "symbol": "IWM",
+    "label": "Russell 2000",
+    "proxy": "IWM ETF",
+    "last": 267.21,
+    "change": -0.86,
+    "changePct": -0.3208,
+    "open": 267.23,
+    "high": 268.249,
+    "low": 266.595,
+    "prevClose": 268.07,
+    "changeFromOpenPct": -0.01
+   }
+  ]
+ },
+ "sectors": {
+  "ok": true,
+  "asOf": "2026-12-28T21:00:00.000Z",
+  "items": [
+   {
+    "symbol": "XLE",
+    "name": "Energy",
+    "changePct": 0.3544,
+    "changeFromOpenPct": 0.02
+   },
+   {
+    "symbol": "XLP",
+    "name": "Consumer Staples",
+    "changePct": 0.3146,
+    "changeFromOpenPct": 0.22
+   },
+   {
+    "symbol": "XLB",
+    "name": "Materials",
+    "changePct": 0.2815,
+    "changeFromOpenPct": 0.56
+   },
+   {
+    "symbol": "XLRE",
+    "name": "Real Estate",
+    "changePct": 0.0221,
+    "changeFromOpenPct": 0.07
+   },
+   {
+    "symbol": "XLI",
+    "name": "Industrials",
+    "changePct": 0,
+    "changeFromOpenPct": 0.16
+   },
+   {
+    "symbol": "XLV",
+    "name": "Health Care",
+    "changePct": -0.0716,
+    "changeFromOpenPct": -0.13
+   },
+   {
+    "symbol": "XLK",
+    "name": "Information Technology",
+    "changePct": -0.1313,
+    "changeFromOpenPct": 0.82
+   },
+   {
+    "symbol": "XLU",
+    "name": "Utilities",
+    "changePct": -0.1373,
+    "changeFromOpenPct": -0.39
+   },
+   {
+    "symbol": "XLF",
+    "name": "Financials",
+    "changePct": -0.2139,
+    "changeFromOpenPct": 0.09
+   },
+   {
+    "symbol": "XLY",
+    "name": "Consumer Discretionary",
+    "changePct": -0.4201,
+    "changeFromOpenPct": 0.19
+   },
+   {
+    "symbol": "XLC",
+    "name": "Communication Services",
+    "changePct": -0.8727,
+    "changeFromOpenPct": -0.03
+   }
+  ]
+ },
+ "rates": {
+  "ok": true,
+  "partial": false,
+  "note": null,
+  "items": [
+   {
+    "id": "DGS10",
+    "label": "10Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-28",
+    "value": 5.04,
+    "prevDate": "2026-12-24",
+    "prevValue": 5.04,
+    "change": 0
+   },
+   {
+    "id": "DGS2",
+    "label": "2Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-28",
+    "value": 4.85,
+    "prevDate": "2026-12-24",
+    "prevValue": 4.85,
+    "change": 0
+   },
+   {
+    "id": "VIXCLS",
+    "label": "CBOE VIX",
+    "unit": "index",
+    "attribution": "CBOE via FRED",
+    "date": "2026-12-24",
+    "value": 14.82,
+    "prevDate": "2026-12-23",
+    "prevValue": 15.68,
+    "change": -0.86
+   },
+   {
+    "id": "DCOILWTICO",
+    "label": "WTI Crude",
+    "unit": "$/bbl",
+    "attribution": "EIA via FRED",
+    "date": "2026-12-22",
+    "value": 86.64,
+    "prevDate": "2026-12-21",
+    "prevValue": 84.47,
+    "change": 2.17
+   },
+   {
+    "id": "GLD",
+    "label": "Gold (GLD ETF)",
+    "unit": "$",
+    "attribution": "Finnhub",
+    "date": "2026-12-28",
+    "value": 329.02,
+    "change": -3.42,
+    "changePct": -1.0288,
+    "proxy": true
+   }
+  ]
+ },
+ "calendar": {
+  "ok": true,
+  "note": "Release dates from FRED. Consensus estimates are not available from a free source.",
+  "today": [
+   {
+    "date": "2026-12-28",
+    "releaseId": 435,
+    "name": "Advance Economic Indicators"
+   }
+  ],
+  "upcoming": [
+   {
+    "date": "2026-12-31",
+    "releaseId": 180,
+    "name": "Unemployment Insurance Weekly Claims Report"
+   }
+  ],
+  "nextSession": "2026-12-29",
+  "earnings": [
+   {
+    "symbol": "MODV",
+    "hour": "",
+    "epsEstimate": -0.1326,
+    "epsActual": null
+   },
+   {
+    "symbol": "MODV",
+    "hour": "",
+    "epsEstimate": -0.2652,
+    "epsActual": null
+   },
+   {
+    "symbol": "AGSS",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "AVK",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CCD",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CHW",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CLRI",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CLWT",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   }
+  ]
+ },
+ "headlines": {
+  "ok": true,
+  "feeds": [
+   {
+    "feed": "wsj",
+    "source": "WSJ",
+    "ok": true,
+    "count": 61,
+    "error": null
+   },
+   {
+    "feed": "marketwatch",
+    "source": "MarketWatch",
+    "ok": true,
+    "count": 30,
+    "error": null
+   },
+   {
+    "feed": "bloomberg",
+    "source": "Bloomberg",
+    "ok": true,
+    "count": 20,
+    "error": null
+   },
+   {
+    "feed": "yahoo",
+    "source": "Yahoo Finance",
+    "ok": true,
+    "count": 19,
+    "error": null
+   },
+   {
+    "feed": "cnbc",
+    "source": "CNBC",
+    "ok": true,
+    "count": 30,
+    "error": null
+   }
+  ],
+  "items": [
+   {
+    "id": "h1",
+    "title": "World is in a transitional moment: NASDAQ’s Friedman",
+    "source": "Bloomberg",
+    "time": "2026-12-28T20:39:35.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video"
+   },
+   {
+    "id": "h2",
+    "title": "Update: US Equity Indexes Fall as Big Tech Wobbles After Trump Clears Path for Chip Controls",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T20:22:43.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-big-202243078.html?.tsrc=rss"
+   },
+   {
+    "id": "h3",
+    "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
+    "source": "Bloomberg",
+    "time": "2026-12-28T20:21:17.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term"
+   },
+   {
+    "id": "h4",
+    "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T20:06:22.000Z",
+    "link": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/?.tsrc=rss"
+   },
+   {
+    "id": "h5",
+    "title": "The housing market is still struggling, but prices keep rising. Here's why",
+    "source": "CNBC",
+    "time": "2026-12-28T19:56:55.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html"
+   },
+   {
+    "id": "h6",
+    "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+    "source": "CNBC",
+    "time": "2026-12-28T19:49:20.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html"
+   },
+   {
+    "id": "h7",
+    "title": "US prepared for Cuba retaliation that never came - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-28T19:38:08.000Z",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5"
+   },
+   {
+    "id": "h8",
+    "title": "SCHD Is Beating the S&P 500 by the Most Since It Launched",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T19:32:25.000Z",
+    "link": "https://247wallst.com/investing/2026/12/28/schd-is-beating-the-sp-500-by-the-most-since-it-launched/?.tsrc=rss"
+   },
+   {
+    "id": "h9",
+    "title": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-28T19:32:19.000Z",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5"
+   },
+   {
+    "id": "h10",
+    "title": "Stock market sinks after U.S. airstrikes against Cuba",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T19:31:14.000Z",
+    "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss"
+   },
+   {
+    "id": "h11",
+    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+    "source": "CNBC",
+    "time": "2026-12-28T19:13:57.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html"
+   },
+   {
+    "id": "h12",
+    "title": "Cuba strike market jitters likely to fade unless conflict widens, deVere CEO says",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T19:09:09.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cuba-strike-market-jitters-likely-190909762.html?.tsrc=rss"
+   },
+   {
+    "id": "h13",
+    "title": "Reuters | Breaking International News & Views - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-28T18:59:17.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5"
+   },
+   {
+    "id": "h14",
+    "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
+    "source": "Bloomberg",
+    "time": "2026-12-28T18:58:41.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video"
+   },
+   {
+    "id": "h15",
+    "title": "Update: Big Tech Sends US Equity Indexes Lower as Trump Clears Path for Chip Controls",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T18:43:04.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/big-tech-sends-us-equity-184304941.html?.tsrc=rss"
+   },
+   {
+    "id": "h16",
+    "title": "3 Dividend Stocks that Crushed the S&P 500 in 2026: More Upside Ahead?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T18:37:00.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/3-dividend-stocks-crushed-p-183700237.html?.tsrc=rss"
+   },
+   {
+    "id": "h17",
+    "title": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-28T18:35:06.000Z",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+   },
+   {
+    "id": "h18",
+    "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-28T18:30:05.000Z",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5"
+   },
+   {
+    "id": "h19",
+    "title": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-28T18:25:07.000Z",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5"
+   },
+   {
+    "id": "h20",
+    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+    "source": "CNBC",
+    "time": "2026-12-28T18:11:48.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+   },
+   {
+    "id": "h21",
+    "title": "Update: Equities Fall Intraday as Investors Weigh US Strike on Cuba",
+    "source": "Yahoo Finance",
+    "time": "2026-12-28T18:04:48.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-investors-weigh-180448282.html?.tsrc=rss"
+   },
+   {
+    "id": "h22",
+    "title": "Oil prices edge lower, shaking off US strike on Cuba - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-28T17:24:42.000Z",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
+   },
+   {
+    "id": "h23",
+    "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
+    "source": "WSJ",
+    "time": "2026-12-28T17:23:00.000Z",
+    "link": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main"
+   },
+   {
+    "id": "h24",
+    "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+    "source": "CNBC",
+    "time": "2026-12-28T16:59:21.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html"
+   }
+  ]
+ },
+ "signal": {
+  "ok": true,
+  "rules": {
+   "redditMinMentions": 30,
+   "redditRatio": 1.8,
+   "baselineMinDays": 3,
+   "wikiMinViews": 500,
+   "wikiRatio": 1.5,
+   "newsElevated": 5,
+   "newsQuiet": 1,
+   "newsRelevance": 0.3,
+   "postMovePct": 5,
+   "scorecardMovePct": 3,
+   "maxCandidates": 8
+  },
+  "universe": 89,
+  "baselineDaysStored": 7,
+  "baselineNote": "Mentions are compared with MURMUR's own 7-day average.",
+  "available": {
+   "reddit": true,
+   "wikipedia": false,
+   "news": false,
+   "tone": false,
+   "price": false,
+   "filings": false
+  },
+  "flags": []
+ },
+ "scorecard": {
+  "ok": true,
+  "items": [],
+  "moved": 0,
+  "total": 0,
+  "threshold": 3,
+  "note": "The Open Brief flagged no names today."
+ },
+ "brief": {
+  "headline": "Stocks Slip on Day, but Recover From Opening Levels",
+  "summary": "The S&P 500 fell 0.22%, the Nasdaq 100 fell 0.32%, the Dow fell 0.09% and the Russell 2000 fell 0.32% from the prior close, though the first three finished above where they opened (the Russell 2000 was roughly flat from the open). Energy, Consumer Staples and Materials led the sectors, while Communication Services lagged with a 0.87% decline. The 10-year Treasury yield stayed at 5.04% and the 2-year at 4.85%, both unchanged.",
+  "catalyst": "Headlines tie the decline to U.S. strikes on Cuba and big tech weakness after chip-control news. Oil edged lower and the dollar rose, per headlines.",
+  "watch": [
+   {
+    "title": "Unemployment Insurance Weekly Claims Report",
+    "why": "The calendar lists it for Dec. 31, the next scheduled data release shown in today's data."
+   },
+   {
+    "title": "Big tech and chip-control headlines",
+    "why": "Headlines link the tech-led decline to the clearing of a path for chip controls, and Information Technology fell 0.13%."
+   },
+   {
+    "title": "Cuba developments and war powers debate",
+    "why": "Headlines report Democrats seeking limits on presidential war powers, and one commentator says market jitters may fade unless the conflict widens."
+   }
+  ],
+  "themes": [
+   {
+    "theme": "U.S. strikes on Cuba",
+    "frame": "Coverage describes the overnight strikes and presidential statements, with reports of pressure on world stocks, a stronger dollar and oil edging lower.",
+    "headlineIds": [
+     "h9",
+     "h10",
+     "h17",
+     "h22"
+    ]
+   },
+   {
+    "theme": "Political reaction",
+    "frame": "Headlines cover calls in Congress for limits on war powers and commentary on how the strikes sit with recent voter sentiment.",
+    "headlineIds": [
+     "h18",
+     "h19",
+     "h20"
+    ]
+   },
+   {
+    "theme": "Big tech and chip controls",
+    "frame": "Reports link losses in large technology names to a move clearing the path for chip controls.",
+    "headlineIds": [
+     "h2",
+     "h15"
+    ]
+   },
+   {
+    "theme": "Year-end outlook and dividend funds",
+    "frame": "Several pieces look back at 2026 or ahead, covering dividend funds versus the S&P 500, gold's behaviour and a cautious outlook for stocks.",
+    "headlineIds": [
+     "h8",
+     "h14",
+     "h16",
+     "h23"
+    ]
+   }
+  ],
+  "chatter": [],
+  "changes": [
+   "The morning brief expected softer futures; the major indexes did finish lower on the day but gained 0.22% to 0.37% from their opens, apart from the flat Russell 2000.",
+   "Communication Services, a leader in the Dec. 24 session, was the weakest sector today, down 0.87%.",
+   "Energy led the sectors, up 0.35%, while headlines said oil edged lower after the strike news."
+  ]
+ },
+ "ai": {
+  "model": "claude-sonnet-5-5",
+  "ok": true,
+  "billed": true,
+  "usage": {
+   "inputTokens": 3312,
+   "outputTokens": 942
+  },
+  "costUsd": 0.016044,
+  "error": null
+ },
+ "sources": [
+  {
+   "id": "finnhub",
+   "name": "Finnhub quotes",
+   "ok": true,
+   "ms": 799,
+   "error": null
+  },
+  {
+   "id": "treasury",
+   "name": "US Treasury yields",
+   "ok": true,
+   "ms": 485,
+   "error": null
+  },
+  {
+   "id": "fred",
+   "name": "FRED (VIX, oil, release dates)",
+   "ok": true,
+   "ms": 1545,
+   "error": null
+  },
+  {
+   "id": "rss",
+   "name": "RSS headlines",
+   "ok": true,
+   "ms": 811,
+   "error": null
+  },
+  {
+   "id": "apewisdom",
+   "name": "ApeWisdom",
+   "ok": true,
+   "ms": 851,
+   "error": null
+  },
+  {
+   "id": "anthropic",
+   "name": "Claude brief",
+   "ok": true,
+   "ms": null,
+   "error": null
+  }
+ ]
+}
