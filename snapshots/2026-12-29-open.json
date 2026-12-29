@@ -1,0 +1,703 @@
+{
+ "schema": 1,
+ "mode": "open",
+ "date": "2026-12-29",
+ "generatedAt": "2026-12-29T14:01:45.064Z",
+ "earlyClose": null,
+ "indices": {
+  "ok": true,
+  "asOf": "2026-12-28T21:00:00.000Z",
+  "note": "Index levels are shown through ETF proxies.",
+  "items": [
+   {
+    "symbol": "SPY",
+    "label": "S&P 500",
+    "proxy": "SPY ETF",
+    "last": 738.58,
+    "change": -1.65,
+    "changePct": -0.2229,
+    "open": 736.55,
+    "high": 739.12,
+    "low": 734.78,
+    "prevClose": 740.23,
+    "changeFromOpenPct": 0.28
+   },
+   {
+    "symbol": "QQQ",
+    "label": "Nasdaq 100",
+    "proxy": "QQQ ETF",
+    "last": 678.67,
+    "change": -2.17,
+    "changePct": -0.3187,
+    "open": 676.189,
+    "high": 679.38,
+    "low": 672.19,
+    "prevClose": 680.84,
+    "changeFromOpenPct": 0.37
+   },
+   {
+    "symbol": "DIA",
+    "label": "Dow Jones Industrial",
+    "proxy": "DIA ETF",
+    "last": 504.08,
+    "change": -0.45,
+    "changePct": -0.0892,
+    "open": 502.97,
+    "high": 504.75,
+    "low": 502.33,
+    "prevClose": 504.53,
+    "changeFromOpenPct": 0.22
+   },
+   {
+    "symbol": "IWM",
+    "label": "Russell 2000",
+    "proxy": "IWM ETF",
+    "last": 267.21,
+    "change": -0.86,
+    "changePct": -0.3208,
+    "open": 267.23,
+    "high": 268.249,
+    "low": 266.595,
+    "prevClose": 268.07,
+    "changeFromOpenPct": -0.01
+   }
+  ]
+ },
+ "sectors": {
+  "ok": true,
+  "asOf": "2026-12-28T21:00:00.000Z",
+  "items": [
+   {
+    "symbol": "XLE",
+    "name": "Energy",
+    "changePct": 0.3544,
+    "changeFromOpenPct": 0.02
+   },
+   {
+    "symbol": "XLP",
+    "name": "Consumer Staples",
+    "changePct": 0.3146,
+    "changeFromOpenPct": 0.22
+   },
+   {
+    "symbol": "XLB",
+    "name": "Materials",
+    "changePct": 0.2815,
+    "changeFromOpenPct": 0.56
+   },
+   {
+    "symbol": "XLRE",
+    "name": "Real Estate",
+    "changePct": 0.0221,
+    "changeFromOpenPct": 0.07
+   },
+   {
+    "symbol": "XLI",
+    "name": "Industrials",
+    "changePct": 0,
+    "changeFromOpenPct": 0.16
+   },
+   {
+    "symbol": "XLV",
+    "name": "Health Care",
+    "changePct": -0.0716,
+    "changeFromOpenPct": -0.13
+   },
+   {
+    "symbol": "XLK",
+    "name": "Information Technology",
+    "changePct": -0.1313,
+    "changeFromOpenPct": 0.82
+   },
+   {
+    "symbol": "XLU",
+    "name": "Utilities",
+    "changePct": -0.1373,
+    "changeFromOpenPct": -0.39
+   },
+   {
+    "symbol": "XLF",
+    "name": "Financials",
+    "changePct": -0.2139,
+    "changeFromOpenPct": 0.09
+   },
+   {
+    "symbol": "XLY",
+    "name": "Consumer Discretionary",
+    "changePct": -0.4201,
+    "changeFromOpenPct": 0.19
+   },
+   {
+    "symbol": "XLC",
+    "name": "Communication Services",
+    "changePct": -0.8727,
+    "changeFromOpenPct": -0.03
+   }
+  ]
+ },
+ "rates": {
+  "ok": true,
+  "partial": false,
+  "note": null,
+  "items": [
+   {
+    "id": "DGS10",
+    "label": "10Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-28",
+    "value": 5.04,
+    "prevDate": "2026-12-24",
+    "prevValue": 5.04,
+    "change": 0
+   },
+   {
+    "id": "DGS2",
+    "label": "2Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-28",
+    "value": 4.85,
+    "prevDate": "2026-12-24",
+    "prevValue": 4.85,
+    "change": 0
+   },
+   {
+    "id": "VIXCLS",
+    "label": "CBOE VIX",
+    "unit": "index",
+    "attribution": "CBOE via FRED",
+    "date": "2026-12-24",
+    "value": 14.82,
+    "prevDate": "2026-12-23",
+    "prevValue": 15.68,
+    "change": -0.86
+   },
+   {
+    "id": "DCOILWTICO",
+    "label": "WTI Crude",
+    "unit": "$/bbl",
+    "attribution": "EIA via FRED",
+    "date": "2026-12-22",
+    "value": 86.64,
+    "prevDate": "2026-12-21",
+    "prevValue": 84.47,
+    "change": 2.17
+   },
+   {
+    "id": "GLD",
+    "label": "Gold (GLD ETF)",
+    "unit": "$",
+    "attribution": "Finnhub",
+    "date": "2026-12-28",
+    "value": 329.02,
+    "change": -3.42,
+    "changePct": -1.0288,
+    "proxy": true
+   }
+  ]
+ },
+ "calendar": {
+  "ok": true,
+  "note": "Release dates from FRED. Consensus estimates are not available from a free source.",
+  "today": [],
+  "upcoming": [
+   {
+    "date": "2026-12-31",
+    "releaseId": 180,
+    "name": "Unemployment Insurance Weekly Claims Report"
+   }
+  ],
+  "nextSession": "2026-12-30",
+  "earnings": [
+   {
+    "symbol": "TAYD",
+    "hour": "",
+    "epsEstimate": 0.9384,
+    "epsActual": null
+   },
+   {
+    "symbol": "AIXI",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "CHNR",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "NRT",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "SRL",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "VWAV",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "VWAV",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "WFF",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   }
+  ]
+ },
+ "headlines": {
+  "ok": true,
+  "feeds": [
+   {
+    "feed": "wsj",
+    "source": "WSJ",
+    "ok": true,
+    "count": 61,
+    "error": null
+   },
+   {
+    "feed": "marketwatch",
+    "source": "MarketWatch",
+    "ok": true,
+    "count": 30,
+    "error": null
+   },
+   {
+    "feed": "bloomberg",
+    "source": "Bloomberg",
+    "ok": true,
+    "count": 20,
+    "error": null
+   },
+   {
+    "feed": "yahoo",
+    "source": "Yahoo Finance",
+    "ok": true,
+    "count": 20,
+    "error": null
+   },
+   {
+    "feed": "cnbc",
+    "source": "CNBC",
+    "ok": true,
+    "count": 30,
+    "error": null
+   }
+  ],
+  "items": [
+   {
+    "id": "h1",
+    "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+    "source": "CNBC",
+    "time": "2026-12-29T14:00:01.000Z",
+    "link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html"
+   },
+   {
+    "id": "h2",
+    "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+    "source": "CNBC",
+    "time": "2026-12-29T13:58:12.000Z",
+    "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
+   },
+   {
+    "id": "h3",
+    "title": "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba",
+    "source": "Bloomberg",
+    "time": "2026-12-29T13:41:04.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba"
+   },
+   {
+    "id": "h4",
+    "title": "Somalia Asks US to Drop Money-Transfer Curb Plan to Protect Poor",
+    "source": "Bloomberg",
+    "time": "2026-12-29T13:35:51.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-29/somalia-asks-us-to-drop-money-transfer-curb-plan-to-protect-poor"
+   },
+   {
+    "id": "h5",
+    "title": "Chevron Owners Are Watching The Wrong Price",
+    "source": "Yahoo Finance",
+    "time": "2026-12-29T13:25:24.000Z",
+    "link": "https://www.trefis.com/stock/cvx/articles/639829/chevron-owners-are-watching-the-wrong-price/2026-12-29?.tsrc=rss"
+   },
+   {
+    "id": "h6",
+    "title": "Carnival's $2.3 Billion Fuel Bill Matters More Than Cuba",
+    "source": "Yahoo Finance",
+    "time": "2026-12-29T13:25:24.000Z",
+    "link": "https://www.trefis.com/stock/ccl/articles/639825/carnival-s-2-3-billion-fuel-bill-matters-more-than-cuba/2026-12-29?.tsrc=rss"
+   },
+   {
+    "id": "h7",
+    "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+    "source": "CNBC",
+    "time": "2026-12-29T13:11:50.000Z",
+    "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html"
+   },
+   {
+    "id": "h8",
+    "title": "Lowe's Is Growing Around Its Do-It-Yourself Slowdown",
+    "source": "Yahoo Finance",
+    "time": "2026-12-29T13:10:16.000Z",
+    "link": "https://www.trefis.com/stock/low/articles/639799/lowe-s-is-growing-around-its-do-it-yourself-slowdown/2026-12-29?.tsrc=rss"
+   },
+   {
+    "id": "h9",
+    "title": "Why Caterpillar Is More Than A Data-Center Power Stock",
+    "source": "Yahoo Finance",
+    "time": "2026-12-29T13:10:16.000Z",
+    "link": "https://www.trefis.com/stock/cat/articles/639795/why-caterpillar-is-more-than-a-data-center-power-stock/2026-12-29?.tsrc=rss"
+   },
+   {
+    "id": "h10",
+    "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+    "source": "CNBC",
+    "time": "2026-12-29T13:09:44.000Z",
+    "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+   },
+   {
+    "id": "h11",
+    "title": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws",
+    "source": "Yahoo Finance",
+    "time": "2026-12-29T13:07:26.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130726886.html?.tsrc=rss"
+   },
+   {
+    "id": "h12",
+    "title": "Waiting On Nvidia Paid Off Only Half The Time",
+    "source": "Yahoo Finance",
+    "time": "2026-12-29T13:05:19.000Z",
+    "link": "https://www.trefis.com/stock/nvda/articles/639784/waiting-on-nvidia-paid-off-only-half-the-time/2026-12-29?.tsrc=rss"
+   },
+   {
+    "id": "h13",
+    "title": "Blackstone's global co-head of real estate David Levine on what he's buying now",
+    "source": "CNBC",
+    "time": "2026-12-29T13:02:12.000Z",
+    "link": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html"
+   },
+   {
+    "id": "h14",
+    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+    "source": "CNBC",
+    "time": "2026-12-29T13:00:11.000Z",
+    "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+   },
+   {
+    "id": "h15",
+    "title": "What if the market’s next big pain trade is higher rates and lower stocks?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-29T12:58:25.000Z",
+    "link": "https://finance.yahoo.com/markets/articles/market-next-big-pain-trade-125825373.html?.tsrc=rss"
+   },
+   {
+    "id": "h16",
+    "title": "What Next For Clear Secure Stock After The Jump?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-29T12:50:39.000Z",
+    "link": "https://www.trefis.com/stock/you/articles/639828/what-next-for-clear-secure-stock-after-the-jump/2026-12-29?.tsrc=rss"
+   },
+   {
+    "id": "h17",
+    "title": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-29T12:33:54.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5"
+   },
+   {
+    "id": "h18",
+    "title": "Oil Analyst Sen Says Shorting Crude Is ‘Dangerous Trade’",
+    "source": "Bloomberg",
+    "time": "2026-12-29T12:22:48.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-29/oil-analyst-sen-says-shorting-crude-is-dangerous-trade-video"
+   },
+   {
+    "id": "h19",
+    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-29T12:04:05.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5"
+   },
+   {
+    "id": "h20",
+    "title": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-29T11:56:37.000Z",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5"
+   },
+   {
+    "id": "h21",
+    "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-29T11:55:33.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
+   },
+   {
+    "id": "h22",
+    "title": "Britain says it cannot support US strike on Cuba, citing lack of evidence - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-29T11:26:31.000Z",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjluTHFFMFBpRTV5NWEwcmRIc3d6cTFPYmw3X054OTg1WEVmLTBZVE0yUHZjUWo3SENoY3d2LUNfN1dxdGpVSXZiMWlvSHRZYThfd0xDTXhCQjJFaTBEbk1BaFpkVENtWWZWbERqYmdfZHpZZEc1UkxIT3phQ1I0TFlJSHFJdjFtUC1ucHpkY2xtbTBaQl93d2VVMmpiSXp3cXVZY19wOWRXY2lfNE5ZMQ?oc=5"
+   },
+   {
+    "id": "h23",
+    "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-29T11:26:26.000Z",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5"
+   },
+   {
+    "id": "h24",
+    "title": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-29T11:11:25.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5"
+   }
+  ]
+ },
+ "signal": {
+  "ok": true,
+  "rules": {
+   "redditMinMentions": 30,
+   "redditRatio": 1.8,
+   "baselineMinDays": 3,
+   "wikiMinViews": 500,
+   "wikiRatio": 1.5,
+   "newsElevated": 5,
+   "newsQuiet": 1,
+   "newsRelevance": 0.3,
+   "postMovePct": 5,
+   "scorecardMovePct": 3,
+   "maxCandidates": 8
+  },
+  "universe": 91,
+  "baselineDaysStored": 7,
+  "baselineNote": "Mentions are compared with MURMUR's own 7-day average.",
+  "available": {
+   "reddit": true,
+   "wikipedia": true,
+   "news": true,
+   "tone": false,
+   "price": true,
+   "filings": true
+  },
+  "flags": [
+   {
+    "ticker": "XRX",
+    "name": "Xerox",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "sources": {
+     "reddit": true,
+     "wikipedia": false,
+     "news": false
+    },
+    "sourcesFiring": 1,
+    "divergence": false,
+    "reading": "participation",
+    "metrics": {
+     "mentions": 61,
+     "mentionsBaseline": 26.2,
+     "mentionsBaselineKind": "5-day average",
+     "mentionsRatio": 2.33,
+     "redditRank": 4,
+     "wikiViews": 643,
+     "wikiBaseline": 792,
+     "wikiRatio": 0.81,
+     "newsArticles": 2,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": 35.11,
+     "priceSession": "prior session"
+    },
+    "filings": [],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24XRX"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=XRX%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=XRX&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Xerox"
+     }
+    ]
+   }
+  ]
+ },
+ "scorecard": null,
+ "brief": {
+  "headline": "Indexes slip as 10-year yield holds above 5%",
+  "summary": "All four major indexes closed lower on the prior session, with the Nasdaq 100 down 0.32% and the Russell 2000 down 0.32%, while the Dow Jones Industrial fell the least at 0.09%. The 10-year Treasury yield sat at 5.04% and the 2-year at 4.85%, both unchanged. Energy, Consumer Staples and Materials led sectors, while Communication Services lagged with a 0.87% decline.",
+  "catalyst": "Headlines point to Treasury yields above 5% ahead of Fed minutes, alongside U.S. strikes on Cuba and Hormuz tensions; no scheduled releases are listed for today.",
+  "watch": [
+   {
+    "title": "10-year yield holding above 5%",
+    "why": "Headlines link higher rates to pressure on stocks. The 10-year yield was 5.04% at the last reading, unchanged on the day, with Fed minutes mentioned as the next focus."
+   },
+   {
+    "title": "Cuba strikes and Hormuz headlines",
+    "why": "Several headlines cover U.S. action on Cuba and tanker attacks near Hormuz. WTI crude was $86.64, up $2.17 at its last reading on Dec 22."
+   },
+   {
+    "title": "Earnings from small names today",
+    "why": "Eight tickers report today, including TAYD, AIXI and WFF. Weekly jobless claims are the next scheduled release on Dec 31."
+   }
+  ],
+  "themes": [
+   {
+    "theme": "Higher rates weigh on stocks",
+    "frame": "Headlines tie a 10-year yield above 5% and lower futures together, and ask whether higher rates with lower stocks is the market's next stress point.",
+    "headlineIds": [
+     "h10",
+     "h11",
+     "h15"
+    ]
+   },
+   {
+    "theme": "U.S. strikes on Cuba",
+    "frame": "Coverage covers the strikes, the administration's stated justification, and questions from allies and lawmakers about the evidence. Currency markets are described as taking it in stride.",
+    "headlineIds": [
+     "h7",
+     "h17",
+     "h22",
+     "h23"
+    ]
+   },
+   {
+    "theme": "Hormuz and oil supply",
+    "frame": "Tanker attacks near Hormuz and talk of U.S. control of the strait keep supply concerns in view, though one report describes oil prices as steady.",
+    "headlineIds": [
+     "h14",
+     "h21",
+     "h18"
+    ]
+   },
+   {
+    "theme": "Data centers and AI demand",
+    "frame": "Stories look at data-center real estate, Caterpillar's exposure to power demand, and chip tension in futures trading.",
+    "headlineIds": [
+     "h2",
+     "h9",
+     "h3"
+    ]
+   }
+  ],
+  "chatter": [
+   {
+    "ticker": "XRX",
+    "note": "Xerox drew 61 Reddit mentions, about 2.3 times its baseline, after a 35.11% move in the prior session. Wikipedia views were below baseline and news coverage was light.",
+    "caution": "Mention counts show attention only and say nothing about where the price goes next."
+   }
+  ]
+ },
+ "ai": {
+  "model": "claude-sonnet-5-5",
+  "ok": true,
+  "billed": true,
+  "usage": {
+   "inputTokens": 3012,
+   "outputTokens": 967
+  },
+  "costUsd": 0.015694,
+  "error": null
+ },
+ "sources": [
+  {
+   "id": "finnhub",
+   "name": "Finnhub quotes",
+   "ok": true,
+   "ms": 420,
+   "error": null
+  },
+  {
+   "id": "treasury",
+   "name": "US Treasury yields",
+   "ok": true,
+   "ms": 349,
+   "error": null
+  },
+  {
+   "id": "fred",
+   "name": "FRED (VIX, oil, release dates)",
+   "ok": true,
+   "ms": 3188,
+   "error": null
+  },
+  {
+   "id": "rss",
+   "name": "RSS headlines",
+   "ok": true,
+   "ms": 615,
+   "error": null
+  },
+  {
+   "id": "apewisdom",
+   "name": "ApeWisdom",
+   "ok": true,
+   "ms": 824,
+   "error": null
+  },
+  {
+   "id": "signal:wikipedia",
+   "name": "Wikipedia pageviews",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 1
+  },
+  {
+   "id": "signal:news",
+   "name": "Finnhub company news",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 1
+  },
+  {
+   "id": "signal:finnhub",
+   "name": "Finnhub quotes (signal)",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 1
+  },
+  {
+   "id": "signal:edgar",
+   "name": "SEC EDGAR",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 1
+  },
+  {
+   "id": "anthropic",
+   "name": "Claude brief",
+   "ok": true,
+   "ms": null,
+   "error": null
+  }
+ ]
+}
