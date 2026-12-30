@@ -1,0 +1,680 @@
+{
+ "schema": 1,
+ "mode": "open",
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T14:01:48.876Z",
+ "earlyClose": null,
+ "indices": {
+  "ok": true,
+  "asOf": "2026-12-29T21:00:00.000Z",
+  "note": "Index levels are shown through ETF proxies.",
+  "items": [
+   {
+    "symbol": "SPY",
+    "label": "S&P 500",
+    "proxy": "SPY ETF",
+    "last": 736.27,
+    "change": -2.31,
+    "changePct": -0.3128,
+    "open": 737.67,
+    "high": 738.67,
+    "low": 734.55,
+    "prevClose": 738.58,
+    "changeFromOpenPct": -0.19
+   },
+   {
+    "symbol": "QQQ",
+    "label": "Nasdaq 100",
+    "proxy": "QQQ ETF",
+    "last": 674.72,
+    "change": -3.95,
+    "changePct": -0.582,
+    "open": 676.47,
+    "high": 679.33,
+    "low": 673.295,
+    "prevClose": 678.67,
+    "changeFromOpenPct": -0.26
+   },
+   {
+    "symbol": "DIA",
+    "label": "Dow Jones Industrial",
+    "proxy": "DIA ETF",
+    "last": 503.8,
+    "change": -0.28,
+    "changePct": -0.0555,
+    "open": 503.78,
+    "high": 505.11,
+    "low": 502.7,
+    "prevClose": 504.08,
+    "changeFromOpenPct": 0
+   },
+   {
+    "symbol": "IWM",
+    "label": "Russell 2000",
+    "proxy": "IWM ETF",
+    "last": 266.58,
+    "change": -0.63,
+    "changePct": -0.2358,
+    "open": 266.83,
+    "high": 267.69,
+    "low": 265.7,
+    "prevClose": 267.21,
+    "changeFromOpenPct": -0.09
+   }
+  ]
+ },
+ "sectors": {
+  "ok": true,
+  "asOf": "2026-12-29T21:00:00.000Z",
+  "items": [
+   {
+    "symbol": "XLE",
+    "name": "Energy",
+    "changePct": 1.3002,
+    "changeFromOpenPct": 0.85
+   },
+   {
+    "symbol": "XLB",
+    "name": "Materials",
+    "changePct": 0.2206,
+    "changeFromOpenPct": 0.1
+   },
+   {
+    "symbol": "XLV",
+    "name": "Health Care",
+    "changePct": 0.1985,
+    "changeFromOpenPct": 0.29
+   },
+   {
+    "symbol": "XLF",
+    "name": "Financials",
+    "changePct": -0.0179,
+    "changeFromOpenPct": -0.16
+   },
+   {
+    "symbol": "XLP",
+    "name": "Consumer Staples",
+    "changePct": -0.056,
+    "changeFromOpenPct": 0.09
+   },
+   {
+    "symbol": "XLY",
+    "name": "Consumer Discretionary",
+    "changePct": -0.0759,
+    "changeFromOpenPct": 0.1
+   },
+   {
+    "symbol": "XLU",
+    "name": "Utilities",
+    "changePct": -0.0917,
+    "changeFromOpenPct": 0.21
+   },
+   {
+    "symbol": "XLI",
+    "name": "Industrials",
+    "changePct": -0.3124,
+    "changeFromOpenPct": -0.18
+   },
+   {
+    "symbol": "XLK",
+    "name": "Information Technology",
+    "changePct": -0.6215,
+    "changeFromOpenPct": -0.37
+   },
+   {
+    "symbol": "XLRE",
+    "name": "Real Estate",
+    "changePct": -0.6861,
+    "changeFromOpenPct": -0.6
+   },
+   {
+    "symbol": "XLC",
+    "name": "Communication Services",
+    "changePct": -0.8376,
+    "changeFromOpenPct": -0.52
+   }
+  ]
+ },
+ "rates": {
+  "ok": true,
+  "partial": false,
+  "note": null,
+  "items": [
+   {
+    "id": "DGS10",
+    "label": "10Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-29",
+    "value": 5.07,
+    "prevDate": "2026-12-28",
+    "prevValue": 5.04,
+    "change": 0.03
+   },
+   {
+    "id": "DGS2",
+    "label": "2Y Treasury",
+    "unit": "%",
+    "attribution": "US Treasury",
+    "date": "2026-12-29",
+    "value": 4.85,
+    "prevDate": "2026-12-28",
+    "prevValue": 4.85,
+    "change": 0
+   },
+   {
+    "id": "VIXCLS",
+    "label": "CBOE VIX",
+    "unit": "index",
+    "attribution": "CBOE via FRED",
+    "date": "2026-12-28",
+    "value": 15.43,
+    "prevDate": "2026-12-24",
+    "prevValue": 14.82,
+    "change": 0.61
+   },
+   {
+    "id": "DCOILWTICO",
+    "label": "WTI Crude",
+    "unit": "$/bbl",
+    "attribution": "EIA via FRED",
+    "date": "2026-12-22",
+    "value": 86.64,
+    "prevDate": "2026-12-21",
+    "prevValue": 84.47,
+    "change": 2.17
+   },
+   {
+    "id": "GLD",
+    "label": "Gold (GLD ETF)",
+    "unit": "$",
+    "attribution": "Finnhub",
+    "date": "2026-12-29",
+    "value": 324.24,
+    "change": -4.78,
+    "changePct": -1.4528,
+    "proxy": true
+   }
+  ]
+ },
+ "calendar": {
+  "ok": true,
+  "note": "Release dates from FRED. Consensus estimates are not available from a free source.",
+  "today": [],
+  "upcoming": [
+   {
+    "date": "2026-12-31",
+    "releaseId": 180,
+    "name": "Unemployment Insurance Weekly Claims Report"
+   }
+  ],
+  "nextSession": "2026-12-31",
+  "earnings": [
+   {
+    "symbol": "DVLT",
+    "hour": "",
+    "epsEstimate": -0.0306,
+    "epsActual": null
+   },
+   {
+    "symbol": "NIPG",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "SJ",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   },
+   {
+    "symbol": "YMT",
+    "hour": "",
+    "epsEstimate": null,
+    "epsActual": null
+   }
+  ]
+ },
+ "headlines": {
+  "ok": true,
+  "feeds": [
+   {
+    "feed": "wsj",
+    "source": "WSJ",
+    "ok": true,
+    "count": 61,
+    "error": null
+   },
+   {
+    "feed": "marketwatch",
+    "source": "MarketWatch",
+    "ok": true,
+    "count": 30,
+    "error": null
+   },
+   {
+    "feed": "bloomberg",
+    "source": "Bloomberg",
+    "ok": true,
+    "count": 20,
+    "error": null
+   },
+   {
+    "feed": "yahoo",
+    "source": "Yahoo Finance",
+    "ok": true,
+    "count": 19,
+    "error": null
+   },
+   {
+    "feed": "cnbc",
+    "source": "CNBC",
+    "ok": true,
+    "count": 30,
+    "error": null
+   }
+  ],
+  "items": [
+   {
+    "id": "h1",
+    "title": "Trump Administration Faces Mounting Criticism on Cuba",
+    "source": "Bloomberg",
+    "time": "2026-12-30T13:56:29.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-30/trump-administration-faces-mounting-criticism-on-cuba-video"
+   },
+   {
+    "id": "h2",
+    "title": "If You'd Put $10,000 Into Bitcoin and the S&P 500 5 Years Ago, Only 1 Bet Would Have Grown",
+    "source": "Yahoo Finance",
+    "time": "2026-12-30T13:50:02.000Z",
+    "link": "https://www.fool.com/investing/2026/12/30/if-you-d-put-usd10-000-into-bitcoin-and-the-s-and-p-500-five-years-ago-only-one-bet-would-have-grown/?.tsrc=rss"
+   },
+   {
+    "id": "h3",
+    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+    "source": "CNBC",
+    "time": "2026-12-30T13:48:53.000Z",
+    "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
+   },
+   {
+    "id": "h4",
+    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+    "source": "CNBC",
+    "time": "2026-12-30T13:33:31.000Z",
+    "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+   },
+   {
+    "id": "h5",
+    "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-30T13:31:53.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5"
+   },
+   {
+    "id": "h6",
+    "title": "Staples Fund XLP Beat The S&P 500 By $9,100 On $100,000 In A Year. Buy More?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-30T13:30:55.000Z",
+    "link": "https://www.trefis.com/stock/xlp/articles/640056/staples-fund-xlp-beat-the-s-p-500-by-9-100-on-100-000-in-a-year-buy-more/2026-12-30?.tsrc=rss"
+   },
+   {
+    "id": "h7",
+    "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+    "source": "CNBC",
+    "time": "2026-12-30T13:25:09.000Z",
+    "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
+   },
+   {
+    "id": "h8",
+    "title": "We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly)",
+    "source": "Yahoo Finance",
+    "time": "2026-12-30T13:24:02.000Z",
+    "link": "https://www.fool.com/investing/2026/12/30/we-may-be-witnessing-a-historic-rotation-into-healthcare-stocks-and-im-not-talking-about-eli-lilly/?.tsrc=rss"
+   },
+   {
+    "id": "h9",
+    "title": "This Is the Largest Stock in the S&P 500 Index With a 5%+ Dividend Yield",
+    "source": "Yahoo Finance",
+    "time": "2026-12-30T13:24:02.000Z",
+    "link": "https://www.fool.com/investing/2026/12/30/this-is-the-largest-stock-in-the-s-and-p-500-index-with-a-5-dividend-yield/?.tsrc=rss"
+   },
+   {
+    "id": "h10",
+    "title": "BMO’s Bond Market Share Hits 20-Year Low Amid Hyperscaler Boom",
+    "source": "Bloomberg",
+    "time": "2026-12-30T13:20:47.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/bmo-s-bond-market-share-hits-20-year-low-amid-hyperscaler-boom"
+   },
+   {
+    "id": "h11",
+    "title": "Salesforce Is Down 21% in a Month. What Will It Take to Get CRM Stock Back to $195?",
+    "source": "Yahoo Finance",
+    "time": "2026-12-30T13:20:38.000Z",
+    "link": "https://www.tikr.com/blog/salesforce-is-down-21-in-a-month-what-will-it-take-to-get-crm-stock-back-to-195?ref=yahoofinance&tlnk=yf-261230-pcp8j893&.tsrc=rss"
+   },
+   {
+    "id": "h12",
+    "title": "Why Molina Stock Rose While Its Profit Shrank",
+    "source": "Yahoo Finance",
+    "time": "2026-12-30T13:20:13.000Z",
+    "link": "https://www.trefis.com/stock/moh/articles/640196/why-molina-stock-rose-while-its-profit-shrank/2026-12-30?.tsrc=rss"
+   },
+   {
+    "id": "h13",
+    "title": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
+    "source": "Bloomberg",
+    "time": "2026-12-30T13:12:30.000Z",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video"
+   },
+   {
+    "id": "h14",
+    "title": "Your Qualcomm Stock Is Cheaper, Not Safer",
+    "source": "Yahoo Finance",
+    "time": "2026-12-30T13:10:35.000Z",
+    "link": "https://www.trefis.com/stock/qcom/articles/640159/your-qualcomm-stock-is-cheaper-not-safer/2026-12-30?.tsrc=rss"
+   },
+   {
+    "id": "h15",
+    "title": "US Stock Market Today: S&P 500 Futures Edge Up As Traders Parse Fed Minutes",
+    "source": "Yahoo Finance",
+    "time": "2026-12-30T13:09:41.000Z",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130941062.html?.tsrc=rss"
+   },
+   {
+    "id": "h16",
+    "title": "US Futures Steady After Two Days of Losses Spurred ‘Death Cross’",
+    "source": "Bloomberg",
+    "time": "2026-12-30T12:48:36.000Z",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross"
+   },
+   {
+    "id": "h17",
+    "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-30T12:30:30.000Z",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5"
+   },
+   {
+    "id": "h18",
+    "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-30T12:13:43.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlppOGdCTFpuRGRIY19MYS1DY0Y5eVRkVWlqYm1RZGlkU1hhbkp6Z3k1WUVLMTQ3WjVMVFA5TGJvdHB0MnRVUnZPT2xpakpJLWdKTm5jbjkydUsxNm9raDdNWFQtRldyN1VOV09wMGhFRU1IbGl4d1JuQlJuU2loTTREWjVuMExrN2VoRkgteVNnZUxVekRzY2JtOUNPWkxhN1FrY2M1UW1jdw?oc=5"
+   },
+   {
+    "id": "h19",
+    "title": "PODCAST: Cuba, Israeli intelligence and a holy Chow - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-30T11:57:22.000Z",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFlfMjV1MWFzS09CbUFtQnZWT2FxTm1LcW8zN3pBalg2NmpiOVpMOHExNDdYUHZFWHhjbXN2dWZXY2M5TXFjRXdnZlVUSnptdUQtUGZtZEo4NlprNklBUU1tdzdRMkZLU0M2N3FvSGlRSzM0N1I5MVptY2laWEZNVnU2QlVidUU?oc=5"
+   },
+   {
+    "id": "h20",
+    "title": "Iranian scientist was assassinated by Israel, Tasnim news agency reports - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-30T11:51:31.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEV1RkM3YWN3bExZWHBacWJJdTdleThWaWc3dUlmYUQ2Q0dLaUd5ZVA1clhqeE1iRjF5SjRjb0NCUklZRG1Za0hvV0lrd3VwUjktRllucHFtOFl6dW9EWE12U0RkbGtEX0RoMXZFWEZzTlhpTUwzUmhoanBXTzR5SWQycGJkMzROSmdCVGlmXzF1TWh2cmE0Vi1mN2trS0t1LWVnZHJ2TUppZFlqdGt0dGtxWmpkaFpTRGUtWWtUaWg1Zms?oc=5"
+   },
+   {
+    "id": "h21",
+    "title": "Gold steadies as firm dollar limits upside - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-30T11:29:05.000Z",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5"
+   },
+   {
+    "id": "h22",
+    "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-30T11:23:49.000Z",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5"
+   },
+   {
+    "id": "h23",
+    "title": "Turkey says its Russian S-400 defence systems have left the country - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-30T11:19:29.000Z",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5"
+   },
+   {
+    "id": "h24",
+    "title": "German prosecutors intensify probe into suspected Russia-led arson plot - Reuters",
+    "source": "Reuters",
+    "time": "2026-12-30T10:52:00.000Z",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHdOMTJnQ204bEt5WTc0XzRGUXRoaV93NjBOckMtMGlwcFcxOTFJWmw1c3lpSjRkejRCamloa3FiRkZ1MzhJbDdwUkZRZWNGZEdTOUZjcldFNkY2WGNWX1dDblYxQTZORE9WVkJJRDFvTDBHSEpZSzJwSW5oRXgtWm9VVlRwblVFSVNFOEM0X2VQZF85cVpDWE5qWFcwaE1KQml1ZjUyYVJ5ejZsckxERGIyaXFEQmxyY05fMlNVSi1DLWxzZVo2WnU4MHBaOW8?oc=5"
+   }
+  ]
+ },
+ "signal": {
+  "ok": true,
+  "rules": {
+   "redditMinMentions": 30,
+   "redditRatio": 1.8,
+   "baselineMinDays": 3,
+   "wikiMinViews": 500,
+   "wikiRatio": 1.5,
+   "newsElevated": 5,
+   "newsQuiet": 1,
+   "newsRelevance": 0.3,
+   "postMovePct": 5,
+   "scorecardMovePct": 3,
+   "maxCandidates": 8
+  },
+  "universe": 90,
+  "baselineDaysStored": 7,
+  "baselineNote": "Mentions are compared with MURMUR's own 7-day average.",
+  "available": {
+   "reddit": true,
+   "wikipedia": true,
+   "news": true,
+   "tone": false,
+   "price": true,
+   "filings": true
+  },
+  "flags": [
+   {
+    "ticker": "GOOGL",
+    "name": "Alphabet (Google)",
+    "tier": "two",
+    "tierLabel": "Two-source",
+    "sources": {
+     "reddit": true,
+     "wikipedia": false,
+     "news": true
+    },
+    "sourcesFiring": 2,
+    "divergence": false,
+    "reading": "anticipation",
+    "metrics": {
+     "mentions": 71,
+     "mentionsBaseline": 38.7,
+     "mentionsBaselineKind": "7-day average",
+     "mentionsRatio": 1.83,
+     "redditRank": 4,
+     "wikiViews": 2156,
+     "wikiBaseline": 2107,
+     "wikiRatio": 1.02,
+     "newsArticles": 80,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": -1.59,
+     "priceSession": "prior session"
+    },
+    "filings": [
+     {
+      "form": "4",
+      "filed": "2026-12-29",
+      "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513823/xslF345X06/ownership.xml"
+     },
+     {
+      "form": "4",
+      "filed": "2026-12-29",
+      "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513822/xslF345X06/ownership.xml"
+     },
+     {
+      "form": "4",
+      "filed": "2026-12-29",
+      "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513821/xslF345X06/ownership.xml"
+     },
+     {
+      "form": "4",
+      "filed": "2026-12-29",
+      "link": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526513820/xslF345X06/ownership.xml"
+     }
+    ],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24GOOGL"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=GOOGL%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=GOOGL&type=&dateb=&owner=include&count=40"
+     },
+     {
+      "label": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alphabet_Inc."
+     }
+    ]
+   },
+   {
+    "ticker": "CD",
+    "name": "Chindata",
+    "tier": "post",
+    "tierLabel": "Post-move",
+    "sources": {
+     "reddit": true,
+     "wikipedia": null,
+     "news": false
+    },
+    "sourcesFiring": 1,
+    "divergence": true,
+    "reading": "participation",
+    "metrics": {
+     "mentions": 48,
+     "mentionsBaseline": 9,
+     "mentionsBaselineKind": "5-day average",
+     "mentionsRatio": 5.33,
+     "redditRank": 7,
+     "wikiViews": null,
+     "wikiBaseline": null,
+     "wikiRatio": null,
+     "newsArticles": 0,
+     "newsTone": null,
+     "newsToneLabel": null,
+     "priceChangePct": -6.52,
+     "priceSession": "prior session"
+    },
+    "filings": [],
+    "links": [
+     {
+      "label": "Reddit search",
+      "url": "https://www.reddit.com/search/?q=%24CD"
+     },
+     {
+      "label": "News",
+      "url": "https://news.google.com/search?q=CD%20stock"
+     },
+     {
+      "label": "SEC filings",
+      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=CD&type=&dateb=&owner=include&count=40"
+     }
+    ]
+   }
+  ]
+ },
+ "scorecard": null,
+ "brief": null,
+ "ai": {
+  "model": "claude-sonnet-5-5",
+  "ok": false,
+  "billed": true,
+  "usage": {
+   "inputTokens": 3213,
+   "outputTokens": 1067
+  },
+  "costUsd": 0.017096,
+  "error": "language check failed on \"buy\"; brief withheld"
+ },
+ "sources": [
+  {
+   "id": "finnhub",
+   "name": "Finnhub quotes",
+   "ok": true,
+   "ms": 375,
+   "error": null
+  },
+  {
+   "id": "treasury",
+   "name": "US Treasury yields",
+   "ok": true,
+   "ms": 266,
+   "error": null
+  },
+  {
+   "id": "fred",
+   "name": "FRED (VIX, oil, release dates)",
+   "ok": true,
+   "ms": 3081,
+   "error": null
+  },
+  {
+   "id": "rss",
+   "name": "RSS headlines",
+   "ok": true,
+   "ms": 385,
+   "error": null
+  },
+  {
+   "id": "apewisdom",
+   "name": "ApeWisdom",
+   "ok": true,
+   "ms": 421,
+   "error": null
+  },
+  {
+   "id": "signal:wikipedia",
+   "name": "Wikipedia pageviews",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 2
+  },
+  {
+   "id": "signal:news",
+   "name": "Finnhub company news",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 2
+  },
+  {
+   "id": "signal:finnhub",
+   "name": "Finnhub quotes (signal)",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 2
+  },
+  {
+   "id": "signal:edgar",
+   "name": "SEC EDGAR",
+   "ok": true,
+   "ms": null,
+   "error": null,
+   "calls": 2
+  },
+  {
+   "id": "anthropic",
+   "name": "Claude brief",
+   "ok": false,
+   "ms": null,
+   "error": "language check failed on \"buy\"; brief withheld"
+  }
+ ]
+}
